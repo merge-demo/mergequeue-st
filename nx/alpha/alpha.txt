@@ -3566,7 +3566,7 @@ autumnian 3
 antierysipelas 2
 addn 3
 acknowledgements
-addr 2
+addr 3
 allotheistic 1
 actinography 4
 awner 1
@@ -7846,7 +7846,7 @@ aldols 6
 aldose 2
 aldoside 1
 aldosterone 2
-aldosteronism
+aldosteronism 1
 anacanth 1
 aldrins 2
 arba 2
@@ -7950,7 +7950,7 @@ alembic 2
 aventails 2
 automatontons 4
 abolishes 1
-arylamino 1
+arylamino 2
 alnus 3
 alembicated 2
 antetype 3
@@ -18598,7 +18598,7 @@ antipatriarchally 1
 allurer 1
 antitragi 2
 aperch
-araminta
+araminta 1
 arcanite 2
 arcature 4
 anilinophilous 2
