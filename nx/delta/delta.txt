@@ -4395,7 +4395,7 @@ decap
 dependant 3
 dird 4
 demerit 4
-demiluster
+demiluster 1
 damoetas 4
 drones 3
 despairfulness
