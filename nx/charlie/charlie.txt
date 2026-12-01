@@ -1109,7 +1109,7 @@ calcinator 1
 calcine 3
 coherently 2
 candareen 1
-cytherea 1
+cytherea 2
 cheeser 1
 calciner 1
 chomer 4
@@ -14628,7 +14628,7 @@ cotingid 1
 cystoneuralgia 2
 csi 1
 chukker
-customarily 2
+customarily 3
 cholochrome 1
 campodeiform
 calumet 1
@@ -17460,7 +17460,7 @@ cobblestone 4
 clepsydras 1
 cobblestoned
 chokeweed
-cobbling
+cobbling 1
 cobbra 2
 cobbs 3
 characterize 1
@@ -27937,7 +27937,7 @@ cambiums 3
 cracking 1
 crackings 4
 crackled 3
-crackles 1
+crackles 2
 crackless 1
 crackly 2
 cracklier
