@@ -1109,7 +1109,7 @@ calcinator 1
 calcine 3
 coherently 2
 candareen 1
-cytherea 1
+cytherea 2
 cheeser 1
 calciner 1
 chomer 4
@@ -17460,7 +17460,7 @@ cobblestone 4
 clepsydras 1
 cobblestoned
 chokeweed
-cobbling
+cobbling 1
 cobbra 2
 cobbs 3
 characterize 1
