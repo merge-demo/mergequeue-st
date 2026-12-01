@@ -3941,7 +3941,7 @@ ballotage 2
 bd 1
 boracium 3
 buttonholes 6
-butternose 1
+butternose 2
 bdellium
 balarao 1
 bdelliums 3
@@ -9301,7 +9301,7 @@ botches 1
 bipolarity 2
 besmear 1
 bloodlusting 2
-bipotentiality 2
+bipotentiality 3
 bromoiodid 2
 bipotentialities 1
 biprism 2
@@ -11174,7 +11174,7 @@ blindages 5
 beknot 2
 bitewings 4
 breveted 3
-boronia
+boronia 1
 bumelia 5
 brutalised 1
 bailee 5
