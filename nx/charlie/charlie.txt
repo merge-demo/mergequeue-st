@@ -2539,7 +2539,7 @@ candleberries 3
 candlebomb 2
 candlefish 1
 corporeal 2
-candlefishes
+candlefishes 1
 collogued 1
 candleholder 3
 candlelighter 2
@@ -4333,7 +4333,7 @@ caribbeans 1
 chelation
 caribbee
 cestracion
-chytridiales 2
+chytridiales 3
 concertstck 1
 caribe 2
 cauterised 3
@@ -4943,7 +4943,7 @@ clione 2
 chorepiscope 1
 chobdar
 columels
-chondriosomes 2
+chondriosomes 3
 cesarean 2
 circumambages
 cartelist
@@ -12383,7 +12383,7 @@ chromatographically
 cuticularize 1
 conquerable 1
 chromatolytic 2
-chromatologies 2
+chromatologies 3
 chromatopathy 1
 celebe 2
 chromatophil
@@ -12935,7 +12935,7 @@ clachs 2
 chuted 2
 calyon
 chuter 4
-chromatometer
+chromatometer 1
 chuting 2
 chutists 3
 canalised 3
@@ -15669,7 +15669,7 @@ clavacin 1
 clavae 2
 centres 1
 claval
-clavariaceous 3
+clavariaceous 4
 custroun 1
 chromascope 2
 conjon
@@ -16557,7 +16557,7 @@ culet 2
 croupes 3
 chirm
 cloisterly
-carburization 2
+carburization 3
 cantish 1
 capsules 2
 cloisterwise
@@ -25847,7 +25847,7 @@ corrugator 2
 cadelle
 corrugent
 cryptonym
-corrup 1
+corrup 2
 carolinian 3
 chelinga 1
 compellative 3
@@ -27213,7 +27213,7 @@ callowness 2
 catholicus 2
 confessors 2
 collodionize 2
-consolatoriness
+consolatoriness 1
 countertruth 1
 chelas
 corses 1
@@ -29087,7 +29087,7 @@ crinanite 1
 casselty
 conundrumize 2
 columbus 1
-camerina 3
+camerina 4
 chloryl
 crinel 1
 coperiodic 3
