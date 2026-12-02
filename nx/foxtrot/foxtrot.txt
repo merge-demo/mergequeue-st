@@ -2100,7 +2100,7 @@ facture
 finetop 1
 fourpence 1
 frump 7
-favorless 4
+favorless 5
 foins 7
 fleshen 3
 frument 4
@@ -5598,7 +5598,7 @@ flicker 7
 fixity 4
 frapler 2
 floatable 6
-fiords 3
+fiords 4
 ferfel 4
 fatties 1
 flickermouse 3
@@ -5843,7 +5843,7 @@ fayal 4
 foreparent 3
 fuciphagous 1
 feverously 3
-fluochloride 6
+fluochloride 7
 fattening 3
 fervidly 2
 firepower 5
@@ -7241,7 +7241,7 @@ farfetchedness 1
 fatidically 1
 favellidia 2
 feodary 6
-flaxboard 1
+flaxboard 2
 forepeak 2
 fordwine 4
 footstall 5
