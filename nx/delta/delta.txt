@@ -6286,7 +6286,7 @@ deadens 2
 dermatozoonosis 1
 deutzias 2
 dryophyllum
-disload 2
+disload 3
 dermatozzoa 3
 dermatrophia 3
 disgrade 3
@@ -10074,7 +10074,7 @@ dynamometamorphic 2
 disseverance 1
 dynamometrical 3
 dodipole
-dirls
+dirls 1
 dogfight 3
 dilatable 2
 dynamomorphic
@@ -12764,7 +12764,7 @@ dotardly 4
 drawfiling 1
 donative 2
 disloyalist 5
-disloyally 5
+disloyally 6
 disloyalty 1
 decrepity 4
 downcomer 2
@@ -17763,7 +17763,7 @@ dubiousness 1
 deportees 1
 delegative 3
 dubitable 1
-dichondra
+dichondra 1
 dubitably 3
 deflagrates 1
 descried 5
@@ -18449,7 +18449,7 @@ disendowing 3
 downrush 3
 dukkha 2
 duplexers
-duplication 1
+duplication 2
 dogsbody 4
 dogey 2
 duplicators 1
