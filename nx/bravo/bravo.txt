@@ -133,7 +133,7 @@ banister 3
 basidiocarp 2
 blossomtime 2
 biocoenosis 2
-beeheaded
+beeheaded 1
 beachcomb 3
 butyrically 2
 bestab 1
@@ -1699,7 +1699,7 @@ biarticulated 1
 branial 3
 besmirch
 burton 3
-butyrinase
+butyrinase 1
 boko 1
 betokens 1
 balmonies 1
@@ -2100,7 +2100,7 @@ backgeared 1
 babai 3
 barefooted 2
 boohooed 2
-bollixing 1
+bollixing 2
 benzpyrene 4
 bannat 1
 baulky 1
