@@ -353,7 +353,7 @@ facsim 5
 fluids 1
 flowerily 4
 fruticant 5
-fattiness 1
+fattiness 2
 foreknowing 5
 faints 1
 forcedness 5
@@ -6271,7 +6271,7 @@ fluidist 3
 frugged 2
 festers 4
 fluidized
-ferroconcrete 8
+ferroconcrete 9
 firers 3
 fussock 4
 flared 3
@@ -7241,7 +7241,7 @@ farfetchedness 1
 fatidically 1
 favellidia 2
 feodary 6
-flaxboard 1
+flaxboard 2
 forepeak 2
 fordwine 4
 footstall 5
@@ -11119,7 +11119,7 @@ fundamentalist 1
 font 5
 fiendlier 7
 flops 3
-fervanite 1
+fervanite 2
 foyaite 4
 flatbread 3
 fimbriating 2
