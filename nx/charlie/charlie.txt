@@ -27762,7 +27762,7 @@ chough 1
 cowshut 4
 cowskin 3
 countercommand
-cowson
+cowson 1
 criticsm 1
 cowtown 1
 cox
