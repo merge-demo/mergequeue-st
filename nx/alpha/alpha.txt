@@ -5817,7 +5817,7 @@ agasp
 agast 2
 azotine 1
 antismog 1
-ashmen 3
+ashmen 4
 awacs 1
 apickaback 1
 auxilium 1
@@ -21463,7 +21463,7 @@ alabastra 1
 aspergillus
 asperifoliae 3
 asperity 1
-anthrol
+anthrol 1
 attrib 1
 associationist 3
 abdicating 5
@@ -24132,7 +24132,7 @@ autognostic
 acanthocarpous 1
 anticapitalistic 5
 autografting
-autogram
+autogram 1
 anthesteria 3
 asconia 2
 autographer 5
