@@ -372,7 +372,7 @@ barwares 2
 breaststroke 2
 background 3
 backhand 4
-backhandedness 3
+backhandedness 4
 brinjarry 2
 brewery 1
 brachypodous 2
@@ -9472,7 +9472,7 @@ boatbill 1
 bioinstrumentation 3
 bathymeter 2
 basaltine 2
-bemedaled 1
+bemedaled 2
 bashes 3
 birma 3
 busted 2
@@ -14124,7 +14124,7 @@ babbage 2
 blasters 2
 butsudan 3
 brekkle 1
-bumbaze 6
+bumbaze 7
 brighteyes 3
 birdlore 2
 brachiosaur
