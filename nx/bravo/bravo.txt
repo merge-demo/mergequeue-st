@@ -741,7 +741,7 @@ breeches 2
 bespangle
 backyard 2
 bogwort 1
-badgerer
+badgerer 1
 blundersome 2
 booking 2
 banana 3
@@ -4676,7 +4676,7 @@ bradded 1
 balletomania 2
 breedling
 bedgowns 3
-bassets 3
+bassets 4
 bedrowse 1
 bediamonded 1
 blankit 2
@@ -5273,7 +5273,7 @@ byssin 3
 burrier 1
 beggary 4
 beeriest
-bicrescentic 1
+bicrescentic 2
 bringsel 2
 beggarlike 4
 boshas 3
@@ -10542,7 +10542,7 @@ balanus 1
 bromal 3
 buttonhold 3
 belligerent 5
-braise
+braise 1
 badasses 1
 blastula 3
 boswellia 4
@@ -13582,7 +13582,7 @@ bioscopes 4
 bacchian 2
 blueleg 2
 ballproof 2
-brumbee 2
+brumbee 3
 bibliokleptomania 3
 bodgery 1
 baroco 3
@@ -14591,7 +14591,7 @@ brosy 2
 bitty 2
 bambos 1
 bondager 2
-brandied 3
+brandied 4
 blatterer 2
 branding 2
 brandiron 5
