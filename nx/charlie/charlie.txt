@@ -8962,7 +8962,7 @@ cryptal 1
 countersignature 1
 compartment 2
 charism 1
-culeus 2
+culeus 3
 charismata
 chokecherry
 consuete
