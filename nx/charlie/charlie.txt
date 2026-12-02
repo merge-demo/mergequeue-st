@@ -3138,7 +3138,7 @@ chalker 3
 catercornerways
 clone 4
 capanna 2
-caparison 1
+caparison 2
 caparisoned 2
 caparisoning
 caparisons 1
@@ -28873,7 +28873,7 @@ cretism 3
 cretize 3
 cretonne 2
 collogue
-classmate
+classmate 1
 coney 5
 circumarctic
 calsouns
