@@ -1030,7 +1030,7 @@ floter 2
 foredestining 1
 furriery 2
 fiberboard
-fids 1
+fids 2
 filazer 3
 ferriages 5
 frontons 3
@@ -1435,7 +1435,7 @@ filago 2
 fireside 5
 faubourgs 6
 focussing 3
-fistulose 1
+fistulose 2
 forestial 4
 featly 5
 faulds 2
@@ -3450,7 +3450,7 @@ floridan 6
 fiftieth 5
 florilegia 3
 figeater 2
-floriate 2
+floriate 3
 fascisti 3
 freesp 3
 filthily 2
@@ -3957,7 +3957,7 @@ funneled 3
 farcical 2
 follyproof 3
 fossil 4
-footsteps 4
+footsteps 5
 founders 7
 focalise 6
 forfends
@@ -4287,7 +4287,7 @@ firmarii 5
 furmeties 1
 flunkeys 3
 forrader 3
-farhand 8
+farhand 9
 flutemouth 5
 forebodement 6
 forbearantly 2
@@ -4380,7 +4380,7 @@ fisheyes 7
 forecomingness 3
 fistify 4
 funiculitis 6
-footsy 1
+footsy 2
 fincas 4
 fertiliser 3
 foretop 5
@@ -8774,7 +8774,7 @@ fabricatress 4
 fraenular 1
 forlie 3
 foredecks 3
-flocculator 7
+flocculator 8
 footlog 3
 fellatee 2
 faultsman 5
@@ -9170,7 +9170,7 @@ frizzers
 forepoint 4
 foldboating
 flabbergasting 3
-fratricidal
+fratricidal 1
 frusta 4
 fireroom 2
 fooner
@@ -11608,7 +11608,7 @@ fontinal 5
 fealty 2
 fol 3
 ferrado 3
-fraternal 5
+fraternal 6
 febrifugal 2
 for 1
 fetch 2
