@@ -875,7 +875,7 @@ absconce 3
 abscond 2
 absconded 1
 amnesiac 2
-apperceptive 1
+apperceptive 2
 absconder 1
 agonizes
 archegoniate 1
@@ -2666,7 +2666,7 @@ acquiescence
 antiaristocratically
 acquiescency
 abacli 1
-amygdalotomy
+amygdalotomy 1
 accrescent 2
 atheist 1
 agapeic 3
@@ -9846,7 +9846,7 @@ antiauxin 1
 amante 1
 allured 1
 agonized 1
-airbrush 3
+airbrush 4
 aware 2
 amma 3
 antihormone
@@ -18224,7 +18224,7 @@ acream 2
 adverse 3
 aquilid 2
 anoetic 1
-aerosol
+aerosol 1
 aquinist 2
 alcoholicity 2
 anenterous 1
@@ -21301,7 +21301,7 @@ asilidae 1
 acronycta 1
 aphidians
 archeostome
-asparaguses 4
+asparaguses 5
 asilus
 autolytus 2
 albuminizing 1
