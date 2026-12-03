@@ -2636,7 +2636,7 @@ acoustoelectric 1
 acpt
 acquaint 2
 acquaintanceship
-antilift
+antilift 1
 acidophilus 3
 acquisible 1
 aggeration
@@ -2764,7 +2764,7 @@ acryl 2
 alco 3
 acrylates
 autotoxicosis
-acrylics 1
+acrylics 2
 arietta 2
 acipenserid 2
 arcabucero 1
@@ -6983,7 +6983,7 @@ anatomopathologic 5
 alogism 2
 aissor
 age 1
-ashot 1
+ashot 2
 antiferromagnet
 aitch
 asphaltene 1
