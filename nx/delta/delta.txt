@@ -6703,7 +6703,7 @@ diacoustics 2
 dropforge 3
 desideration 4
 deoxidant 2
-desiderative 2
+desiderative 3
 disenthrall 2
 drunkard 2
 disorganize 2
@@ -7171,7 +7171,7 @@ dubbeltje 3
 disgusts
 deedbox
 dosshouse 1
-desume 1
+desume 2
 disturbative 2
 dindles 5
 desuvre 1
@@ -7309,7 +7309,7 @@ dipneumona 3
 demifarthing 2
 decarbonating 4
 deckings 3
-dishevely
+dishevely 1
 durene 4
 depilate 4
 dairies 2
@@ -10949,7 +10949,7 @@ decidedness 3
 dermococcus 4
 dayberry 1
 dissyllabising 4
-decapoda 1
+decapoda 2
 dulcinea 1
 disafforestment 1
 dispiece 1
