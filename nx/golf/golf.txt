@@ -2708,7 +2708,7 @@ gorlois 4
 grenades 4
 gristmiller 3
 gliadins 5
-guillotine 9
+guillotine 10
 gunboats 6
 gaedelian 1
 grooms 2
@@ -6103,7 +6103,7 @@ geissorhiza 3
 griege 2
 genep 3
 geitonogamous 4
-gnomologist 5
+gnomologist 6
 gyroma 2
 greit 5
 greatly 8
@@ -6747,7 +6747,7 @@ gastronomics 2
 ganocephala 6
 gonionia 3
 genericness 4
-guib 4
+guib 5
 gamelang 1
 ganam 3
 gamgee 6
@@ -8409,7 +8409,7 @@ gyroscopically 2
 ghosting 4
 gaucherie 3
 gawby 6
-grebe 2
+grebe 3
 gizzards 2
 gulping 2
 grippes 6
@@ -8828,7 +8828,7 @@ glacious 6
 greet 3
 gloves 2
 gandhian 4
-glimpsers 4
+glimpsers 5
 grandchildren 2
 gelatinochloride 3
 gunslinger 1
@@ -10840,7 +10840,7 @@ greenbackism 8
 grayhead
 generality 2
 gyrofrequency 4
-genethlialogical 4
+genethlialogical 5
 girderage 1
 gyrograph 5
 guaiacum 3

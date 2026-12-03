@@ -2634,7 +2634,7 @@ allotriognathi
 assist
 acoustoelectric 1
 acpt
-acquaint 1
+acquaint 2
 acquaintanceship
 antilift
 acidophilus 3
@@ -9962,7 +9962,7 @@ amaze 5
 airlocks 2
 akroterial 2
 autotrophy
-addict
+addict 1
 amplitudes 4
 anatomicopathological 1
 altoun 3
@@ -15820,7 +15820,7 @@ autonoetic 2
 anodize 4
 antiphony 2
 anomorhomboid
-amethystlike
+amethystlike 1
 ambitioning 4
 adolf 2
 aborigine
@@ -19879,7 +19879,7 @@ analeptical 4
 armistices 2
 atresia 1
 adelantados
-avenaceous 1
+avenaceous 2
 antiliberalism
 armyworms
 armlets 1
