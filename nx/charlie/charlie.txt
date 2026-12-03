@@ -6231,7 +6231,7 @@ cree 3
 clergies
 corbel 3
 corticifugal 2
-caudebeck 1
+caudebeck 2
 caudices 2
 cassolette
 cystiferous 2
@@ -22910,7 +22910,7 @@ coordinator
 costae 3
 conserver
 cassaba
-couchette
+couchette 1
 ceratoid
 conservers 2
 colposcope 1
