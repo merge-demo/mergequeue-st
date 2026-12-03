@@ -168,7 +168,7 @@ goldbeater 7
 gag 5
 gooseliver 5
 garoted 2
-glamour 5
+glamour 6
 greyhen 2
 groggily 3
 goliathize
@@ -738,7 +738,7 @@ giantlikeness 1
 gollywog 7
 gonoplasm 4
 gerbillinae 5
-gar 3
+gar 4
 goniometric 4
 greenshank 7
 gasted 2
@@ -1587,7 +1587,7 @@ galavant 3
 glucosaemia 1
 guageable 1
 gasteromycetous 9
-geneat 4
+geneat 5
 gasteropoda 3
 gillies 2
 geoff 4
@@ -1948,7 +1948,7 @@ glasslikeness 7
 geranic 4
 goring 3
 grubroot 1
-glut 2
+glut 3
 gripes 7
 grudged 3
 ghastlier 10
@@ -3652,7 +3652,7 @@ gothish 2
 ghostish 5
 gelatigenous 4
 gracilescent 5
-goggling 4
+goggling 5
 gorble 3
 guppy 1
 glossiphonia 3
@@ -4127,10 +4127,10 @@ gienah 4
 gene 2
 graphomania 1
 grandfather 4
-grimnesses 3
+grimnesses 4
 galagala 1
 gnathopod 3
-gosmore 1
+gosmore 2
 glotum 6
 gatchwork 5
 greying 2
@@ -4884,7 +4884,7 @@ grades 5
 grondwet 1
 gynaecol 3
 gamines 5
-gladioluses 1
+gladioluses 2
 ginney 1
 griping 3
 girondist 6
@@ -5171,7 +5171,7 @@ gripsacks 2
 groundsheet 2
 gale 4
 gleed 4
-grapeskin 1
+grapeskin 2
 georgic 5
 gramophone 4
 germinant 6
@@ -5500,7 +5500,7 @@ groggeries 5
 gyrovagi 3
 gently 4
 gump 2
-gnomically 1
+gnomically 2
 grassfinch 3
 griefs 2
 gauffers 6
@@ -5926,7 +5926,7 @@ gutless 2
 gestapo 3
 grayness 5
 goss 4
-glumosity 8
+glumosity 9
 gondang 1
 gonopodia
 governante 3
@@ -7644,7 +7644,7 @@ gigolo 4
 gamelote 4
 gerenda 4
 garpike 3
-gilbertite 4
+gilbertite 5
 gubernacula 3
 glacialist 4
 gracefuller 4
@@ -7700,7 +7700,7 @@ geira 4
 geodynamics 2
 gyppery 2
 greenlet 6
-gleary 7
+gleary 8
 garote 1
 gardeny 2
 grouseward 2
@@ -8341,7 +8341,7 @@ greenslade 4
 gracefulness 1
 greyer 5
 geographic 4
-gravicembalo 3
+gravicembalo 4
 glucuronidase 3
 giansar 3
 glaciated 2
@@ -8552,7 +8552,7 @@ grecian 2
 grues 7
 gressorious 3
 geisha 7
-gloggs 2
+gloggs 3
 graveolent 5
 gymnoderinae 5
 gozzan 4
@@ -9285,7 +9285,7 @@ gigabyte 8
 gigglesome 1
 groceryman 2
 goitre 5
-giltcup 2
+giltcup 3
 grockle 5
 goidel 2
 gemauve 3
@@ -10669,7 +10669,7 @@ gazaboes 6
 gurgoyle 4
 glaiketness 7
 genuflexion 5
-glottologist 4
+glottologist 5
 guric 3
 grog 3
 granitization 4
