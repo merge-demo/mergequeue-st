@@ -710,7 +710,7 @@ eosinate 2
 enneaspermous 3
 economise 4
 eschaunge 4
-ensnare 2
+ensnare 3
 extremital 1
 eidolism 1
 eben 1
@@ -2702,7 +2702,7 @@ electrotypy 4
 enolase 2
 earwigged 5
 eightyfold 4
-eolith
+eolith 1
 esquamulose 1
 evaporated 3
 electrovalent 3
@@ -6841,7 +6841,7 @@ enfeoffed 1
 estruses 3
 extremism 1
 ergotoxin 3
-epaulets 3
+epaulets 4
 entomosporium 4
 ethically 4
 ellipsoidal 5
