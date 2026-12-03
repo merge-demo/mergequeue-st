@@ -6341,7 +6341,7 @@ bipolarize
 begalling 3
 begrace
 buffalofishes 1
-benzein
+benzein 1
 bellyfish 2
 besnowed 2
 blinks 1
@@ -12423,7 +12423,7 @@ bonbo
 bowerlike 2
 bonbon 6
 betsimisaraka 3
-behap 2
+behap 3
 backcast 1
 begloom 2
 bonbons 1
@@ -16161,7 +16161,7 @@ baseman
 bosomy 2
 brailler 1
 butylated 1
-blotting 2
+blotting 3
 bonelessness
 befret 2
 billowing 1
