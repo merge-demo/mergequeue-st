@@ -983,7 +983,7 @@ fluorapatite 3
 fluoborid 2
 forehook 3
 foglietto 3
-fascicles 3
+fascicles 4
 flexuose 3
 flatlong 6
 fren 3
@@ -1177,7 +1177,7 @@ fascistization 2
 foxproof 6
 fountainlike 2
 fleckiness 1
-fash 8
+fash 9
 friborgh 5
 fasherie 3
 fusilier 2
@@ -1546,7 +1546,7 @@ froufrous 1
 fortyfold 2
 flights 1
 farcelike 1
-frisca 4
+frisca 5
 filariidae 4
 fissirostres
 faltche 4
@@ -2404,7 +2404,7 @@ fingernail 1
 fangot 4
 flanged 3
 ferigee 2
-fondlers 5
+fondlers 6
 fleer 3
 fad 3
 fleshlessness 4
@@ -3422,7 +3422,7 @@ furfures 4
 frankforter 5
 fenbank 4
 fraternalist 3
-featliest 2
+featliest 3
 forwards 6
 frederica 4
 foreside 2
@@ -3577,7 +3577,7 @@ foremention 2
 filemaker 5
 flymen 7
 freedstool 6
-fingerlike 2
+fingerlike 3
 forgetable 4
 fractabling 5
 foreskirt 4
@@ -3784,7 +3784,7 @@ festooning 2
 fibrinolyses 2
 firefangs 2
 freya 3
-flawiest
+flawiest 1
 ferroconcretor 3
 fizzer 4
 fraterniser 2
@@ -4656,7 +4656,7 @@ frivoling 6
 futharcs 4
 filmgoer 5
 faust 2
-fulani 2
+fulani 3
 faeroe 2
 fells 2
 ferrotungsten 3
@@ -7005,7 +7005,7 @@ fondly 3
 fluorspar 1
 fatagaga 1
 flop 2
-fondlingly 3
+fondlingly 4
 farewelled 5
 fraenulum 3
 fathomableness 4
@@ -8034,10 +8034,10 @@ feuter 4
 farfugium 1
 fletton 4
 foredeep 2
-forespencer 3
+forespencer 4
 formols 4
 furrure 4
-fiz 4
+fiz 5
 feist 1
 finicality 3
 fontina 4
@@ -9230,7 +9230,7 @@ fraena 3
 frostproofing 9
 forward 1
 filenames 4
-frija 5
+frija 6
 fixive 2
 fruiterer 1
 finitudes 6
