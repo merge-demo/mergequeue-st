@@ -1826,7 +1826,7 @@ bikie 2
 bruiting 3
 bechtler 1
 blocklike 4
-benthamite 5
+benthamite 6
 bromohydrin 1
 bamming 2
 blennocystitis 3
@@ -3415,7 +3415,7 @@ busiest
 broider 1
 bewall 1
 broche 1
-bartramiaceae 3
+bartramiaceae 4
 bittor 1
 boehmenism 4
 bryophytic 3
@@ -6763,7 +6763,7 @@ bedscrew 2
 boteler 2
 bergsonism 2
 bumpier 3
-busulfan 3
+busulfan 4
 busying 1
 berrichonne 3
 bandleader 2
@@ -9098,7 +9098,7 @@ bays 4
 buzzwords 3
 biorhythm 1
 butyrins 2
-biorhythmicity
+biorhythmicity 1
 bevellers 2
 bacteriophagia 1
 bios 2
@@ -10794,7 +10794,7 @@ bayish 1
 bestripe 1
 batyphone 2
 bienvenu 5
-boul
+boul 1
 bavin 1
 beforetimes 3
 baulkier 5
@@ -18214,7 +18214,7 @@ blissless 2
 butterbird
 barium 1
 bituminize 2
-borated 3
+borated 4
 buttered 4
 beshadowing 5
 balkily 4
