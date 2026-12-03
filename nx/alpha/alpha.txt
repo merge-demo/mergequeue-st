@@ -2713,7 +2713,7 @@ acrasias 1
 aking 3
 acrawl 1
 amygdalic 1
-amount
+amount 1
 agallop 1
 afoam 4
 aquamarine 2
@@ -7566,7 +7566,7 @@ alodiaries 1
 anoopsias 2
 albuminorrhea 3
 albuminoscope
-acari 1
+acari 2
 anonyms
 anisodont 1
 albumins
@@ -16836,7 +16836,7 @@ anagalactic 2
 adlay 1
 amylamine
 apostolian 4
-azosulphine
+azosulphine 1
 angelographer 5
 alienates 3
 acquisitional
