@@ -663,7 +663,7 @@ expand 3
 eubasidii 1
 elmiest 7
 enhance 4
-envier 1
+envier 2
 eclogic 3
 egressor 1
 eclosion 3
@@ -1472,7 +1472,7 @@ embarrased 6
 empathic 4
 epizootically 2
 effused
-elasmobranchii 1
+elasmobranchii 2
 explanatorily 4
 empyema 4
 exonarthex 2
@@ -2482,7 +2482,7 @@ ergatocracy 2
 eluviate 5
 elaeometer 5
 ecosphere
-elephantidae 4
+elephantidae 5
 epicanthic 5
 exterminative 2
 electrokinetics 4
@@ -5626,7 +5626,7 @@ extraterrestrially
 eucalypts 2
 enfree
 exordiums 2
-exposable 6
+exposable 7
 eligibly 5
 erysiphaceae 4
 ectocelic 3
@@ -8653,7 +8653,7 @@ exfoliate 2
 escribing 1
 encharging 4
 equaeval 5
-episcleritis
+episcleritis 1
 epiglottides 1
 evangelists 2
 emendations 3
