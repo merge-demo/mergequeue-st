@@ -5149,7 +5149,7 @@ callosity 1
 casehardening
 candida 1
 casey
-caseic
+caseic 1
 caretaker 3
 chrysographer
 cholecyanin 2
@@ -11036,7 +11036,7 @@ curuba
 chiseler 1
 cheapens 1
 chiselers 2
-cantdogs
+cantdogs 1
 calorify
 chiseling 2
 chiseller
@@ -14859,7 +14859,7 @@ cyton 3
 cytone 1
 chorda 2
 cadette 3
-chess 1
+chess 2
 cartmaker 1
 cytopathic 2
 cosmine 3
@@ -15973,7 +15973,7 @@ carryovers 3
 cobstone
 clerkdom
 clerkery 1
-clerkess 1
+clerkess 2
 caligated 1
 cypraeid 3
 comprint
@@ -24142,7 +24142,7 @@ chedites 1
 conformation 2
 conference 1
 convertiplane 2
-convertise 1
+convertise 2
 convertism
 convertite 2
 comfortless 2
@@ -26591,7 +26591,7 @@ coughed
 choosiest 1
 cyanephidrosis 2
 calumniate 1
-coughers
+coughers 1
 coronillin 1
 culch 2
 commandeered 3
