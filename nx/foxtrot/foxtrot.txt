@@ -3594,7 +3594,7 @@ flank 3
 fructification 1
 felinity 2
 floorway 4
-files 3
+files 4
 filesniff 5
 freijo 5
 fazing 5
@@ -4494,7 +4494,7 @@ factorship 6
 flouncing 1
 felinae 2
 figurer 1
-flattop 6
+flattop 7
 forblow 4
 feebleheartedness 1
 foreshank 5
@@ -6135,7 +6135,7 @@ fruitarianism 5
 formalities 3
 fetterers 7
 flagilate 4
-fairyland 3
+fairyland 4
 farthingless 4
 fishlines 1
 fabrique 5
@@ -9891,7 +9891,7 @@ foreappointment 1
 fricandeaux 3
 fuliginously
 foozlers 2
-famishing 2
+famishing 3
 footcloths 4
 frogeye 3
 fluellen 3
@@ -10697,7 +10697,7 @@ fruitiness 3
 fieldworker 2
 fist 7
 footler 4
-famish 4
+famish 5
 frightable 6
 facultied 4
 fibular 1
