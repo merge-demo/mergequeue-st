@@ -5933,7 +5933,7 @@ cath 2
 cannibalic 1
 catha 1
 capillatus 1
-convolutionary 1
+convolutionary 2
 cathay 1
 cathayan
 cathar 2
@@ -11274,7 +11274,7 @@ carlie 2
 continuities 2
 chloritization
 chloritize 2
-culicid
+culicid 1
 chlorize 3
 cynocephalus 1
 chesterbed 2
@@ -21335,7 +21335,7 @@ conchospiral 1
 cowboys 1
 conchostraca 1
 corotated 4
-computed 3
+computed 4
 conchs 3
 conchubar 2
 coplots
