@@ -362,7 +362,7 @@ bradypepsy 2
 backfiring 2
 basichromatinic 1
 backflowing 1
-backframe 4
+backframe 5
 bottegas 1
 backgame 1
 backgammon
@@ -2347,7 +2347,7 @@ breloque 2
 bathyscape 1
 barbicel 4
 bemitred 1
-bathonian 1
+bathonian 2
 bepuff 3
 barbierite
 busyish 3
@@ -3415,7 +3415,7 @@ busiest
 broider 1
 bewall 1
 broche 1
-bartramiaceae 3
+bartramiaceae 4
 bittor 1
 boehmenism 4
 bryophytic 3
@@ -9098,7 +9098,7 @@ bays 4
 buzzwords 3
 biorhythm 1
 butyrins 2
-biorhythmicity
+biorhythmicity 1
 bevellers 2
 bacteriophagia 1
 bios 2
@@ -10794,7 +10794,7 @@ bayish 1
 bestripe 1
 batyphone 2
 bienvenu 5
-boul
+boul 1
 bavin 1
 beforetimes 3
 baulkier 5
