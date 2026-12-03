@@ -3520,7 +3520,7 @@ chloroforming 3
 centinody
 countershaft 3
 crenelling
-chappow
+chappow 1
 capsuliferous 2
 callipygous 1
 coldcock 1
@@ -3669,7 +3669,7 @@ chromatography 1
 caraibe
 coachwhip 4
 caraipa 1
-chronometrical
+chronometrical 1
 caraipi 1
 carlish 2
 combativity
@@ -11454,7 +11454,7 @@ ceryl 1
 cannelloni 2
 chocho 3
 chockablock 1
-casuary
+casuary 1
 county 1
 chronicler 1
 chocking 2
@@ -19699,7 +19699,7 @@ combasou 1
 combat 1
 criminal 3
 combatable 1
-chroma 1
+chroma 2
 chrismale
 combatant
 cimbalom 3
