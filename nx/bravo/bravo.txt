@@ -6288,7 +6288,7 @@ btise 1
 benthic 1
 barbar
 bagfuls 3
-bevors 1
+bevors 2
 benthoscope 1
 bulgar 1
 benthoses 2
@@ -8464,7 +8464,7 @@ berust
 bilder 2
 barostat 2
 bilders 1
-blighted
+blighted 1
 bilection 4
 bileve 2
 bilewhit 1
@@ -15732,7 +15732,7 @@ batful 1
 butyric 3
 broadsider 2
 borrovian 1
-begroaned
+begroaned 1
 botanophile 4
 breakfront 2
 ballplatz 1

@@ -8164,7 +8164,7 @@ fathogram 2
 fumigator 3
 foretellers 6
 fondon 4
-farmland 3
+farmland 4
 fulgurator 4
 foison 4
 fire 1
@@ -9761,7 +9761,7 @@ fissionability 3
 festinate 3
 fainting 1
 footmanry 4
-faunch 6
+faunch 7
 facework 4
 fluviograph 3
 flabs 4
