@@ -27549,7 +27549,7 @@ creaturehood
 cover 1
 containable 2
 coverages 4
-coverall 2
+coverall 3
 coveralled 1
 coveralls 1
 coils
