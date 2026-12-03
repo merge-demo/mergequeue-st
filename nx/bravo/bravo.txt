@@ -4718,7 +4718,7 @@ beekmantown 2
 bedkey 2
 bandpass 2
 braved 1
-braze 1
+braze 2
 blype 1
 bootlegger 2
 bedlamised
@@ -10541,7 +10541,7 @@ blastosphere 1
 balanus 1
 bromal 3
 buttonhold 3
-belligerent 5
+belligerent 6
 braise 1
 badasses 1
 blastula 3
@@ -13967,7 +13967,7 @@ becluster 2
 boxing 2
 boxmaker 2
 boxman 1
-bromatium 4
+bromatium 5
 bluntie 2
 barwise 4
 bacteriofluorescin 2
@@ -16300,7 +16300,7 @@ browsick 3
 browst 2
 barogram 1
 brickmaker 3
-bardash 3
+bardash 4
 brinjaul 2
 bottlehead 4
 browzer 4
