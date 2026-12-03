@@ -710,7 +710,7 @@ eosinate 2
 enneaspermous 3
 economise 4
 eschaunge 4
-ensnare 2
+ensnare 3
 extremital 1
 eidolism 1
 eben 1
@@ -2702,7 +2702,7 @@ electrotypy 4
 enolase 2
 earwigged 5
 eightyfold 4
-eolith
+eolith 1
 esquamulose 1
 evaporated 3
 electrovalent 3
@@ -2926,7 +2926,7 @@ epiphyseolysis 4
 elfwife 4
 enucleated 3
 elfwort 1
-elian 4
+elian 5
 enervated 4
 exacinate 6
 equicostate 2
@@ -6841,7 +6841,7 @@ enfeoffed 1
 estruses 3
 extremism 1
 ergotoxin 3
-epaulets 3
+epaulets 4
 entomosporium 4
 ethically 4
 ellipsoidal 5
@@ -7316,7 +7316,7 @@ enunciate 2
 ecclesiastically 1
 embowerment 4
 ephesian 3
-ersatzes 2
+ersatzes 3
 execrableness 3
 eucrite 1
 euclases 2
@@ -12384,7 +12384,7 @@ endorsers 3
 excrescencies 2
 eucosmid 4
 exflect 2
-endower 7
+endower 8
 etiquettes 1
 enteromyiasis 3
 emerod 7
