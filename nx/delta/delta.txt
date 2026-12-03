@@ -2628,7 +2628,7 @@ decolouration 4
 daedalean 5
 denunciated 1
 dogmatism 1
-dryasdust 1
+dryasdust 2
 dumpcarts 1
 decreers 1
 decolours 2
@@ -4525,7 +4525,7 @@ dishumour 2
 dungyard 3
 disproportionality 3
 demimondain 1
-derided 2
+derided 3
 dibranchiata 2
 disimagine 4
 dupes 2
@@ -17104,7 +17104,7 @@ diaconus 2
 dismally 4
 diclinies 3
 diaplexus 2
-developes
+developes 1
 dipsos 4
 dowily 2
 dimensional 3
