@@ -5926,7 +5926,7 @@ catfight
 creeled 2
 catfish
 catfoot 1
-catfooted
+catfooted 1
 chhatri
 catgut 1
 cath 2
