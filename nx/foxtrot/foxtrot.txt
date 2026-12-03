@@ -8260,7 +8260,7 @@ fuder 3
 flaskets 4
 felines 4
 festering 5
-fluidize 5
+fluidize 6
 floroscope 3
 flexo 6
 forficula 2
@@ -10291,7 +10291,7 @@ fordid 5
 filled 3
 foundationed 3
 ferronickel 2
-flavedos 3
+flavedos 4
 froideur 3
 fleetness 3
 falls 2
