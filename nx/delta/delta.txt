@@ -1801,7 +1801,7 @@ debarbarization 1
 dilemma 3
 debark 1
 detaining 5
-dropseed 2
+dropseed 3
 drawknife 2
 debarking 4
 digamist 3
@@ -5450,7 +5450,7 @@ dorsiventrality 2
 deoxidize 2
 doryphoros 2
 dews 2
-deoxygenated 2
+deoxygenated 3
 depaints 3
 divestitures
 dilatation
@@ -7893,7 +7893,7 @@ degrease 2
 discommon 2
 disrump 1
 decongested 2
-desecration 3
+desecration 4
 delphinite 4
 draconianism 1
 desperadoes
@@ -16702,7 +16702,7 @@ darnel 5
 drinking 2
 despondent
 decasualize 2
-doruck
+doruck 1
 diablo
 drakelet 4
 decaspermous 4
@@ -17849,7 +17849,7 @@ descendants 2
 deskmen 2
 deassimilation 2
 ducs
-determents 1
+determents 2
 disaggregate 1
 directoire 1
 depolarising
