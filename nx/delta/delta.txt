@@ -5330,7 +5330,7 @@ dipmeter 3
 dugway 2
 drub 1
 duplications 3
-demonio 1
+demonio 2
 disemburden 1
 diazenithal 3
 dragman 4
@@ -6425,7 +6425,7 @@ diaereses 2
 dozened 2
 desacralization 2
 defrocks 2
-drizzled
+drizzled 1
 dictatorially 4
 degenerating 3
 drugshop 2
@@ -6652,7 +6652,7 @@ deserts 1
 deserve 3
 dotingly
 depreciatoriness 4
-disembodiments
+disembodiments 1
 dustrags 1
 deservers 1
 dollmaker 2
@@ -9047,7 +9047,7 @@ deglycerine 3
 disentangler 1
 denudational 1
 damfoolish 3
-dictatingly 1
+dictatingly 2
 dictational 3
 dictatory 3
 dihexahedral 2
@@ -16365,7 +16365,7 @@ disappendancy 2
 desmognathism 1
 devout 3
 douras 1
-dispersal 4
+dispersal 5
 derelictions 1
 drainable 2
 downstate 2
