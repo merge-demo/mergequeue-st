@@ -1444,7 +1444,7 @@ aproned
 accessary 1
 aquaria 1
 accessaries 2
-anesthesiometer 2
+anesthesiometer 3
 accessarily 2
 autarkic 1
 amoebae 1
@@ -2666,7 +2666,7 @@ acquiescence
 antiaristocratically
 acquiescency
 abacli 1
-amygdalotomy
+amygdalotomy 1
 accrescent 2
 atheist 1
 agapeic 3
@@ -18224,7 +18224,7 @@ acream 2
 adverse 3
 aquilid 2
 anoetic 1
-aerosol
+aerosol 1
 aquinist 2
 alcoholicity 2
 anenterous 1
@@ -21301,7 +21301,7 @@ asilidae 1
 acronycta 1
 aphidians
 archeostome
-asparaguses 4
+asparaguses 5
 asilus
 autolytus 2
 albuminizing 1
