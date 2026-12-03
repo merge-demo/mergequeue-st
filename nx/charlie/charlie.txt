@@ -126,7 +126,7 @@ capacitated 2
 cabinetted 1
 coumalic 2
 chordophone
-clitelline
+clitelline 1
 cabinetworker
 christine
 cabinlike
@@ -7666,7 +7666,7 @@ clampers 3
 cerionidae 1
 cerise 1
 cadere
-combustively 2
+combustively 3
 cerithiidae 1
 cerithium 2
 ceriums 4
@@ -13585,7 +13585,7 @@ cymbalon 4
 cymbel 1
 cymbid 1
 clochard 1
-cymbidium
+cymbidium 1
 copartner 2
 chignons 3
 cymbocephalous 1
@@ -19094,7 +19094,7 @@ cabalism
 clarencieux 1
 cardiasthma 1
 chloridizing 1
-collimated
+collimated 1
 collimates
 collabent 3
 collimation
@@ -23257,7 +23257,7 @@ canelos
 counterbored
 constructorship 1
 construe 1
-controversialize 1
+controversialize 2
 canoeload 1
 construer
 cyamus 1
@@ -27010,7 +27010,7 @@ counterinsurgency 1
 critteria
 cartilaginean 1
 compartmentize 1
-counterpaned 2
+counterpaned 3
 counterparry 1
 counterpart 1
 counterpassant 2
@@ -27035,7 +27035,7 @@ conjure
 contoid
 chimneypot 1
 counterpoints
-contestable 1
+contestable 2
 chronical
 cara 2
 cunctatorship
