@@ -460,7 +460,7 @@ fluoridations 2
 ferroprussiate 3
 feateous 1
 fumble 2
-foreclosures 8
+foreclosures 9
 fleetful 3
 frotteurs 3
 fuseau 3
@@ -1124,7 +1124,7 @@ fiberization
 frumety 3
 feroher 2
 fidelis 1
-flax 1
+flax 2
 fatally 7
 fearbabe 3
 feebleminded 2
@@ -1787,7 +1787,7 @@ fourteenthly 3
 flutina 2
 flaunts 4
 foredoes 3
-flannelet
+flannelet 1
 featherwing 3
 featherwise 1
 fjorded 3
@@ -5595,7 +5595,7 @@ flintiness 4
 ferricyanhydric 1
 flaglike 2
 flicker 7
-fixity 4
+fixity 5
 frapler 2
 floatable 6
 fiords 3
@@ -8732,7 +8732,7 @@ foxings 3
 furlong 1
 fissility 5
 frankhearted 2
-favoress 2
+favoress 3
 flattens 4
 feteless 5
 fame 2
@@ -8993,7 +8993,7 @@ fraternizing 4
 feverishly 4
 frigiddaria 3
 folktales 4
-fermental 4
+fermental 5
 faroeish 3
 flimsily 6
 formularism 3
@@ -9858,7 +9858,7 @@ fragmentary 3
 fattens 5
 foredooming 4
 fleck 5
-faddist 3
+faddist 4
 farmage 2
 foamy 3
 fretum 4
