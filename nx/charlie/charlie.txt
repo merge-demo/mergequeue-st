@@ -4119,7 +4119,7 @@ copydesks
 cardiform 2
 cardigan 1
 cameoing 1
-cornmaster 1
+cornmaster 2
 condalia 2
 cardin 1
 cardinal
@@ -25208,7 +25208,7 @@ chiloplasty 1
 chemung
 counterbreastwork
 coulometer
-corybantish
+corybantish 1
 corybulbin 3
 caudicle 3
 calorics 1
@@ -28773,7 +28773,7 @@ chiliagon 1
 crescendoing 5
 crescendos 1
 crescentade 1
-cussing 3
+cussing 4
 circulator 2
 crescentader
 cleaving 1
