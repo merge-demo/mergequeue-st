@@ -3961,7 +3961,7 @@ footsteps 5
 founders 7
 focalise 6
 forfends
-fingerer
+fingerer 1
 flaunch 3
 flory 5
 fingerers 2
@@ -7649,7 +7649,7 @@ fortyish 1
 frankmarriage 5
 filling 7
 falces 3
-facsimiling 2
+facsimiling 3
 fools 3
 faluns 4
 fubby 2
@@ -8408,7 +8408,7 @@ frontenis 2
 fightable 1
 forking 2
 flaveria 4
-forkless 5
+forkless 6
 freedoms 7
 formicative 6
 forklift 2
@@ -9463,7 +9463,7 @@ fluoridate 2
 freewheeling 2
 flagpoles 4
 furacana 3
-flammed
+flammed 1
 franz 2
 felidae 2
 foliiferous 4
