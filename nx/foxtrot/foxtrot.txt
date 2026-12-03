@@ -1036,7 +1036,7 @@ ferriages 5
 frontons 3
 farrage 2
 ferroelectricity 5
-fleawort 2
+fleawort 3
 furziest 3
 farrago 4
 flyted 2
@@ -7205,7 +7205,7 @@ fratries 2
 ficoides 3
 forearming 3
 farer 4
-frockless 1
+frockless 2
 fural 2
 frisesomorum 1
 filthless 3
@@ -9489,7 +9489,7 @@ following 1
 fraternism 4
 fitfulness 7
 faux 2
-furcae 1
+furcae 2
 falconbill 3
 familial 2
 foeticide 6
@@ -11327,7 +11327,7 @@ fraternize
 fleabite 9
 faultfinding 6
 fluoroscopic 2
-fossilogist 4
+fossilogist 5
 favorability 2
 furfuralcohol 2
 freebees 1
