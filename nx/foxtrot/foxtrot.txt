@@ -3640,7 +3640,7 @@ floatsman 2
 froglets 6
 figurate 2
 forebitter 6
-facticide 7
+facticide 8
 fretsaws 3
 fiftieths 5
 fibrillar 5
@@ -6336,7 +6336,7 @@ fuzzy 1
 funicle 3
 flack 4
 futural 3
-fullback
+fullback 1
 finessed 4
 fixtureless 5
 fourb 6
@@ -11670,7 +11670,7 @@ functionalized 6
 fluavil 3
 fructiform 2
 fresne 1
-frwy
+frwy 1
 fluorochrome 4
 fibreboard 1
 faade 4
