@@ -4302,7 +4302,7 @@ blouselike 2
 bebrush 4
 bebuttoned 1
 below 1
-barkeepers 4
+barkeepers 5
 bushwood 1
 bibliotherapeutic 3
 blubbers 3
@@ -17009,7 +17009,7 @@ baaing 1
 bulgari 1
 brachycranial 4
 bulge 2
-behemoth 1
+behemoth 2
 braziers 1
 bibliothecarial 5
 bedaubs 1
