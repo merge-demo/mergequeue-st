@@ -2540,7 +2540,7 @@ candlebomb 2
 candlefish 1
 corporeal 2
 candlefishes 1
-collogued 1
+collogued 2
 candleholder 3
 candlelighter 2
 chaloth
@@ -2596,7 +2596,7 @@ cringingly 1
 campaniles 3
 candollea 2
 candolleaceae
-candolleaceous 1
+candolleaceous 2
 curran 2
 carangid 2
 chlorotrifluoromethane 3
@@ -23109,7 +23109,7 @@ conspicuously 1
 cabalic
 conspiracy 1
 conspirant 1
-conspiration
+conspiration 1
 conspirators 3
 carotid 1
 carraways
