@@ -3128,7 +3128,7 @@ boosting 3
 boneset 2
 baselevel 2
 bismarck 3
-bowstringing 4
+bowstringing 5
 bustards 2
 boswellize 2
 basella
@@ -4341,7 +4341,7 @@ begonias
 beerbibber 2
 becharmed 4
 burbankism 3
-bromhydric
+bromhydric 1
 blockishness 1
 bossdoms 1
 beche 1
@@ -13096,7 +13096,7 @@ branders
 bedusk 2
 belfry 3
 boresight 1
-beblubber 3
+beblubber 4
 boresome 3
 backblocks 1
 buffeting 5
@@ -15737,7 +15737,7 @@ botanophile 4
 breakfront 2
 ballplatz 1
 broadsiding 3
-broadspread 3
+broadspread 4
 broadsword 1
 bamangwato
 bromethyl 5
