@@ -5256,7 +5256,7 @@ bolters 2
 bioblast 3
 bestraddle 3
 bastes 7
-bothsided
+bothsided 1
 begazing 1
 bimasty 1
 borderer 2
