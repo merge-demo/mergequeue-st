@@ -2636,7 +2636,7 @@ acoustoelectric 1
 acpt
 acquaint 2
 acquaintanceship
-antilift
+antilift 1
 acidophilus 3
 acquisible 1
 aggeration
