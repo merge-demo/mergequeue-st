@@ -2173,7 +2173,7 @@ bewield
 blandfordia 1
 benzotoluide 3
 botrychium 3
-backup 2
+backup 3
 bugling 2
 blahlaut 4
 baptisias
@@ -3826,7 +3826,7 @@ bauhinias 3
 baul 1
 beshear
 barrington 1
-boreas 3
+boreas 4
 burgeoning 4
 baulked 5
 bearbane 1
@@ -4203,7 +4203,7 @@ bestially 1
 boxroom 1
 beatles 3
 backchain 3
-bellmen
+bellmen 1
 barometric
 brusquer 3
 beatnik 1
@@ -5183,7 +5183,7 @@ bellbind 2
 beardfish 1
 befriender 2
 benignly 2
-blasphemously 3
+blasphemously 4
 balanoblennorrhea 2
 befriending
 bugbanes 2
@@ -5792,7 +5792,7 @@ bonhommie 4
 begreen 3
 bradyseismal 3
 boxers 1
-bibliothecaire 2
+bibliothecaire 3
 blueprinted
 beflatter 1
 brassworker 3
@@ -6551,7 +6551,7 @@ blastospheric 5
 berattle 2
 bakehead 3
 boatside 4
-borickite
+borickite 1
 brekky 1
 benzothiazole 1
 berberi 1
@@ -7031,7 +7031,7 @@ bascinet 6
 bitterly 3
 babeship 3
 buckskins 1
-bemuzzling 2
+bemuzzling 3
 bequeathing 1
 besot 3
 baronet 3
@@ -7185,7 +7185,7 @@ bearberry 4
 bestialised 2
 betas 2
 be 1
-brannigan 1
+brannigan 2
 bellbirds 4
 baseliner 1
 bestiality 4
@@ -10010,7 +10010,7 @@ blackwashing 1
 bizarrerie 1
 bield 3
 broody 2
-barbell 4
+barbell 5
 bn 5
 baroscopical 1
 bargainor 2
@@ -10952,7 +10952,7 @@ bitterful 3
 barretors 1
 blowhards 4
 becrowded 2
-blustered 2
+blustered 3
 blinkers 3
 bael
 bellhop 4
@@ -11551,7 +11551,7 @@ barristress 2
 befuddlements 3
 blunthearted 2
 bonaire 2
-botanized 2
+botanized 3
 biosystematist 2
 brownshirt 4
 birdwomen 5
@@ -11754,7 +11754,7 @@ buzzword 3
 bobol 6
 biconvex 2
 bedamns 1
-brynza 1
+brynza 2
 bajocian 5
 breton 3
 bajree 2
@@ -12091,7 +12091,7 @@ bokhara 4
 baronized 2
 boronic 2
 berengarian 2
-bovinely 4
+bovinely 5
 bokharan 4
 bokom 4
 bolag 1
@@ -14590,7 +14590,7 @@ brandy 1
 brosy 2
 bitty 2
 bambos 1
-bondager 2
+bondager 3
 brandied 4
 blatterer 2
 branding 2
