@@ -3972,7 +3972,7 @@ delegate 1
 doorsill 4
 dispossessory
 delegates 4
-delegateship 1
+delegateship 2
 darst
 digressiveness
 dibasicity 4
