@@ -2392,7 +2392,7 @@ gachupin 3
 gratification 1
 guardship 4
 gemmological 6
-gemmologist 6
+gemmologist 7
 goalkeeping 2
 grocers 4
 gulper 5
@@ -3319,7 +3319,7 @@ guan 3
 germin 5
 gasteropod 1
 gobemouche
-gymnurine 4
+gymnurine 5
 guitermanite 3
 gneu 3
 gadbush 7
@@ -4060,7 +4060,7 @@ gettysburg 8
 gargoyle 4
 glosts 4
 geoglossum 2
-gyropilot 4
+gyropilot 5
 geelbek 2
 growthiness 3
 gemological
@@ -4719,7 +4719,7 @@ glar 5
 gypsy 1
 givingness 2
 globes 5
-grifter
+grifter 1
 garrnishable 3
 gizz 2
 gorgoniaceous 2
@@ -7642,7 +7642,7 @@ grabouche 6
 gripsack 3
 gigolo 4
 gamelote 4
-gerenda 3
+gerenda 4
 garpike 3
 gilbertite 4
 gubernacula 3
@@ -10367,7 +10367,7 @@ gainsome 6
 gargoyled 4
 grouplet 3
 gallflower 4
-garbanzos 1
+garbanzos 2
 giambeux 4
 gonyalgia 2
 gunda 5
