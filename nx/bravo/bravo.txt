@@ -2820,7 +2820,7 @@ bruta
 beisa 1
 biquadrate 3
 baroswitch 2
-bld 2
+bld 3
 brakie 2
 bitis 2
 ballgowns 3
