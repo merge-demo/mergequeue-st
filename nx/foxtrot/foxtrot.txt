@@ -8405,7 +8405,7 @@ fireboard 2
 faradmeter 2
 fotched 5
 frontenis 2
-fightable 1
+fightable 2
 forking 2
 flaveria 4
 forkless 6
