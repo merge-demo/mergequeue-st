@@ -3597,7 +3597,7 @@ floorway 4
 files 3
 filesniff 5
 freijo 5
-fazing 4
+fazing 5
 foreroom 2
 floatboard 1
 flowcontrol 4
@@ -4543,7 +4543,7 @@ fairyfolk 4
 filibranchia 3
 fishgigs 9
 fatiguing 2
-fealties 10
+fealties 11
 flagellation 5
 fruitcake 3
 forethinker 2
@@ -9059,7 +9059,7 @@ fondling 1
 fasc 4
 foremistress 2
 feeling 5
-folliculate 3
+folliculate 4
 freakery 5
 filisters 1
 finish 5
