@@ -1033,7 +1033,7 @@ fiberboard
 fids 2
 filazer 3
 ferriages 5
-frontons 3
+frontons 4
 farrage 2
 ferroelectricity 6
 fleawort 3
@@ -7710,7 +7710,7 @@ fissidentaceae 2
 fogramite 2
 flowoff 3
 flarfish 3
-falsified 7
+falsified 8
 flawful 2
 finnack 5
 football 2
@@ -10482,7 +10482,7 @@ frontsman 5
 fierasferidae 4
 fluxional 6
 frontspieces 1
-fleet
+fleet 1
 fwd 4
 fisted 1
 flche 4
