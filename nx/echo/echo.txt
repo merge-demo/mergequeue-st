@@ -1292,7 +1292,7 @@ effacers
 exhilarated 1
 exumbrellar 4
 effect 2
-endocardiac
+endocardiac 1
 exopeptidase 4
 effective 4
 euryphagous 3
@@ -1396,7 +1396,7 @@ earl 2
 electrodialyses 4
 electrometrically
 expandedness 5
-emetins 1
+emetins 2
 epidote 2
 exterous 2
 endowing 3
@@ -1623,7 +1623,7 @@ effusions 5
 exotoxin
 ehretiaceae 3
 env 1
-eckehart
+eckehart 1
 enterobacterium 2
 eyah 2
 embliss 1
@@ -3331,7 +3331,7 @@ endamages 4
 epileptic 3
 emancipator 3
 emarginated 2
-eventilate 3
+eventilate 4
 evildoing 1
 enteralgia 2
 epicnemial 4
@@ -3558,7 +3558,7 @@ eutaxite 2
 enshelter 4
 exceeder 4
 equoid
-epicureanism 1
+epicureanism 2
 exothermally 5
 epidesmine 1
 emboscata 2
@@ -10804,7 +10804,7 @@ eulogiums 4
 endogenicity 2
 elaborating 4
 emoting 1
-euskera 1
+euskera 2
 epitactic 4
 encumber 2
 embruing 4
