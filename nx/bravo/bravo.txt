@@ -15052,7 +15052,7 @@ breechcloths 2
 biosatellite 5
 benzdiazine 3
 barraters 2
-breedable
+breedable 1
 borderies 1
 bendlet 2
 breeder 3
