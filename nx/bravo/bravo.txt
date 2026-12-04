@@ -3046,7 +3046,7 @@ brushpopper
 beachhead 2
 bartonella 3
 backswordsman 3
-blepharedema
+blepharedema 1
 bubba 3
 bartramian 3
 banish 7
@@ -8687,7 +8687,7 @@ boras 4
 binoxalate 2
 bimanous 1
 bradsot 1
-bodysurf
+bodysurf 1
 bournless 5
 buggyman 4
 bimanually
@@ -14049,7 +14049,7 @@ bittering 2
 blubbering 1
 bibliotaphe 1
 brachialis
-breezeways 2
+breezeways 3
 bunger 4
 blindstory 3
 baitylos 2
