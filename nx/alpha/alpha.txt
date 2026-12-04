@@ -5051,7 +5051,7 @@ abv 1
 aerophysics 3
 areolation 2
 apologising 3
-alkylogen 1
+alkylogen 2
 anile 1
 aerophyte 3
 airfield 6
@@ -7217,7 +7217,7 @@ anadromous 1
 ameloblast 1
 adnouns 2
 abettals 2
-alacrious 5
+alacrious 6
 alactaga
 alada 2
 antipyresis 1
@@ -11128,7 +11128,7 @@ anchisaurus
 accessor 2
 alliances
 ampelidaceous 2
-acher 1
+acher 2
 ampelidae 3
 archespore 1
 anoxia 4
@@ -12906,7 +12906,7 @@ archencephalic 3
 anglehook 2
 aphthitalite 2
 anglepod 3
-anglepods 2
+anglepods 3
 amianthine
 adffroze 3
 arousement 4
@@ -17373,7 +17373,7 @@ aways
 amplification 1
 autumn 2
 apostrophising 2
-assembly 1
+assembly 2
 adiabatically
 airmobile 2
 apostrophus 1
@@ -22893,7 +22893,7 @@ atone 2
 amhran 1
 astringed 4
 atoned 1
-attababy
+attababy 1
 atoners 4
 alcali 1
 atones 3
@@ -23213,7 +23213,7 @@ attestator 1
 antiseption 3
 attested 4
 apyrexy 3
-attester 2
+attester 3
 antwerp 1
 akemboll
 abyssinia
