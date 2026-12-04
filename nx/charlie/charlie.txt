@@ -2306,7 +2306,7 @@ concertgoer
 canaglia 1
 canaigre 1
 canaille 2
-canailles
+canailles 1
 cymoid 2
 chargeship 2
 commonwealth 2
@@ -3816,7 +3816,7 @@ cardioncus
 carbohydrate
 cardiotrophia
 cysticarpic
-carbohydraturia 2
+carbohydraturia 3
 chalkier
 chorioid
 cacochymical 1
@@ -6689,7 +6689,7 @@ couac 1
 chelidosaurus
 ceylonite 3
 ceils
-compound 2
+compound 3
 counterquestion 1
 coathangers 3
 colligation 2
@@ -18892,7 +18892,7 @@ colistin
 coypou 2
 colitic
 colitises
-colyum
+colyum 1
 calcographer 1
 climbs 2
 coliuria 1
