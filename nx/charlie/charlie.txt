@@ -5922,7 +5922,7 @@ chivy 2
 catfacing 1
 catfall 1
 catfalls
-catfight
+catfight 1
 creeled 2
 catfish
 catfoot 1
@@ -10954,7 +10954,7 @@ chiromantic 1
 cabret 2
 cicatrixes 1
 chiromantis 1
-chirometer 2
+chirometer 3
 chiromys
 cheetal
 cryostase
@@ -15677,7 +15677,7 @@ clavated
 cytoryctes 1
 cital 2
 clubbability 3
-cellarmen
+cellarmen 1
 camwood 2
 clavelization 1
 clavelize 2
@@ -23085,7 +23085,7 @@ cornwallis 1
 consortship 3
 cfm
 consoude 2
-choosey
+choosey 1
 ceratosa
 consound
 conspecies 2
