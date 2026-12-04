@@ -5332,7 +5332,7 @@ fldxt 1
 frower 5
 featherweight 2
 flayflint 4
-fleabag 6
+fleabag 7
 fusillade 6
 faintheart 1
 furciform 7
@@ -11653,7 +11653,7 @@ fust 5
 federational
 furbishing 2
 filamented 3
-funerealness 1
+funerealness 2
 fusus 2
 feedlot 2
 fanion 2
