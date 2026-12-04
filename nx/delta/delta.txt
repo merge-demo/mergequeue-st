@@ -2696,7 +2696,7 @@ decor 1
 diplopic 1
 dappledness 3
 decurves
-decorable 1
+decorable 2
 deist
 delectable 4
 duetto 3
@@ -3067,7 +3067,7 @@ disquietingly 4
 durion 1
 deadliness 3
 downbent
-doohickus
+doohickus 1
 dentaria 3
 defacer 1
 danes
@@ -11230,7 +11230,7 @@ discamp 2
 drawstring 3
 discanted 3
 dermochelys
-decompoundable 2
+decompoundable 3
 dissembling 3
 dropt 1
 duckwheat 1
