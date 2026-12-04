@@ -9020,7 +9020,7 @@ emlen 2
 eleoplast 3
 endothermic 4
 exocyclic 2
-equiglacial 1
+equiglacial 2
 episcenium
 eperotesis 1
 ethyldichloroarsine 3
@@ -10369,7 +10369,7 @@ excepter 2
 entropion 4
 ethnogeographer 1
 electrocataphoretic 4
-explains 4
+explains 5
 eversible 4
 eternize 4
 epiphenomenalist 3
