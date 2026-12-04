@@ -9413,7 +9413,7 @@ dowerless 2
 dredge 3
 dismountable
 diffusions
-diffusive 3
+diffusive 4
 diffusors 1
 dalan 2
 dentolingual 1
@@ -9601,7 +9601,7 @@ dihedron 3
 dhootie 1
 dodecatemory
 diplobacterium
-disruption 2
+disruption 3
 dihybridism 1
 dihybrids 2
 disfunctions
