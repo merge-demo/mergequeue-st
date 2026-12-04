@@ -8475,7 +8475,7 @@ bootjack 2
 behint 4
 bokos 1
 bouteloua 3
-bals
+bals 1
 bosonic 2
 bilgeway 2
 bilharzial 1
