@@ -1245,7 +1245,7 @@ cnemic
 cynipidae
 chalcidica 1
 calefactory
-candlewood 2
+candlewood 3
 calefactories 2
 calefy 1
 caprice 2
@@ -5922,7 +5922,7 @@ chivy 2
 catfacing 1
 catfall 1
 catfalls
-catfight
+catfight 1
 creeled 2
 catfish
 catfoot 1
@@ -15677,7 +15677,7 @@ clavated
 cytoryctes 1
 cital 2
 clubbability 3
-cellarmen
+cellarmen 1
 camwood 2
 clavelization 1
 clavelize 2
