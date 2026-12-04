@@ -3736,7 +3736,7 @@ baddest 2
 batting 2
 battings 3
 battledores 1
-bywork 1
+bywork 2
 barotraumata
 bronteon 1
 battlefronts 2
@@ -4075,7 +4075,7 @@ bottlefuls 2
 beamman 1
 bhakta 2
 buckwash 2
-bskt 1
+bskt 2
 baragnosis 1
 blitzkrieged 3
 beams 5
@@ -11561,7 +11561,7 @@ bestows 2
 bocedization 1
 blup 2
 barbs 3
-busload
+busload 1
 blurbist 2
 bananist 3
 balladries 1
