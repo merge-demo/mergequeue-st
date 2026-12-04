@@ -3519,7 +3519,7 @@ bissext 5
 birdcall 2
 batched 1
 batcher 3
-bargemen
+bargemen 1
 bravissimo 4
 bogging 2
 bois
@@ -4695,7 +4695,7 @@ bicrons 2
 bipartile
 breakthroughes 3
 babyishness 1
-broadcloth 1
+broadcloth 2
 butylenes 3
 bedimming 2
 borotungstic 2
@@ -6056,7 +6056,7 @@ bemurmuring 1
 befooled 4
 bemuses 1
 belknap 2
-bol 3
+bol 4
 ballmine 1
 belswagger 5
 brainless 5
@@ -7148,7 +7148,7 @@ bogglingly
 boxiana 4
 babylonism
 besra 2
-berhymes 1
+berhymes 2
 bullyboys 3
 bawling
 bevatron 2
@@ -11906,7 +11906,7 @@ borgh 4
 benic 1
 bockey 1
 bloodleaf 2
-bench 3
+bench 4
 blitzing 4
 bethumping 2
 brulyies 1
@@ -13967,7 +13967,7 @@ becluster 2
 boxing 2
 boxmaker 2
 boxman 1
-bromatium 5
+bromatium 6
 bluntie 2
 barwise 4
 bacteriofluorescin 2
