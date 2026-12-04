@@ -10627,7 +10627,7 @@ disapprove 2
 decarbonize 2
 dustcoat 5
 diploplaculate 5
-degarnish
+degarnish 1
 dolomize
 doon
 discoveries 3
