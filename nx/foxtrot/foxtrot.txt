@@ -1675,7 +1675,7 @@ fearless 3
 freighted 1
 forehammer 4
 fondlike 4
-frangible 2
+frangible 3
 ferrament 4
 fleeching 3
 furnace 7
@@ -6219,7 +6219,7 @@ foalfoot 1
 forefence 2
 fulgural 3
 flightily 1
-fairgrounds 2
+fairgrounds 3
 forlana 2
 foreshortens 2
 fatlings 2
@@ -9615,7 +9615,7 @@ figureless 2
 final 3
 fluter 2
 freebie 3
-frescos 1
+frescos 2
 farsi 6
 fleeciest 2
 freebooter 1
