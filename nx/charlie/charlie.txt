@@ -5922,7 +5922,7 @@ chivy 2
 catfacing 1
 catfall 1
 catfalls
-catfight
+catfight 1
 creeled 2
 catfish
 catfoot 1
@@ -15677,7 +15677,7 @@ clavated
 cytoryctes 1
 cital 2
 clubbability 3
-cellarmen
+cellarmen 1
 camwood 2
 clavelization 1
 clavelize 2
