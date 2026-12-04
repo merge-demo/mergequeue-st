@@ -5266,7 +5266,7 @@ excudate 3
 endoscope 2
 endoscopes 1
 equivocalities 2
-eradicators 3
+eradicators 4
 egeran 2
 emmeniopathy 3
 endoscopies 4
@@ -7922,7 +7922,7 @@ expander 3
 epinaos 1
 eirack 2
 estab 1
-eliminand
+eliminand 1
 enomaniac
 epidermous 4
 expenselessness 3
