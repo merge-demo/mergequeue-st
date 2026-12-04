@@ -396,7 +396,7 @@ ganymedes 5
 gains 3
 goalposts 4
 glandulation 1
-gilsonite 1
+gilsonite 2
 gorgon 5
 gunl 4
 geostrategy 2
@@ -1080,7 +1080,7 @@ groundway 1
 gypsums 6
 gegenion 5
 glares 3
-guarding 3
+guarding 4
 graphicness 3
 galactolipin 3
 goularo 4
@@ -1478,7 +1478,7 @@ gymnarchus 1
 gluconate 7
 galosh 2
 gastrulae 1
-gasifies 3
+gasifies 4
 glengarry 7
 gasterolichenes 4
 grainier 2
@@ -3439,7 +3439,7 @@ gip 9
 glathsheim 4
 girny 5
 gilts 5
-gynandromorphism 3
+gynandromorphism 4
 gemul 4
 gewgawry 5
 gyrfalcon 2
@@ -5231,7 +5231,7 @@ garboards 1
 glooming 2
 guaranies 1
 guarea 1
-glister 6
+glister 7
 graphologists 2
 grenier 7
 gryllotalpa 4
@@ -9906,7 +9906,7 @@ gratulatorily 2
 genitory 3
 genevese 1
 girderless 5
-glebes 2
+glebes 3
 geoparallelotropic 7
 gleaming 5
 gateway 5
