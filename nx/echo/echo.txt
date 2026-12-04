@@ -1809,7 +1809,7 @@ effervescive 3
 ensouling 5
 egestion 2
 encipherer
-elench
+elench 1
 episporium 5
 eurypterida 5
 ethylamin 2
@@ -2670,7 +2670,7 @@ engenderment 4
 exhort
 exdelicto 4
 epispadia 3
-electrotherapeutical 2
+electrotherapeutical 3
 entrep 3
 estampie 4
 euchite 1
@@ -7927,7 +7927,7 @@ enomaniac
 epidermous 4
 expenselessness 3
 epineuneuria 3
-evolutionary 1
+evolutionary 2
 epineurium 3
 enclaving 3
 ergotinine 2
@@ -13576,7 +13576,7 @@ encarpi 1
 elflock 3
 eutaxie 3
 excitements 4
-enlightening
+enlightening 1
 earthquakes 5
 experimentor 4
 exuviae
@@ -14122,7 +14122,7 @@ entrancements 2
 extrinsically 5
 extrinsication 2
 enthralls 3
-exhortatively 4
+exhortatively 5
 extremist 4
 employes 4
 extrorse 2
