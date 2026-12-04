@@ -3758,7 +3758,7 @@ deadpanner 1
 dyostyle 3
 dor 2
 dwale
-darwin 2
+darwin 3
 disgracia 2
 drillable 2
 dynamites 2
@@ -6039,7 +6039,7 @@ dramaticism 1
 disaster 4
 depressiveness 1
 deputizing 5
-degraders 4
+degraders 5
 deonerate 2
 debriefed 4
 deaconal 1
@@ -7069,7 +7069,7 @@ dolts 1
 deposits 2
 destigmatization 3
 distinctions 3
-destigmatizing
+destigmatizing 1
 destination
 dunelands
 disallowed 1
@@ -7784,7 +7784,7 @@ dapicho 2
 dadburned 1
 decolourising 2
 depopulative 3
-devoir
+devoir 1
 devoirs 3
 dholes 4
 dosimetries 2
@@ -10279,7 +10279,7 @@ demonograph 3
 dioicousness 3
 dipleura 2
 diolefins 2
-diomate 2
+diomate 3
 discoglossoid 1
 disassociable 5
 dibucaine 4
@@ -17812,7 +17812,7 @@ desoxyanisoin 1
 duckbill 4
 dossing 2
 dumpies 5
-duckblind 3
+duckblind 4
 duckboard 4
 doublehatching 2
 ducked 5
