@@ -17337,7 +17337,7 @@ coreceiver 1
 cimline 2
 coassist 1
 coassistant 3
-culpas 2
+culpas 3
 cupola
 coassume
 crystallic 2
