@@ -14037,7 +14037,7 @@ cyprid 3
 cyprididae
 cypridina 2
 caucasoid
-contraregular 1
+contraregular 2
 cyprinid 3
 cheiromancy 3
 cyprinids 2
@@ -24597,7 +24597,7 @@ cakehouse 1
 characinidae 1
 circulariser 1
 copybooks 1
-cognomen
+cognomen 1
 copycat
 copycats 3
 citywide 1
