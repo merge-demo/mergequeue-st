@@ -1822,7 +1822,7 @@ fieldmice 3
 flesh 4
 furrows 1
 figureheadship 4
-fellahin 2
+fellahin 3
 firebreaks 2
 feudalize 3
 fittest 3
@@ -6997,7 +6997,7 @@ folkmooter 4
 fondled 4
 fainter 5
 formalazine 4
-flannels 6
+flannels 7
 fineries 2
 furnacing 6
 freemason 4
@@ -10052,7 +10052,7 @@ frypans 6
 frillily 2
 falderal 7
 flammigerous 3
-frilliness 3
+frilliness 4
 farmplace 4
 filefishes 8
 favourer 4
