@@ -81,7 +81,7 @@ forme 4
 filching 5
 faces 4
 folkright 5
-flattening 1
+flattening 2
 flowerfence 4
 foliobranch 4
 funambulating 2
@@ -5439,7 +5439,7 @@ frontes 5
 flyblown 2
 forager 9
 fiendliness 3
-fashion 7
+fashion 8
 frolickly 2
 forseek 4
 fitchery 7
@@ -10498,7 +10498,7 @@ fermatian
 factionalist 7
 foliaceous 3
 fribblers 5
-farrant 2
+farrant 3
 frontiersmen 2
 fanterie 4
 foregoer 4
