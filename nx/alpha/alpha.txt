@@ -1385,7 +1385,7 @@ aug 1
 aqueducts 2
 accelerators 4
 amlet 1
-aumbries 1
+aumbries 2
 accelerometer
 accelerometers 2
 anticatholic 1
@@ -9096,7 +9096,7 @@ anthracoid 3
 alloxuraemia 2
 alveolary
 anadicrotic
-alphyl
+alphyl 1
 antiantibody 1
 amidoacetal 3
 anaeroplastic 3
