@@ -4523,7 +4523,7 @@ aduncate
 azolla 3
 accumulate 1
 assaut 2
-advects
+advects 1
 adventitial 1
 anhydrating 2
 aerobiotically 2
@@ -5525,7 +5525,7 @@ aloe 1
 afterclause 3
 aftercome 2
 australasian 1
-acrostichic 1
+acrostichic 2
 aftercooler 1
 autocollimate 3
 ack
@@ -7183,7 +7183,7 @@ akroter 2
 aktistetae
 aku 3
 akule
-appalto 2
+appalto 3
 assignation
 al 1
 archaeus 3
@@ -17878,7 +17878,7 @@ arenose 2
 agisms 3
 athrepsia 1
 anoxemic 2
-arcs 1
+arcs 2
 apprenticement 1
 agnostic 1
 apprenticeships 3
@@ -20714,7 +20714,7 @@ allice 1
 affrap 1
 anamnesis 1
 articulations 3
-abumbral 4
+abumbral 5
 articulative 3
 anteroventrally 4
 alody 1
