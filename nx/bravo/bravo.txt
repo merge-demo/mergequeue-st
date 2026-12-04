@@ -3960,7 +3960,7 @@ bassette
 bunch
 bristols 1
 behelp 1
-bdellovibrio 3
+bdellovibrio 4
 brushbird 2
 bakerite
 butanes 1
@@ -6166,7 +6166,7 @@ blacker
 beneficialness 2
 bloodthirsting 4
 banlieue 1
-brassiest 4
+brassiest 5
 bassorin 3
 bethflower 4
 benefit 4
@@ -9642,7 +9642,7 @@ byblis 2
 bothridia 2
 bishop 2
 bummer 1
-baskonize 2
+baskonize 3
 bientt 2
 bichromic 1
 backbeats
@@ -11176,7 +11176,7 @@ bitewings 4
 breveted 3
 boronia 1
 bumelia 5
-brutalised 1
+brutalised 2
 bailee 5
 bushgoat
 biquadratic 2
@@ -11465,7 +11465,7 @@ bromisms 2
 bathflower 1
 beaverkill 1
 bluesmen 2
-bluestems 2
+bluestems 3
 byzantium
 beguiles 4
 bigeneric 2
@@ -13109,7 +13109,7 @@ brothiest 4
 batteling 3
 backfurrow 6
 buggering
-bodyguard 4
+bodyguard 5
 borid 3
 bacterioscopist 2
 bromisation 3
