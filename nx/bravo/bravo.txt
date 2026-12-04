@@ -1589,7 +1589,7 @@ blowtube 4
 ballgame 3
 ballhooter 4
 backslash 5
-brainwashers 1
+brainwashers 2
 balli 2
 burmanniaceous 1
 burlesques 1
@@ -2327,7 +2327,7 @@ barbequed 2
 barber 1
 bordrag 1
 businessese 2
-bizet 2
+bizet 3
 botryomyces 8
 bands 1
 betokened 4
@@ -4552,7 +4552,7 @@ bienness 2
 biradiated 2
 bathroot 2
 bater 1
-bool 2
+bool 3
 bedabble 2
 beagles 1
 barricadoed 3
@@ -4991,7 +4991,7 @@ beladied
 basement 4
 bluebeardism 5
 belleric 1
-beermaker 2
+beermaker 3
 beermonger 2
 bumpoff 1
 beefers 2
@@ -11683,7 +11683,7 @@ bdellatomy 1
 bedding 2
 beneficience 1
 bribability
-boattail 2
+boattail 3
 byeworkman 3
 barbouillage
 blazoners 1
@@ -12397,7 +12397,7 @@ bombardelle 3
 bon 1
 backrope
 barenesses 5
-bonacis 5
+bonacis 6
 bootblack 1
 bonagh 3
 bonang 2
