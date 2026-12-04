@@ -3380,7 +3380,7 @@ arrestors 4
 abiogenous 1
 aerology 1
 adays 3
-adjustors 2
+adjustors 3
 agrestal 2
 acecaffine 2
 agnizing 5
@@ -17043,7 +17043,7 @@ albus 6
 ascitic 1
 auriscalp 1
 apocynthion 2
-apocynthions
+apocynthions 1
 apocyte 2
 apocopate
 audiometrist 2
