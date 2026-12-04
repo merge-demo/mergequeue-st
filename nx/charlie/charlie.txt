@@ -5922,7 +5922,7 @@ chivy 2
 catfacing 1
 catfall 1
 catfalls
-catfight
+catfight 1
 creeled 2
 catfish
 catfoot 1
