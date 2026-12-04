@@ -81,7 +81,7 @@ forme 4
 filching 5
 faces 4
 folkright 5
-flattening 1
+flattening 2
 flowerfence 4
 foliobranch 4
 funambulating 2
@@ -1964,7 +1964,7 @@ feeb
 feeblemindedly 3
 femaleness 2
 flowerlike 5
-festshrifts 5
+festshrifts 6
 francia 7
 fainaiguing 1
 forbite 1
@@ -3351,7 +3351,7 @@ fulmined 3
 fiedlerite 3
 flooding 2
 fiel 6
-falconer 2
+falconer 3
 forgetive 5
 firmisternia 1
 fieldish 4
@@ -5439,7 +5439,7 @@ frontes 5
 flyblown 2
 forager 9
 fiendliness 3
-fashion 7
+fashion 8
 frolickly 2
 forseek 4
 fitchery 7
@@ -6890,7 +6890,7 @@ feretrum 3
 fatuous 3
 fornacic 1
 forebackwardly 2
-farmout 3
+farmout 4
 farris 1
 flammeous 1
 fidepromission 6
@@ -8701,7 +8701,7 @@ foretastes 2
 flanched 3
 folkboat 5
 featherbrained 5
-fields 1
+fields 2
 fortaxed 3
 foederati 4
 foozled 3
@@ -10286,7 +10286,7 @@ fjarding 3
 firiness 5
 fishweed 2
 fennecs 3
-flamingoes 1
+flamingoes 2
 fordid 5
 filled 3
 foundationed 3
