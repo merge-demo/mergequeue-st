@@ -4564,7 +4564,7 @@ coroner 1
 chartula 4
 citoler
 carnets 2
-carny 2
+carny 3
 coccostean
 capsule 2
 cromorne 2
@@ -5538,7 +5538,7 @@ coumbite 1
 cratometer
 cataclysmatist 3
 cataclysmic 1
-cataclysmically 2
+cataclysmically 3
 chichi 1
 crowboot 1
 cpm
@@ -6072,7 +6072,7 @@ catkinate 1
 catkins 1
 curatory
 candify 1
-catlike 1
+catlike 2
 crowns
 catling 2
 catlings 2
@@ -15939,7 +15939,7 @@ clergy
 clergyable 3
 cotoneaster 2
 clergylike 2
-cyclos 1
+cyclos 2
 clergymen
 chandleries 1
 clergion 1
@@ -19702,7 +19702,7 @@ combatable 1
 chroma 2
 chrismale
 combatant
-cimbalom 3
+cimbalom 4
 combater
 combaters 1
 combating 1
