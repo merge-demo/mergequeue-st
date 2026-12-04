@@ -7313,7 +7313,7 @@ animas 3
 alarum 1
 alarumed 1
 antitypically 2
-alaruming
+alaruming 1
 astrand 3
 antepaschel 2
 aerotropic 2
@@ -10181,7 +10181,7 @@ antithetically 4
 acraein
 antennata 3
 ambulancer
-ambulated 1
+ambulated 2
 atropinism 5
 alkalimetrically 1
 anisogamy
