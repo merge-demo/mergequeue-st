@@ -1800,7 +1800,7 @@ fetisher 5
 fallage 3
 freeboard 4
 fores 2
-ferninst 5
+ferninst 6
 forbesite 1
 folkmots 7
 flak 7
@@ -7239,7 +7239,7 @@ foreground
 footpad 2
 farfetchedness 1
 fatidically 1
-favellidia 2
+favellidia 3
 feodary 6
 flaxboard 2
 forepeak 2
