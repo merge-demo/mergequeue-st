@@ -4564,7 +4564,7 @@ coroner 1
 chartula 4
 citoler
 carnets 2
-carny 2
+carny 3
 coccostean
 capsule 2
 cromorne 2
@@ -15939,7 +15939,7 @@ clergy
 clergyable 3
 cotoneaster 2
 clergylike 2
-cyclos 1
+cyclos 2
 clergymen
 chandleries 1
 clergion 1
