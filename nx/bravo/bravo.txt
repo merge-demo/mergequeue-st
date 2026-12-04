@@ -1589,7 +1589,7 @@ blowtube 4
 ballgame 3
 ballhooter 4
 backslash 5
-brainwashers 1
+brainwashers 2
 balli 2
 burmanniaceous 1
 burlesques 1
@@ -4552,7 +4552,7 @@ bienness 2
 biradiated 2
 bathroot 2
 bater 1
-bool 2
+bool 3
 bedabble 2
 beagles 1
 barricadoed 3
