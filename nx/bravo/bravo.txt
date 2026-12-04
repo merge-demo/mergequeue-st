@@ -66,7 +66,7 @@ backout 1
 bogfern 3
 bigness
 beanballs 4
-babelet 3
+babelet 4
 balata 1
 boycotts 1
 barouches 1
@@ -888,7 +888,7 @@ bagful
 baggagemaster 1
 bedamning 2
 brachydome 1
-baggager 2
+baggager 3
 benzidin 1
 benzalcohol 3
 beffroy 4
@@ -2444,7 +2444,7 @@ bolection 5
 butterwort 2
 bummalo 4
 benzpinacone 3
-bums 1
+bums 2
 bareca 6
 briar 2
 barefaced 3
@@ -3883,7 +3883,7 @@ belvidere 2
 boxbush
 bedaggered 2
 breastless 1
-benzoate 1
+benzoate 2
 birthbed 1
 barnacles 1
 bullpouts 2
@@ -5274,7 +5274,7 @@ burrier 1
 beggary 4
 beeriest
 bicrescentic 3
-bringsel 2
+bringsel 3
 beggarlike 4
 boshas 3
 bullom 3
@@ -6170,7 +6170,7 @@ brassiest 5
 bassorin 3
 bethflower 4
 benefit 4
-benefited 2
+benefited 3
 bromizer 1
 blackhead 3
 bashyle 2
@@ -9475,7 +9475,7 @@ basaltine 2
 bemedaled 2
 bashes 3
 birma 3
-busted 2
+busted 3
 baconianism 7
 banya 2
 bipunctal 1
@@ -9572,7 +9572,7 @@ breeching 1
 bisantler 4
 budgets 2
 bothridium
-barque 2
+barque 3
 burucha 3
 bogue 1
 betaking 6
@@ -11907,7 +11907,7 @@ benic 1
 bockey 1
 bloodleaf 2
 bench 4
-blitzing 4
+blitzing 5
 bethumping 2
 brulyies 1
 boerhavia 4
@@ -13785,7 +13785,7 @@ blesseder 2
 bedlam 3
 bogs 5
 boatful 4
-brontide 1
+brontide 2
 brachydactyly 2
 berserker 3
 bushment 1
@@ -15976,7 +15976,7 @@ bidimensional 1
 belated 1
 bronchiolar 1
 brontoscopy 1
-bronchioli 3
+bronchioli 4
 bronchiospasm 2
 bronchitic
 bronchitis 4
@@ -16279,7 +16279,7 @@ bilithon 3
 blackit 3
 boreens 4
 blanketmaking 4
-brownnose 2
+brownnose 3
 bereavements 1
 brassy 2
 brownnoser 2
