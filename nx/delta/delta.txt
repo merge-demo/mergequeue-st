@@ -11230,7 +11230,7 @@ discamp 2
 drawstring 3
 discanted 3
 dermochelys
-decompoundable 2
+decompoundable 3
 dissembling 3
 dropt 1
 duckwheat 1
@@ -14099,7 +14099,7 @@ district 2
 districting 1
 defoaming 2
 decarnate 1
-doree 2
+doree 3
 divoto 3
 deltarium 1
 diisatogen 1
