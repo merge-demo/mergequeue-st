@@ -4373,7 +4373,7 @@ fishbolts 6
 flechette 3
 funt 7
 flagged 4
-frenums 1
+frenums 2
 fishbowls 4
 forky 6
 fisheyes 7
@@ -5332,7 +5332,7 @@ fldxt 1
 frower 5
 featherweight 2
 flayflint 4
-fleabag 6
+fleabag 7
 fusillade 6
 faintheart 1
 furciform 7
@@ -9152,7 +9152,7 @@ frenetics 4
 formity 3
 follows 3
 furtum 1
-fortresses 1
+fortresses 2
 fichteanism 5
 fantasias 3
 fortifies 3
@@ -10999,7 +10999,7 @@ finland 2
 firebolt 4
 fleshlier 6
 furmities 5
-flatuous 4
+flatuous 5
 floricin 4
 fumatoria 1
 flob 1
