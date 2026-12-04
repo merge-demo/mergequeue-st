@@ -2150,7 +2150,7 @@ goniostat 5
 goldfinches 2
 galliards 3
 gametange 4
-glistening 4
+glistening 5
 glisters 2
 gebbie 4
 guardians 5
@@ -4040,7 +4040,7 @@ gratten 2
 gossamers 3
 gelechiid 4
 goosemouth 3
-gaulic 5
+gaulic 6
 gamekeeper 3
 gaufer 3
 gimleteyed 6
@@ -9516,7 +9516,7 @@ gawish 2
 grimp 4
 giftbook 2
 gymnosporous 2
-granting 5
+granting 6
 guiltiness 2
 gainor 1
 gammaroid 2
