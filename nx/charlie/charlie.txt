@@ -5446,7 +5446,7 @@ castled 2
 castlelike 1
 clitocybe 3
 castles
-cortaderia
+cortaderia 1
 cordies 1
 castlet 1
 candlesticked 1
@@ -6024,7 +6024,7 @@ cardinalated 4
 cryptostomata 1
 calendarial 1
 catholicalness 2
-chalkography 1
+chalkography 2
 catholicisation
 chiroplasty 2
 choreographs 1
@@ -11600,7 +11600,7 @@ cholecystolithiasis 1
 cholecystostomy 1
 cholecystotomy 1
 choledochal 1
-culpability 4
+culpability 5
 colpeurysis 1
 conformate 3
 collectorship 1
@@ -28529,7 +28529,7 @@ credencive 2
 credenda
 confluently 1
 cassada 1
-credentialed 3
+credentialed 4
 countercampaign 1
 croomia 2
 cueva 1
