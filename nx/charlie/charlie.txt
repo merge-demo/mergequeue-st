@@ -2930,7 +2930,7 @@ cantankerous
 capsizable 2
 cantankerously 1
 counteractive 1
-chonicrite
+chonicrite 1
 colourableness 1
 cantara 1
 cantare 1
@@ -4295,7 +4295,7 @@ concorporation
 carex 1
 cottages 2
 carfare 1
-carfares
+carfares 1
 carfloat 2
 conservatoire 2
 crenic 2
@@ -4564,7 +4564,7 @@ coroner 1
 chartula 4
 citoler
 carnets 2
-carny 2
+carny 3
 coccostean
 capsule 2
 cromorne 2
@@ -14307,7 +14307,7 @@ clavierist
 cautelous 1
 circumpose 1
 condite 1
-circumquaque 1
+circumquaque 2
 circumradius 2
 circumradiuses 2
 charitable 1
@@ -30504,7 +30504,7 @@ cocceian
 cuartilla
 circumbuccal 1
 cub 2
-cuba 1
+cuba 2
 cubages 1
 cubicovariant 1
 corozos 3
