@@ -1341,7 +1341,7 @@ galligaskins 2
 glycosine 1
 growingupness 3
 garlandless 4
-ganocephalan 3
+ganocephalan 4
 guillotiner 6
 greenalite 2
 galvanist 2
@@ -1594,7 +1594,7 @@ geoff 4
 gobiesocidae 2
 gingili 3
 gametogenesis 2
-gaunted
+gaunted 1
 giblet 3
 gastreas 3
 gyrinid 6
@@ -3418,7 +3418,7 @@ gila 2
 gestalt 3
 gestaltist
 gallicisms 2
-gynecology 3
+gynecology 4
 grum 3
 gubernance 7
 gaveler 1
@@ -4667,7 +4667,7 @@ galeae 1
 gowland 6
 gite 4
 gonarthritis 2
-gnawn 3
+gnawn 4
 goodhearted 6
 groveled 5
 geniality 4
@@ -5121,7 +5121,7 @@ grasslands 4
 gyrophoraceae 7
 gemmy 1
 gos 6
-gesticulations 4
+gesticulations 5
 gastratrophia 2
 geckotian 3
 gossipred 8
