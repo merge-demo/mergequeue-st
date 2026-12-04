@@ -1518,7 +1518,7 @@ fauterer 2
 fauteuil 4
 fussy 3
 foreteach 4
-farrow 2
+farrow 3
 forepayment 1
 fishbowl 3
 funk 3
@@ -2880,7 +2880,7 @@ forepreparation 2
 fetwa 4
 foreiron 6
 ferlies 5
-fetterlock 6
+fetterlock 7
 flatfish 1
 forewing 5
 foxship 5
@@ -7710,7 +7710,7 @@ fissidentaceae 2
 fogramite 2
 flowoff 3
 flarfish 3
-falsified 6
+falsified 7
 flawful 2
 finnack 5
 football 2
