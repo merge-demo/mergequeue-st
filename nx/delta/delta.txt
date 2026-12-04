@@ -9413,7 +9413,7 @@ dowerless 2
 dredge 3
 dismountable
 diffusions
-diffusive 3
+diffusive 4
 diffusors 1
 dalan 2
 dentolingual 1
@@ -9732,7 +9732,7 @@ decussated 3
 disilicane
 deerdrive 2
 dilates 2
-disapprovable 2
+disapprovable 3
 descender 2
 decolourization 3
 dilatometer 1
