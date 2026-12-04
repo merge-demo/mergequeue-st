@@ -8475,7 +8475,7 @@ bootjack 2
 behint 4
 bokos 1
 bouteloua 3
-bals
+bals 1
 bosonic 2
 bilgeway 2
 bilharzial 1
@@ -13580,7 +13580,7 @@ brogued 1
 brighella 1
 bioscopes 4
 bacchian 2
-blueleg 2
+blueleg 3
 ballproof 2
 brumbee 2
 bibliokleptomania 3
