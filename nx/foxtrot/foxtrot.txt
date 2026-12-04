@@ -2696,7 +2696,7 @@ fawner 2
 frizziness 1
 fervence 5
 ferventness 1
-frighteningness 1
+frighteningness 2
 floodwall 2
 fishify 3
 fuminess 2
@@ -8069,7 +8069,7 @@ favoured 2
 fredricite 1
 forestation
 faceup 1
-farriers 4
+farriers 5
 fructiculture 3
 foresteep 3
 flockmaster 3
@@ -10034,7 +10034,7 @@ fencings 5
 fliest 4
 fairness 6
 footprint 3
-footpaths 2
+footpaths 3
 foreshroud 2
 framableness 5
 fenceless 3
@@ -11156,7 +11156,7 @@ formylated 3
 forumize 2
 foreallot 6
 fanega
-fatbirds 3
+fatbirds 4
 freeings 4
 faiences 2
 fiats 3
