@@ -826,7 +826,7 @@ eloine 2
 ectiris 2
 etamines 1
 ectocarpus 2
-eriophorum 3
+eriophorum 4
 eosinophil 2
 ectocommensal 5
 ectocondylar 4
@@ -7400,7 +7400,7 @@ ephemeralities 1
 effluvial 3
 embattling 4
 ellerian
-ephemerid
+ephemerid 1
 ewe 2
 ephemeridae 3
 ephemeroptera 7
