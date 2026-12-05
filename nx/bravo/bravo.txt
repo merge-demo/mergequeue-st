@@ -5962,7 +5962,7 @@ belts
 boigid 2
 backstitches 2
 bloodspilling 2
-beadlike 3
+beadlike 4
 bionomy 5
 broads 4
 belute 7
@@ -11790,7 +11790,7 @@ becloaking
 br 4
 bluisness 3
 billingsgate 4
-buckwheat 5
+buckwheat 6
 bocasin 2
 bookshops 2
 baldachinos 3
