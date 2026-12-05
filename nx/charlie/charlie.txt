@@ -1858,7 +1858,7 @@ carucal 3
 cercelee 1
 camansi 1
 camara
-camarade
+camarade 1
 conciliar
 camarasaurus 2
 camarera 1
@@ -3319,7 +3319,7 @@ cystolithic 1
 crystalligerous 1
 crotchwood
 celebratory 3
-coilers 1
+coilers 2
 caplin 1
 caplins 3
 capmaking
@@ -8749,7 +8749,7 @@ crackup
 carpocapsa 1
 cognitives
 chapless
-chapleted
+chapleted 1
 countersmile 3
 clothesbasket 1
 corrugators
@@ -8898,7 +8898,7 @@ crutches 4
 caramboled 3
 charcoaly 2
 collecting 2
-closterium 1
+closterium 2
 croises 2
 chards 1
 coralliferous 1
@@ -24226,7 +24226,7 @@ compost 2
 cunning 1
 convocations 3
 crescendo 1
-convocative
+convocative 1
 cantabrize 3
 catbriers 1
 convoyed 2
