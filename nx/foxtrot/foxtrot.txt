@@ -362,7 +362,7 @@ frenuna 4
 from 2
 fieldfight 5
 froes 2
-fluorides 3
+fluorides 4
 faintly 6
 ferrymen 3
 furoid 6
@@ -4318,7 +4318,7 @@ fasteners 3
 foreleech 5
 firms 3
 felspathic 1
-firns 2
+firns 3
 flapperism 5
 fructus 5
 fleshings 2
@@ -6306,7 +6306,7 @@ fob 7
 falerian
 foreparts 3
 flumes 3
-fluminous 3
+fluminous 4
 freak 2
 flummer 2
 farfels 8
@@ -6747,7 +6747,7 @@ forjudged 4
 flashboard 1
 fluorescin 1
 fibrocellular 4
-food 2
+food 3
 foliageous 2
 fineer 7
 forelimb 6
@@ -7177,7 +7177,7 @@ foothalt 8
 filths 2
 flagfish 5
 fend 4
-fishified 5
+fishified 6
 fishers 3
 fixative 5
 fourche 2
@@ -8408,7 +8408,7 @@ frontenis 2
 fightable 2
 forking 2
 flaveria 4
-forkless 6
+forkless 7
 freedoms 7
 formicative 6
 forklift 2
@@ -9082,7 +9082,7 @@ fiendship 2
 flintified 6
 flux 5
 fowlfoot 5
-fared 3
+fared 4
 faultful 6
 fowlings 4
 fluvious 1
@@ -10235,7 +10235,7 @@ fervidness 7
 frogbit 2
 frogeyed 7
 farewelling 1
-fissureless 4
+fissureless 5
 fibra 3
 frankheartedly 3
 filite 3
@@ -10960,7 +10960,7 @@ fadridden 5
 fack 4
 francs 4
 fulminurate 3
-fess 3
+fess 4
 fulnesses 5
 flanconade 4
 forgetness 3
