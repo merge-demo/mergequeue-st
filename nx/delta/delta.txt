@@ -3515,7 +3515,7 @@ defrayable 4
 disembarrassment 1
 dismissable 3
 doom 3
-drowsed 4
+drowsed 5
 desaturate 2
 desiccated 3
 defloration 2
