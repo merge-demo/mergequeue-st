@@ -9607,7 +9607,7 @@ bandlimits 4
 bisectors 1
 bisectrices 2
 bednighted 1
-busybodyness 1
+busybodyness 2
 bullheadedness 4
 bisects 3
 bottleflower 2
