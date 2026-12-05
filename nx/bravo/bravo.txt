@@ -672,7 +672,7 @@ bronchocavernous 4
 bynames 2
 bungles
 bkpr 6
-backbitten 2
+backbitten 3
 bacterized 2
 barefacedly
 brisk 1
@@ -765,7 +765,7 @@ bifrost 3
 badiaga 4
 boneshaw 1
 bannerman 1
-bushmanship 2
+bushmanship 3
 badigeon
 beadsman 2
 bowstrung 1
@@ -6101,7 +6101,7 @@ baronetising 2
 bulbel 2
 bhd 3
 barricader 2
-bend 4
+bend 5
 bub
 bendee 3
 bullwhips
@@ -8735,7 +8735,7 @@ barhopping 1
 bimetals 1
 bolsters 3
 bullishness 3
-babyfied
+babyfied 1
 brauneria 1
 barchans 2
 bimethyls 3
@@ -8913,7 +8913,7 @@ bowwoman 4
 bioclimatician 1
 bathwater 3
 bavoso
-blabber
+blabber 1
 bussed 3
 bioclimatologically 4
 bothropic 2
@@ -9315,7 +9315,7 @@ bleezy 2
 bobsled 3
 bulletwood 5
 bewet
-blendure 4
+blendure 5
 bipupillate 3
 bleaunt 6
 bagattini 3
@@ -12352,7 +12352,7 @@ bizygomatic 1
 bluefins
 bonifaces 4
 breakfasting 2
-bookmarker 4
+bookmarker 5
 bumbarge 2
 bombillas 4
 bacchantic 3
@@ -12824,7 +12824,7 @@ boominess 1
 becasse
 boomingly 3
 beamwork 1
-boronatrocalcite 2
+boronatrocalcite 3
 betalk 3
 boomkin 2
 bibliophobia 5
