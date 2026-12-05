@@ -362,7 +362,7 @@ frenuna 4
 from 2
 fieldfight 5
 froes 2
-fluorides 3
+fluorides 4
 faintly 6
 ferrymen 3
 furoid 6
@@ -6306,7 +6306,7 @@ fob 7
 falerian
 foreparts 3
 flumes 3
-fluminous 3
+fluminous 4
 freak 2
 flummer 2
 farfels 8
@@ -6747,7 +6747,7 @@ forjudged 4
 flashboard 1
 fluorescin 1
 fibrocellular 4
-food 2
+food 3
 foliageous 2
 fineer 7
 forelimb 6
