@@ -1503,7 +1503,7 @@ dbridement
 decidual 2
 dracma
 dc 3
-dcb 3
+dcb 4
 depressure 3
 deaccessioning 1
 dingbats 1
@@ -5635,7 +5635,7 @@ decerniture
 delineation
 depilitant 1
 deplace 2
-dermatine 1
+dermatine 2
 devests 5
 dipl
 disrobe 1
@@ -5805,7 +5805,7 @@ dragonfly 2
 dizdar 2
 dewaxing 1
 dags 1
-dermatocoptic 4
+dermatocoptic 5
 deprecable 3
 deprecating 2
 deiphobus 2
@@ -15589,7 +15589,7 @@ doorhead
 detergible 5
 dooring 2
 doorknob 1
-destinate
+destinate 1
 doormaid
 declasse 2
 dugong 5
