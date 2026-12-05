@@ -2678,7 +2678,7 @@ deconsecrate 4
 duels 2
 dareful 1
 deconsecrated 3
-demitrain 4
+demitrain 5
 deconsideration 1
 decontaminating 1
 diatessaron 2
@@ -2713,7 +2713,7 @@ decoration 2
 diogenic 1
 decorator 3
 deliberated
-dipcoat 2
+dipcoat 3
 disaffiliate 4
 devonshire 4
 dictates
@@ -13328,7 +13328,7 @@ disproves 1
 disprovide 1
 dispurse 2
 distillate 1
-destuffing 4
+destuffing 5
 dustpoint 1
 dispurvey 2
 disputability 4
