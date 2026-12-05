@@ -2359,7 +2359,7 @@ appling 1
 autophoby
 acidnesses 3
 acidology 4
-acidometer 1
+acidometer 2
 arioi 1
 afflation 2
 anacardium 3
@@ -3622,7 +3622,7 @@ adelarthra 3
 antinion 1
 assemblance 2
 alectryon 1
-ascosporous
+ascosporous 1
 apetalae
 acceptation 4
 accorporate 2
@@ -3793,7 +3793,7 @@ aerosphere 1
 agones 1
 adhaka
 atticized 2
-adhere
+adhere 1
 atticists
 adhered 2
 adherency
@@ -5647,7 +5647,7 @@ aftervision
 afterwale 1
 amnesics 1
 afterward 1
-afterwise 2
+afterwise 3
 afterwit
 afterwork 2
 agathodemon 1
@@ -7555,7 +7555,7 @@ arrested
 anchovies 1
 adaptor 1
 albuminofibrin 1
-albuminoid 2
+albuminoid 3
 abstract 2
 aurifying 1
 albuminometer 2
@@ -9108,7 +9108,7 @@ artabe 2
 appeasive
 allspice 2
 angulosity
-anticatalase
+anticatalase 1
 antiblock 2
 anticommunistical
 antivaccinist 3
@@ -10775,7 +10775,7 @@ alumetize 2
 anabolitic 2
 antaphrodisiac 1
 agrammaphasia 1
-alevins 2
+alevins 3
 anthophorous 1
 amire 2
 anthracometric 2
@@ -17119,7 +17119,7 @@ acmes 2
 antibody 5
 appendicle
 apogamies
-antirecruiting 2
+antirecruiting 3
 alebion 1
 archfool
 allotropism 1
@@ -19127,7 +19127,7 @@ archwag 3
 arceuthobium
 aargh
 anciens 2
-arcifera 2
+arcifera 3
 arcifinious 3
 alluvion
 arciform
@@ -19899,7 +19899,7 @@ adjuration
 armorials 1
 arkansawyer 3
 armorican 1
-adenofibrosis
+adenofibrosis 1
 anagnorisis 3
 apperceived
 animalculism 2
@@ -20071,7 +20071,7 @@ adeliza 1
 around
 atheromasia 1
 aschistic 3
-acantharia 6
+acantharia 7
 archespores 5
 adenization 1
 anthomyia 2
@@ -23409,7 +23409,7 @@ anility 3
 artophorion 1
 auding 1
 audiology 3
-alphonsism 1
+alphonsism 2
 aldermanical 2
 acca
 audiological
