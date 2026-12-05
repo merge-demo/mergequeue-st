@@ -638,7 +638,7 @@ abolish 3
 autovaccine
 abolished 2
 aves 2
-antidiphtheric 2
+antidiphtheric 3
 acacetin 1
 amatols 2
 atelomitic 2
@@ -1043,7 +1043,7 @@ antimethodic 2
 anablepses
 amyloidal 1
 apoda 3
-abstractor 4
+abstractor 5
 andorobo
 answerless 1
 aulacomnium 1
@@ -9638,7 +9638,7 @@ amarna 3
 agrom 1
 alumic 1
 abesse
-alumiferous 3
+alumiferous 4
 assument 1
 amygdaliform 1
 abominates 1
@@ -10836,7 +10836,7 @@ alboin 1
 aminogen
 anticonstitutionalist 1
 ammiaceous
-acidosis 1
+acidosis 2
 aspergillum 2
 arrowed 4
 amminolytic 1
@@ -11140,7 +11140,7 @@ airer 2
 abnegations 3
 ampelographist 2
 ascensional 3
-ampelograpny 1
+ampelograpny 2
 aquincubitalism 2
 ampelopsidin
 alloyage
@@ -14056,7 +14056,7 @@ aculeolus 2
 aldamin 4
 abstemious 7
 atomize
-antebellum
+antebellum 1
 areic
 allutterly 2
 aht
@@ -16291,7 +16291,7 @@ anilid 2
 antitintinnabularian 1
 averroist 1
 antitypal
-antityphoid 2
+antityphoid 3
 amaroid 1
 ankyloproctia 1
 antitypical 3
@@ -22036,7 +22036,7 @@ ascriptitii 2
 asswages 2
 asepticism 4
 anteprostate 1
-astable
+astable 1
 aedeagus 2
 astay 3
 anisometropic 2
@@ -22480,7 +22480,7 @@ anisostemonous 3
 astrut 2
 agronomical 2
 aprendiz 1
-astutious 3
+astutious 4
 achime
 asudden 2
 acetotoluide
@@ -23434,7 +23434,7 @@ auditing 3
 aftersong 2
 alkalescency 1
 abelmosks 1
-agnail 2
+agnail 3
 advenience
 antifeminist 1
 apportioned
@@ -23632,7 +23632,7 @@ auramine 3
 aurang 1
 aborters 1
 alleviates 1
-allogeneous 3
+allogeneous 4
 articulable
 aurate
 aureate
@@ -23697,7 +23697,7 @@ algorism 3
 auriflamme 1
 authorize 1
 aurigerous 5
-aurigraphy
+aurigraphy 1
 aurotellurite
 akanekunik
 aurilave 2
@@ -24402,7 +24402,7 @@ antiquarianism
 anthracometer 4
 ambushing 3
 autosyn
-alluded 2
+alluded 3
 auksinai 1
 autosyndesis 1
 appreciable 3

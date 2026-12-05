@@ -1055,7 +1055,7 @@ expeditive 1
 embase 2
 epicondylar 3
 embeddable 4
-epistolic
+epistolic 1
 echinology 3
 elective 1
 euchred 2
@@ -1298,7 +1298,7 @@ effective 4
 euryphagous 3
 exposure 4
 ecuadoran 7
-epimachinae 1
+epimachinae 2
 entomologists
 extrapolating 2
 episynaloephe 3
@@ -1558,7 +1558,7 @@ extraversion 3
 encampment 4
 epinasty 2
 envigor 4
-exogeny
+exogeny 1
 exaggeratedness 2
 euosmite 3
 enterokinetic 4
@@ -4030,7 +4030,7 @@ epigaea 3
 enates 1
 ejaculate 6
 empirema 1
-estately 4
+estately 5
 exopoditic 4
 elsewhen
 evangelizes 2
@@ -4249,7 +4249,7 @@ encephaloscopy 3
 emulsions 3
 equidistantial
 emacerated 3
-effluxes 1
+effluxes 2
 emphasise 2
 extoller 3
 emulsoids 3
@@ -4765,7 +4765,7 @@ encompassment 4
 excusation 2
 episiotomy 3
 embosks 1
-encores 2
+encores 3
 enemas 2
 excitive 1
 epicranium 3
@@ -5180,7 +5180,7 @@ encinder 2
 expatriation
 emagram
 etiotropically 2
-explodes 4
+explodes 5
 endopathic 4
 endopelvic
 encyclopaedist 1
@@ -6026,7 +6026,7 @@ entrepreneuses 3
 epistolical 3
 epistles 2
 edgemaker 2
-ecumenopolis 4
+ecumenopolis 5
 escroll 3
 exhusband 5
 elastin 3
@@ -13190,7 +13190,7 @@ elengeness 3
 earclip 4
 epigynous 6
 edema 1
-endognathal
+endognathal 1
 edriophthalmic 3
 eurhodol 2
 expertness 3
@@ -13201,7 +13201,7 @@ enfeature 3
 eximidus 3
 excubitorium 4
 entailment 6
-embroil 2
+embroil 3
 expressibly 4
 etymon 3
 enties 3
@@ -13739,7 +13739,7 @@ extrajudicially 2
 excursionize 2
 epitaxy 3
 expiatist 4
-ell 1
+ell 2
 ermanaric 3
 enfasten 4
 epiplasm 2
