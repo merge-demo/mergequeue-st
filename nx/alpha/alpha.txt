@@ -19248,7 +19248,7 @@ autotypes 2
 areal 2
 albified
 areasoner 2
-archibenthic
+archibenthic 1
 arecain 3
 arecas 3
 atmolyzer 1
