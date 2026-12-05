@@ -718,7 +718,7 @@ dopester 3
 dendrologist 1
 diatom 1
 dyspnoeas 3
-deadmelt 5
+deadmelt 6
 doorplates 3
 danceability 4
 danceable 1
@@ -11077,7 +11077,7 @@ discernibility
 dulled 4
 dorhawk 1
 disarticulating 3
-disarticulation 6
+disarticulation 7
 detruded 2
 disarticulator
 disasinize 4
@@ -15132,7 +15132,7 @@ dotish 3
 doitkin 4
 dojigger 1
 deprogramming 2
-debituminization
+debituminization 1
 doketic 2
 dokmarok 1
 decart
