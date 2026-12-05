@@ -1558,7 +1558,7 @@ extraversion 3
 encampment 4
 epinasty 2
 envigor 4
-exogeny
+exogeny 1
 exaggeratedness 2
 euosmite 3
 enterokinetic 4
@@ -4030,7 +4030,7 @@ epigaea 3
 enates 1
 ejaculate 6
 empirema 1
-estately 4
+estately 5
 exopoditic 4
 elsewhen
 evangelizes 2
@@ -4498,7 +4498,7 @@ ecclesiastic 1
 elevatedness 2
 externize 4
 enureses 2
-emplaned 2
+emplaned 3
 embarkation 4
 edomite 4
 ethics
@@ -4765,7 +4765,7 @@ encompassment 4
 excusation 2
 episiotomy 3
 embosks 1
-encores 2
+encores 3
 enemas 2
 excitive 1
 epicranium 3
@@ -7117,7 +7117,7 @@ enwinding 3
 elemis 4
 entomoid 2
 emboltement 6
-enwing 1
+enwing 2
 ecclesiasticus 4
 enamines 2
 eyedness 2
@@ -9366,7 +9366,7 @@ epoptic 2
 erythrolitmin 3
 eventail 2
 embolies 1
-eucleid 3
+eucleid 4
 edifyingness 5
 ebdomade 3
 enteromesenteric 2
@@ -13739,7 +13739,7 @@ extrajudicially 2
 excursionize 2
 epitaxy 3
 expiatist 4
-ell 1
+ell 2
 ermanaric 3
 enfasten 4
 epiplasm 2
