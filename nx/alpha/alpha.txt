@@ -3780,7 +3780,7 @@ afterpressure
 ambisexual 1
 antesternum
 affectionate 2
-adevism 3
+adevism 4
 adfected 2
 aburabozu 1
 adfluxion 1
@@ -4400,7 +4400,7 @@ autotriploid 5
 adsorbability
 archpuritan 3
 allocryptic 2
-adsorbable 2
+adsorbable 3
 acnodal 2
 angiothlipsis 3
 adsorbed
@@ -4562,7 +4562,7 @@ adventurous
 anaglyptic 3
 adventurousness
 ankle 3
-antebridal 2
+antebridal 3
 adverbial
 adverbially 1
 autographical 2
@@ -7625,7 +7625,7 @@ agrafe 2
 adamance 5
 actability 1
 agrostographer 2
-asymptotical 4
+asymptotical 5
 alce 1
 assibilate
 aluminiferous 3
@@ -15328,7 +15328,7 @@ antihalation 2
 alcantarines
 aglycone 1
 absoluteness 1
-antiharmonist 2
+antiharmonist 3
 antihelix
 aitiotropic
 archeol 2
@@ -18161,7 +18161,7 @@ anticontagiousness 2
 aquarius 3
 astint 1
 anacusia
-adequately
+adequately 1
 attitudes 1
 aquascope
 asqueal 2
@@ -20720,7 +20720,7 @@ anteroventrally 4
 alody 1
 agrostographic 3
 agrosteral
-azeotropy
+azeotropy 1
 aeroscopy 3
 articulators 3
 adfiliate 2
@@ -22939,7 +22939,7 @@ amido
 atren 1
 ablewhackets
 anodally 2
-atrenne
+atrenne 1
 adless 3
 anteriorly 1
 azobenzoic
