@@ -1622,7 +1622,7 @@ flophouse 4
 fied 3
 fizzing 6
 fellowless 3
-fipenny
+fipenny 1
 four 1
 fdnames 3
 farmhands 6
@@ -7177,7 +7177,7 @@ foothalt 8
 filths 2
 flagfish 5
 fend 4
-fishified 5
+fishified 6
 fishers 3
 fixative 5
 fourche 2
@@ -10960,7 +10960,7 @@ fadridden 5
 fack 4
 francs 4
 fulminurate 3
-fess 3
+fess 4
 fulnesses 5
 flanconade 4
 forgetness 3
