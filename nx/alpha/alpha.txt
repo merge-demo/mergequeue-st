@@ -794,7 +794,7 @@ acer 1
 ascites
 annats 1
 abreast 2
-archenteric 1
+archenteric 2
 acratia 2
 abreed
 asyle 2
@@ -2359,7 +2359,7 @@ appling 1
 autophoby
 acidnesses 3
 acidology 4
-acidometer 1
+acidometer 2
 arioi 1
 afflation 2
 anacardium 3
@@ -5647,7 +5647,7 @@ aftervision
 afterwale 1
 amnesics 1
 afterward 1
-afterwise 2
+afterwise 3
 afterwit
 afterwork 2
 agathodemon 1
@@ -9108,7 +9108,7 @@ artabe 2
 appeasive
 allspice 2
 angulosity
-anticatalase
+anticatalase 1
 antiblock 2
 anticommunistical
 antivaccinist 3
@@ -19127,7 +19127,7 @@ archwag 3
 arceuthobium
 aargh
 anciens 2
-arcifera 2
+arcifera 3
 arcifinious 3
 alluvion
 arciform
@@ -23409,7 +23409,7 @@ anility 3
 artophorion 1
 auding 1
 audiology 3
-alphonsism 1
+alphonsism 2
 aldermanical 2
 acca
 audiological
