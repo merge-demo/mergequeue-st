@@ -5697,7 +5697,7 @@ depoetize 2
 dithers 5
 diallel 1
 deconsider 2
-depoh 1
+depoh 2
 decd 5
 depolarise 3
 dearies 1
