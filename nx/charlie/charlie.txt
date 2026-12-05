@@ -4267,7 +4267,7 @@ carer 1
 chyometer 1
 capsulotome 2
 caress 2
-cir 1
+cir 2
 caressed
 captainries
 caresser
@@ -19914,7 +19914,7 @@ comiferous 1
 cominformist
 composal 3
 cointreau 2
-cominformists
+cominformists 1
 confederal
 coming
 conched 2
@@ -21059,7 +21059,7 @@ computatively
 computativeness 4
 computer 4
 computerise
-computerization 1
+computerization 2
 computerizes 2
 computerizing
 crones
@@ -24324,7 +24324,7 @@ cooees 2
 catchpoleship
 cooey 1
 complements 1
-catholicization 1
+catholicization 2
 cooers 1
 comprehendible 1
 coof
@@ -26035,7 +26035,7 @@ curator
 choreography
 calamagrostis
 cardioclasis
-cosecs
+cosecs 1
 chancelleries 1
 cosectarian
 cosectional
@@ -26503,7 +26503,7 @@ couther
 cots 2
 cephalomelus 1
 cotset 2
-crub 1
+crub 2
 cotsetland 3
 citations
 cotswold
@@ -26533,7 +26533,7 @@ chunkhead
 cephalically 1
 colorations
 cotton
-cottonbush
+cottonbush 1
 commercing 1
 chumpishness
 cogitantly 2
@@ -27834,7 +27834,7 @@ cozey 2
 clarini 2
 cozeier
 cozen 2
-cozenages 1
+cozenages 2
 cozened 3
 cozeners 3
 cinquecento 2
@@ -29585,10 +29585,10 @@ conceptually 2
 computerlike 2
 croakers
 croaky 3
-combated 3
+combated 4
 cebine 2
 croakier 1
-croakily 3
+croakily 4
 consociation
 croape 1
 croat 2
@@ -30974,7 +30974,7 @@ coagulations
 cachou 2
 corresp 1
 craniostosis 2
-comoedia 4
+comoedia 5
 cheimatophobia
 cleidotomy 1
 cumar 1
