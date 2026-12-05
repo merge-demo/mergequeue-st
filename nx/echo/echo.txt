@@ -736,7 +736,7 @@ effascinate 5
 exuvium 3
 ecotype 3
 ecotipically 5
-ecotypically 3
+ecotypically 4
 enterauxe 2
 ecotonal 1
 enclaved 1
@@ -827,13 +827,13 @@ ectiris 2
 etamines 1
 ectocarpus 2
 eriophorum 5
-eosinophil 2
+eosinophil 3
 ectocommensal 5
 ectocondylar 4
 endophytic 2
 ethologies 3
 electrolyser 1
-excrementous
+excrementous 1
 enchair 4
 elong 1
 ectodermosis 4
@@ -2123,7 +2123,7 @@ exoneration
 endleaf 4
 enfoil 3
 exterminatress 2
-enanthematous 1
+enanthematous 2
 epoxy 1
 esophagostenosis 3
 eyestring 1
@@ -2250,7 +2250,7 @@ exploitive 3
 enciente 1
 eyn
 embryony 4
-embraceable 2
+embraceable 3
 encoach 3
 eavesdroppers 1
 evenhand 1
@@ -7252,7 +7252,7 @@ eat 1
 enigmatize 2
 encushion 2
 epagomenae 3
-equerryship
+equerryship 1
 epagomenous 4
 extraconstitutional 1
 earwig 3
@@ -9866,7 +9866,7 @@ exquisiteness 5
 encave 3
 electrotelethermometer 3
 ecliptically 2
-editorial 3
+editorial 4
 eugenicist 4
 enthronization 3
 esthiomene 4
@@ -11370,7 +11370,7 @@ electroscission 2
 eupnoeic 2
 enervative 3
 exhaustibility 3
-evaluating 3
+evaluating 4
 emergers 2
 extenders 5
 ethnohistory 6
@@ -12115,7 +12115,7 @@ escuage 4
 embryectomies 1
 enflames 3
 exploit 3
-editress 3
+editress 4
 echinologist 3
 eartag 6
 emasculation
@@ -12178,7 +12178,7 @@ electroshock 2
 exploits 2
 epicly 3
 ethnogeography 1
-etageres 2
+etageres 3
 egally 2
 embastioned 2
 elasmobranchian 1
@@ -12368,7 +12368,7 @@ entangled 1
 eviscerations 4
 evectant 3
 exertionless 3
-eschscholtzia 2
+eschscholtzia 3
 estuate 10
 elric 3
 enzym 1
@@ -13232,7 +13232,7 @@ eastertide 7
 encephala 3
 ennoblements 1
 enterorrhea 2
-echinite 4
+echinite 5
 empyreal 3
 expressibility 2
 expiringly 2
@@ -13497,7 +13497,7 @@ eatanswill 2
 emf 4
 enteropathogenic 3
 elizabethanize 2
-expurgate 5
+expurgate 6
 equivocate 2
 ethionine 3
 equivocated 4
@@ -13869,7 +13869,7 @@ engenderer 4
 euchroite 1
 effacing 1
 erepsins 2
-encarditis 4
+encarditis 5
 experimently
 embrake 1
 euvrou 4
