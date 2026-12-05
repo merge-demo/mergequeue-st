@@ -22594,7 +22594,7 @@ connaturalize 1
 cementite 2
 chg
 cosech
-connaturalness
+connaturalness 1
 connature 1
 chlamydoselachidae 1
 cyclopterous 1
