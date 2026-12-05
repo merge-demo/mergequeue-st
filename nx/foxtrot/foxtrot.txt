@@ -3883,7 +3883,7 @@ frequencies 4
 fits 3
 fortuitously 5
 fecundating 4
-fluvioglacial 1
+fluvioglacial 2
 fluidness 2
 fripperies 5
 formation 1
@@ -4442,7 +4442,7 @@ fluency 4
 fingerlings 2
 fibroglioma 5
 freeloads 3
-febricity 3
+febricity 4
 feste 3
 fate 1
 fooyung 2
@@ -6129,7 +6129,7 @@ faciata 6
 flourish 4
 fermion 2
 funambulism 2
-frostbow 3
+frostbow 4
 formamide 1
 fruitarianism 5
 formalities 3
@@ -9099,7 +9099,7 @@ flotsan 2
 flashbacks 4
 fix 3
 fractionalize 3
-foreparents
+foreparents 1
 fleetwing 5
 frap 4
 feruling 3
