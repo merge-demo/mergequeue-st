@@ -2760,7 +2760,7 @@ gyro 1
 guydom 5
 gloppen 1
 gramophonist 1
-gyne 1
+gyne 2
 gershon 5
 guzzledom 2
 gyges 4
@@ -4841,7 +4841,7 @@ glagolic 2
 gorillian 4
 gethsemane 7
 glaieul 4
-geodal 6
+geodal 7
 groveller 2
 geometrising 4
 glycerinize 2
