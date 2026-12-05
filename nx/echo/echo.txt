@@ -1055,7 +1055,7 @@ expeditive 1
 embase 2
 epicondylar 3
 embeddable 4
-epistolic
+epistolic 1
 echinology 3
 elective 1
 euchred 2
@@ -1298,7 +1298,7 @@ effective 4
 euryphagous 3
 exposure 4
 ecuadoran 7
-epimachinae 1
+epimachinae 2
 entomologists
 extrapolating 2
 episynaloephe 3
@@ -4249,7 +4249,7 @@ encephaloscopy 3
 emulsions 3
 equidistantial
 emacerated 3
-effluxes 1
+effluxes 2
 emphasise 2
 extoller 3
 emulsoids 3
@@ -5163,7 +5163,7 @@ ecphonema 2
 eretrian 2
 equipluve 3
 ethnographies 3
-equilibrate 3
+equilibrate 4
 euphoniousness 2
 endomorphy 2
 exta 1
@@ -5180,7 +5180,7 @@ encinder 2
 expatriation
 emagram
 etiotropically 2
-explodes 4
+explodes 5
 endopathic 4
 endopelvic
 encyclopaedist 1
@@ -5216,7 +5216,7 @@ extract 3
 exfiguration 7
 embryotrophy 2
 emanator 3
-epitomatory 2
+epitomatory 3
 etaerio 4
 excommunicated
 exactor 4
@@ -5858,7 +5858,7 @@ ewest 5
 extravertively 3
 extrazodiacal 5
 exacerbescence 1
-encorbelment 4
+encorbelment 5
 epidendral 2
 exsiccate 2
 engrossedly 4
@@ -6026,7 +6026,7 @@ entrepreneuses 3
 epistolical 3
 epistles 2
 edgemaker 2
-ecumenopolis 4
+ecumenopolis 5
 escroll 3
 exhusband 5
 elastin 3
@@ -7797,7 +7797,7 @@ expletive 1
 excommunion 1
 excardination 3
 encrinoid 2
-exoascus 2
+exoascus 3
 extirpationist
 essentialized 4
 euconjugatae 1
@@ -9127,7 +9127,7 @@ erliche
 etiolating 3
 eldern
 episplenitis 2
-ernesse 3
+ernesse 4
 exumbrella 2
 esrog 3
 ermanrich 5
@@ -9242,7 +9242,7 @@ espinette 4
 elayl 1
 erratas
 erratic 1
-erratically 2
+erratically 3
 enantiomorphic 3
 elite 4
 eulogist 3
@@ -13190,7 +13190,7 @@ elengeness 3
 earclip 4
 epigynous 6
 edema 1
-endognathal
+endognathal 1
 edriophthalmic 3
 eurhodol 2
 expertness 3
