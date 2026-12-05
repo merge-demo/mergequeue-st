@@ -3557,7 +3557,7 @@ concordat 1
 captate 1
 colation
 captation 4
-caption
+caption 1
 captioned 1
 convenably
 captioning
@@ -16504,7 +16504,7 @@ coldly 1
 chiliasm
 cuve 2
 changoan 1
-commercialisation 1
+commercialisation 2
 cheddite 1
 cnidosac
 concentring 1
@@ -20658,7 +20658,7 @@ counterfact 2
 cascaron
 cannabinaceous 1
 cryptographist
-complaint 1
+complaint 2
 columning
 capibara 1
 counteranswer 2
@@ -23599,7 +23599,7 @@ continue
 coulthard
 continued 2
 continuedness 1
-comprovincial
+comprovincial 1
 continuer 1
 cytostome 1
 continuers 3
