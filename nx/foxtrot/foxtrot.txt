@@ -3887,7 +3887,7 @@ fluvioglacial 2
 fluidness 2
 fripperies 5
 formation 1
-followers
+followers 1
 fevertrap 4
 farming
 footslogged 6
