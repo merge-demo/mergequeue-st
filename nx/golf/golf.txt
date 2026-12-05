@@ -1192,7 +1192,7 @@ glues 1
 gynaecomasty 5
 gaped 2
 gig 2
-gothic 3
+gothic 4
 grinned 6
 gezerah 3
 guejarite 4
@@ -4683,7 +4683,7 @@ grandiflora 1
 gudemother 5
 gurdy 2
 gainstand 1
-garua 6
+garua 7
 galactite 3
 genethliatic 1
 gendarme 2
@@ -5671,7 +5671,7 @@ glossalgy 8
 glossarize
 grieffully 3
 gnathonize 1
-guggling
+guggling 1
 gumflower 3
 grittily 4
 glycopexia 5
@@ -7834,7 +7834,7 @@ gargoylish 5
 gisant 1
 gospeler 3
 geococcyx 5
-ginkgoaceous 4
+ginkgoaceous 5
 garlandry 2
 glucase 3
 graminological 4
