@@ -2235,7 +2235,7 @@ glamoury 3
 gigantoblast 1
 gunroom 1
 gladlier 2
-goodyship 4
+goodyship 5
 gammoning 2
 glazily 1
 gonofs 6
@@ -3326,7 +3326,7 @@ gadbush 7
 gessamine 4
 gonfanons 6
 grees 6
-gibbar
+gibbar 1
 germanophile 9
 guttiferal
 germinations 2
@@ -4183,7 +4183,7 @@ guimpes 3
 gasteralgia 5
 garrisoning 2
 glacier 7
-gluttonise 4
+gluttonise 5
 gynantherous 6
 gonadectomized 3
 goliath 2
@@ -4649,7 +4649,7 @@ galchic 4
 gifting 6
 generis 3
 gastraeas 4
-guzmania 2
+guzmania 3
 galuth 5
 guanacos 1
 geode 3
@@ -4778,7 +4778,7 @@ graupels 4
 grush 5
 generalidad 6
 gritter 1
-gunnel
+gunnel 1
 gnomonics 4
 gigantize 3
 greenings 6
@@ -6999,7 +6999,7 @@ gestalts 2
 geir 1
 gabback 5
 ghats 3
-glossopode 3
+glossopode 4
 gallerian 5
 guaconize 3
 glad 9
@@ -8735,7 +8735,7 @@ gates 1
 glunching 2
 gnathonical 2
 gastrodisc 2
-growler 3
+growler 4
 guaranteing 6
 gnostically 4
 golosh 3
@@ -8765,7 +8765,7 @@ galyak 4
 glom 5
 goustrous 5
 galeus 4
-gobbin 8
+gobbin 9
 germling 3
 gaypoo 6
 gladless 5
