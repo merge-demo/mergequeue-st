@@ -2834,7 +2834,7 @@ canoeist 1
 canoes
 cardiogenesis
 cryptoanalyst
-cukes
+cukes 1
 cadence 1
 coincident
 cuprammonium
@@ -4362,7 +4362,7 @@ caricature
 chud 3
 caricaturing 2
 caricaturist 1
-contaminator 2
+contaminator 3
 chimeras 2
 casuists 1
 consecrated 1
@@ -23674,7 +23674,7 @@ contractant 3
 contractation
 contractedly
 contractedness
-carbolise 1
+carbolise 2
 contractility 1
 contractions
 contractly 2
