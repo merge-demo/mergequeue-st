@@ -839,7 +839,7 @@ delignate 2
 danism 1
 disheartenment 2
 dreamtime 1
-dartmoor 2
+dartmoor 3
 disinterested
 drizzling 3
 deteriorator 2
@@ -2678,7 +2678,7 @@ deconsecrate 4
 duels 2
 dareful 1
 deconsecrated 3
-demitrain 4
+demitrain 5
 deconsideration 1
 decontaminating 1
 diatessaron 2
@@ -5052,7 +5052,7 @@ disconnectedly 3
 dessicate 1
 disenabling 1
 deadrise 3
-dendrocygna 1
+dendrocygna 2
 discomfit 2
 dedimus 2
 dispone 2
@@ -8294,7 +8294,7 @@ diaka 2
 despeed 1
 dapper 1
 dewclaw 3
-duskly 3
+duskly 4
 diapausing 2
 dyakish 1
 dowress
@@ -8912,7 +8912,7 @@ detailers 3
 dully 3
 divinyl
 dichloramine 5
-dichloride
+dichloride 1
 dichloroacetic
 dichlorodifluoromethane 5
 deticked 3
@@ -12127,7 +12127,7 @@ dyophysitism
 dredger 3
 depict 3
 dichloromethane 4
-demonism 4
+demonism 5
 daystreak 1
 dilker 2
 declinations 3
