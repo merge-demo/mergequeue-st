@@ -5618,7 +5618,7 @@ catalo 1
 cataloes 2
 cataloged
 character 1
-cariousness 3
+cariousness 4
 centi 2
 crochet 2
 catalogia
@@ -9084,7 +9084,7 @@ charred
 charrette 1
 consenescence
 charrier 2
-charriest
+charriest 1
 charro
 concional 1
 cicatrize
@@ -27410,7 +27410,7 @@ cataclysmist 1
 cabinetmaker 2
 courtin 4
 catastatic
-courting 3
+courting 4
 courtly 1
 courtlier 1
 chow
@@ -28928,7 +28928,7 @@ crib 3
 chartology
 crybaby
 cooperant 1
-coarse
+coarse 1
 centrolecithal
 crybabies 2
 cacodaemon 2
@@ -30209,7 +30209,7 @@ convivialize 2
 carree 4
 crudely 1
 coregonus
-clinicopathologic 2
+clinicopathologic 3
 crunk 1
 crudest
 conto 2
@@ -31909,7 +31909,7 @@ cutworm
 claimless
 coldblooded
 cuvee 1
-cuvettes 1
+cuvettes 2
 cuvy 1
 cuzceno
 cutiterebra
