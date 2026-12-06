@@ -2110,7 +2110,7 @@ blossomry 1
 bronchus 2
 bcf 3
 baldest 3
-blesses 4
+blesses 5
 bannerols 2
 blackfly 2
 bannisters 1
@@ -3619,7 +3619,7 @@ bavenite 5
 bunkmates 2
 brach 1
 balneophysiology
-benday
+benday 1
 bulldogger 2
 bibliognost
 beccaccia 1
@@ -6763,7 +6763,7 @@ bedscrew 2
 boteler 2
 bergsonism 2
 bumpier 3
-busulfan 4
+busulfan 5
 busying 1
 berrichonne 4
 bandleader 2
@@ -12449,7 +12449,7 @@ bogum 3
 bowyang
 bedriddenness 2
 bz 2
-biphenyl 1
+biphenyl 2
 buller
 bondholders 2
 barrettes 1
