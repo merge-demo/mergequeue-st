@@ -15780,7 +15780,7 @@ crestfallenly
 crocoite 1
 cleansers 2
 codescendant 1
-cleanses
+cleanses 1
 cynosura 3
 cleanskin 2
 cleanskins 1
@@ -18410,7 +18410,7 @@ conclude
 canmaking
 componentry 2
 cognitional
-cognitive
+cognitive 1
 cognitively 2
 cokelike 4
 cognitivity 3
@@ -23700,7 +23700,7 @@ contradiction 1
 coruscative 2
 contradictional
 contradictious
-customizable
+customizable 1
 cairene 1
 conjecturably 2
 contradictiously
@@ -26107,7 +26107,7 @@ cosinage
 cosine 2
 culverineer
 cynognathus 1
-colder 3
+colder 4
 cosins 1
 chaja 1
 cosmecology
