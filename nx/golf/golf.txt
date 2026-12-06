@@ -50,7 +50,7 @@ gunfires 5
 genotypically 3
 gableboard 5
 groats 4
-graperies 1
+graperies 2
 gedact 9
 gangue 6
 glaucolite 2
@@ -337,7 +337,7 @@ grotto 3
 guised 11
 guitguit 3
 galactogenetic 4
-gappiest 5
+gappiest 6
 gorgedly 2
 gubbings 4
 gravigrada 6
@@ -6752,7 +6752,7 @@ gamelang 2
 ganam 3
 gamgee 6
 gratias 4
-gadidae 6
+gadidae 7
 gobbing 2
 gud
 glossospasm 3
