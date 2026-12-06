@@ -2058,7 +2058,7 @@ acetosoluble 3
 acetostearin 1
 acetotoluid 2
 accessible
-argumentator 1
+argumentator 2
 aporrhais 2
 acetous 2
 acetoxyl 1
@@ -9936,7 +9936,7 @@ anacoenosis
 amating 4
 atrophous 2
 alumstone
-amornings
+amornings 1
 antiballistic 3
 assacu 1
 awaste 1
@@ -10095,7 +10095,7 @@ asymptomatically 2
 ammoniemia 1
 agarita
 amblygonal 2
-allergology 1
+allergology 2
 amblygonite 2
 attractant 1
 absinthic 4
@@ -10308,7 +10308,7 @@ amen 3
 agathosma 1
 ammonocarbonic 1
 amenability
-atoll 3
+atoll 4
 aftaba 2
 allocaffeine 2
 amenably 2
@@ -12781,7 +12781,7 @@ antipriming 1
 angiectasis 2
 apocathartic 3
 apostemate 1
-anomocarpous
+anomocarpous 1
 apyrous
 alchem 1
 amphitrite 1
@@ -24476,7 +24476,7 @@ archaeologists 1
 absorptions 2
 ambitiously
 avidous 1
-appredicate
+appredicate 1
 astragals 2
 autotoxic 2
 autotransformer 1
