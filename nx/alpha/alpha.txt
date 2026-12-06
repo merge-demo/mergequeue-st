@@ -131,7 +131,7 @@ anachueta 1
 alcarraza 3
 amused 3
 afterwitted
-amyotrophic
+amyotrophic 1
 amoebid
 amphibiotic 2
 abatage 3
@@ -435,7 +435,7 @@ addlings 1
 agarose 2
 askoi 1
 anticonstitutional
-algores 1
+algores 2
 antihydropic 2
 antinomianism 2
 annihilate
@@ -669,7 +669,7 @@ abominate 1
 avifaunal 3
 adulates 1
 aphanite
-amniotitis
+amniotitis 1
 autotomic 1
 azumbre 4
 azoted 3
@@ -2803,7 +2803,7 @@ arrestant 2
 acrostolia 4
 amebian
 artarin 1
-acrobates 2
+acrobates 3
 amontillado 1
 acrobatical 3
 actinotherapeutic
@@ -3603,7 +3603,7 @@ abdicates 3
 aerothermodynamic 1
 anarthric
 asperses
-alcoholic 2
+alcoholic 3
 anesthyl 2
 aranea
 afaced
@@ -12733,7 +12733,7 @@ alambique
 amb 2
 atonalism
 angelicalness 1
-angelicic 2
+angelicic 3
 amphibians
 anaglypton 1
 angelicness
@@ -13252,7 +13252,7 @@ antigraft 2
 aecium 2
 antisilverite 1
 alloplasmic 1
-animistic 1
+animistic 2
 anabatic 1
 accretionary 1
 apraxias 2
@@ -15542,7 +15542,7 @@ aspermous 2
 antimodern 2
 antimodernistic 4
 almshouse 3
-appendicularian
+appendicularian 1
 aramidae 3
 antimonarchally
 auxochromic 1
@@ -17420,7 +17420,7 @@ amercers 3
 aeromedical 3
 apotome 1
 apyretic 2
-apotropaically 3
+apotropaically 4
 asciferous 2
 autographism 2
 aftershave 2
@@ -23728,7 +23728,7 @@ anteceded 4
 anthropogeography 3
 aurophore
 aurore 1
-additionally
+additionally 1
 acct 2
 aleppine 2
 aurous 1
@@ -24044,7 +24044,7 @@ autocratrix
 autodecremented
 affeeble 1
 autodepolymerization 1
-autodiagnostic 2
+autodiagnostic 3
 artemas 2
 aviador 3
 alutaceous 3
@@ -24368,7 +24368,7 @@ aneurysmatic 2
 authorly 1
 amaroidal 1
 arises 1
-autorotation 4
+autorotation 5
 ariocarpus 2
 atopen 3
 amylene
