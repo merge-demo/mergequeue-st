@@ -11342,7 +11342,7 @@ evapotranspiration 6
 ecaudata 6
 esiphonal 1
 enthalpy 1
-ergatoid 2
+ergatoid 3
 evenglow 4
 erenach 2
 eneid 2
