@@ -24340,7 +24340,7 @@ cook 3
 cookable 4
 carbureter 2
 chapeau
-creation 2
+creation 3
 crull
 creatable 4
 classist 2
