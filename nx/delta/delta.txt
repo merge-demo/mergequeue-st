@@ -3757,7 +3757,7 @@ deia 3
 deadpanner 1
 dyostyle 3
 dor 2
-dwale
+dwale 1
 darwin 3
 disgracia 2
 drillable 2
@@ -13721,7 +13721,7 @@ diatomiferous 1
 diplasion 1
 demetrian 2
 dashnaktzutiun 2
-deadfall 2
+deadfall 3
 dissite 1
 disintermediation 2
 defects 1
