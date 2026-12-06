@@ -374,7 +374,7 @@ background 3
 backhand 5
 backhandedness 4
 brinjarry 2
-brewery 1
+brewery 2
 brachypodous 2
 birthrates
 bovarist
@@ -3101,7 +3101,7 @@ bronteana 4
 bonitas 4
 boithrin 1
 butylene
-basculation 1
+basculation 2
 bulbils 2
 bromobenzyl 2
 bambuk
@@ -8740,7 +8740,7 @@ brauneria 1
 barchans 2
 bimethyls 3
 bimillionaire 3
-buoyancies
+buoyancies 1
 battish 2
 bubblingly 1
 bimodule
@@ -9500,7 +9500,7 @@ brahmaness 4
 beaconage 2
 baselard 4
 bemonster 2
-barristership
+barristership 1
 birretta 2
 barney 2
 binomialism 3
@@ -10359,7 +10359,7 @@ beamsman 1
 boston
 battlefield 1
 bespirit 1
-bundestag 2
+bundestag 3
 blamelessly 2
 bedplates 1
 blamers 1
@@ -11207,7 +11207,7 @@ bertram 1
 bedclothes 2
 bronchiloquy 4
 boulevardiers 1
-bicyclists 2
+bicyclists 3
 brooching 3
 boththridia 3
 bebusy 1
@@ -11260,7 +11260,7 @@ blasts
 brightening 3
 bertrand
 blotto 5
-byway 2
+byway 3
 bigwiggism 3
 botteghe 2
 betelnut
@@ -13356,7 +13356,7 @@ buss 1
 basilosaurus 3
 both 1
 bradyphagia 2
-bothered 7
+bothered 8
 bester 4
 bothers 4
 beety 1
@@ -13795,7 +13795,7 @@ bootlickers
 brunion
 baddishly 3
 blessing 3
-bowbent 2
+bowbent 3
 bowdichia 6
 bloodily
 beboppers 1
@@ -14050,7 +14050,7 @@ blubbering 1
 bibliotaphe 1
 brachialis
 breezeways 3
-bunger 4
+bunger 5
 blindstory 3
 baitylos 2
 believed 3
@@ -15368,7 +15368,7 @@ boredom 3
 bridoons 6
 blurt 6
 boomier 1
-budukha 2
+budukha 3
 bilith 3
 briefcase 1
 barramunda 3
@@ -16954,7 +16954,7 @@ baliti
 berceuse 3
 blackbeard
 benzalaniline 2
-borax 1
+borax 2
 bucchero 3
 blepharotomy 1
 burdensomely 4
