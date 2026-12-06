@@ -120,7 +120,7 @@ aludra 1
 accumb 2
 astonying 4
 arsenicking 2
-anthood 1
+anthood 2
 assertive 4
 archaeographic 2
 awesomeness 1
@@ -2445,7 +2445,7 @@ assigned 2
 abided 1
 acinetiform
 amarin 2
-acaricidal
+acaricidal 1
 atterminal 2
 acinic 2
 aciniform 2
@@ -3166,7 +3166,7 @@ arthrodia 4
 abrachias 2
 anticalculous 4
 apiculation 5
-anatoly 3
+anatoly 4
 angiokinesis 1
 averted 1
 actinotrichium 2
@@ -7263,7 +7263,7 @@ aneroid 1
 abstrusion 2
 alexandrines 1
 alamort 2
-ardent
+ardent 1
 alange 1
 antigonococcic 2
 arthrectomies
@@ -7676,7 +7676,7 @@ atherogenesis
 atomist 3
 alcyonacean
 alcyoniaceae 2
-acost
+acost 1
 alcyonic 1
 astutely 2
 argentinitrate 3
@@ -12596,7 +12596,7 @@ augurers 3
 anemotaxis 2
 anemotropism 2
 accersition
-antiphlogistian
+antiphlogistian 1
 apatosaurus 3
 amandus 2
 alogia
@@ -15923,7 +15923,7 @@ antipriesthood
 aminotriazole 2
 avaritia 1
 arni 1
-antiprime
+antiprime 1
 antiprinciple 1
 agrotis 2
 arrhizous 2
@@ -17099,7 +17099,7 @@ apodematal 1
 abstinence 3
 apodiabolosis 3
 arsenyl 4
-arithmetize
+arithmetize 1
 apodictive 1
 aluminite 1
 apodyteria 2
@@ -17664,7 +17664,7 @@ acidoid 2
 apparatuses 2
 agrostis 3
 agathology 1
-apicial 2
+apicial 3
 assail
 aggroup 1
 appl 2
@@ -24439,7 +24439,7 @@ autosporic 1
 autostarter 2
 atlaslike
 autostylism 1
-autostradas
+autostradas 1
 accessories 1
 autosuggestion 1
 agnoiology 2
@@ -24713,7 +24713,7 @@ avers 2
 aversant
 averseness 1
 adults
-avertable
+avertable 1
 antivenefic 2
 autolyzed 2
 avertiment 2
