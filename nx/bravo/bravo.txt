@@ -622,7 +622,7 @@ bastiment 2
 bacteriodiagnosis 1
 bromates 1
 benomyls 3
-behearse 1
+behearse 2
 bacterid 3
 birdcages 3
 baraka 2
@@ -5120,7 +5120,7 @@ bentwood
 biquadrantal 3
 beflannel
 belluine 5
-bureaucrat
+bureaucrat 1
 beflap 1
 beflea 2
 bream 3
@@ -6403,7 +6403,7 @@ burely 2
 benzonaphthol
 benzonitrile 1
 birdclapper 4
-behedge 6
+behedge 7
 benzophenothiazine 1
 bestayed 1
 betting 3
@@ -7228,7 +7228,7 @@ bestridden 3
 bluesides 1
 blueberry 1
 bestrides 5
-bestrown 1
+bestrown 2
 bathochromatic 4
 bullshot
 ballywrack 2
@@ -8051,7 +8051,7 @@ biconnected 2
 bayberry 2
 butcherous 2
 bastonite 3
-biconsonantal 1
+biconsonantal 2
 barnburner 1
 biconvexity 1
 brawned 2
@@ -8853,7 +8853,7 @@ binomenclature 5
 budless 1
 binomially
 biz 2
-bandager
+bandager 1
 blondness 3
 binomials
 betoya
@@ -10712,7 +10712,7 @@ bacillogenous 1
 benton 2
 balanophora
 browpiece 1
-bookbinderies 1
+bookbinderies 2
 bullweeds
 blenching 2
 blend 3
@@ -11585,7 +11585,7 @@ banga 2
 bandannas 3
 blushfully 5
 borophenol 1
-blushy 1
+blushy 2
 basophils 1
 biddy 2
 brierwood 1
@@ -18229,7 +18229,7 @@ bushwhacks 2
 blanched 3
 blackwort 2
 beshod 1
-bourran 1
+bourran 2
 blabbers
 butterfish 2
 besquirt 3
