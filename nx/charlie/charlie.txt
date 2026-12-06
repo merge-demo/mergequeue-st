@@ -24339,7 +24339,7 @@ cooja 1
 cook 3
 cookable 4
 carbureter 2
-chapeau
+chapeau 1
 creation 2
 crull
 creatable 4
