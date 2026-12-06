@@ -8825,7 +8825,7 @@ ecuelling 3
 epitheloid 3
 enkernel 1
 ecospecifically 1
-esthesiometer 1
+esthesiometer 2
 eremuri 4
 ethnoflora 3
 elaphodus 4
@@ -12624,7 +12624,7 @@ electrophoreses 1
 embossable 1
 exocoelic 1
 enharbour
-explant 5
+explant 6
 epicardium 6
 exocoelum 1
 epifascial 2
