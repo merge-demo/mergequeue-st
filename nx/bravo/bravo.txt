@@ -1280,7 +1280,7 @@ backplanes 2
 bedstead 2
 behindhand 3
 bardie 1
-balanceable
+balanceable 1
 bafflements 5
 bilocellate 4
 buckskinned 2
