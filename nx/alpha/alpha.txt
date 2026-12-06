@@ -2361,7 +2361,7 @@ acidnesses 3
 acidology 4
 acidometer 2
 arioi 1
-afflation 2
+afflation 3
 anacardium 3
 acidometry 2
 asmear 2
@@ -10715,7 +10715,7 @@ aminate 1
 avoy
 asok 2
 autogenously 3
-allotriophagia
+allotriophagia 1
 amphistylar
 amino 2
 aminoacetic 1
