@@ -2361,7 +2361,7 @@ acidnesses 3
 acidology 4
 acidometer 2
 arioi 1
-afflation 2
+afflation 3
 anacardium 3
 acidometry 2
 asmear 2
@@ -3603,7 +3603,7 @@ abdicates 3
 aerothermodynamic 1
 anarthric
 asperses
-alcoholic 2
+alcoholic 3
 anesthyl 2
 aranea
 afaced
@@ -6190,7 +6190,7 @@ addressor 2
 antistaphylococcic
 abatable 1
 agnation 1
-azotised 1
+azotised 2
 aus 2
 amphi 2
 aerographic 1
@@ -7346,7 +7346,7 @@ atom 3
 aftertastes 2
 antihemophilic 1
 arzava 1
-artlet
+artlet 1
 alembicate 1
 aerobating
 antipetalous
@@ -9936,7 +9936,7 @@ anacoenosis
 amating 4
 atrophous 2
 alumstone
-amornings
+amornings 1
 antiballistic 3
 assacu 1
 awaste 1
@@ -17089,7 +17089,7 @@ apodeipnon 1
 apodema 2
 austenitizing 1
 adiabolist 1
-asperated 1
+asperated 2
 antistes
 administrant 2
 atomic 2
@@ -21735,7 +21735,7 @@ angiocyst
 assenter 4
 appraise 1
 airmails 6
-autoclaved
+autoclaved 1
 alewife 2
 acetimetric
 assentingly 4
