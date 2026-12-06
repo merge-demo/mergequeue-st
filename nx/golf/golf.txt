@@ -401,7 +401,7 @@ gorgon 5
 gunl 4
 geostrategy 2
 germinogony 4
-gradeless 1
+gradeless 2
 galatea 3
 galateas 4
 glucogenesis 6
@@ -462,7 +462,7 @@ grailing 5
 glop 4
 gynecological 4
 gearset 3
-gymnical 4
+gymnical 5
 goosefishes 3
 gymnospore 3
 glossoncus 3
@@ -3144,7 +3144,7 @@ glossiness 8
 governmentalist 5
 granadilla 3
 glottological 2
-geotilla
+geotilla 1
 grigs 4
 geotropy 5
 gynomonoecious 1
@@ -6006,7 +6006,7 @@ gnarliness
 gawkiness 5
 graspless 6
 gnarls 7
-gaidropsaridae 3
+gaidropsaridae 4
 gravelweed 7
 gamash 2
 geminative 2
@@ -10728,7 +10728,7 @@ glyconean 4
 grandeur 4
 gubernatorial 3
 graphometric 2
-gox 5
+gox 6
 gussets 1
 gloms 3
 gairfish 3
