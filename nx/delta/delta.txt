@@ -3515,7 +3515,7 @@ defrayable 4
 disembarrassment 1
 dismissable 3
 doom 3
-drowsed 4
+drowsed 5
 desaturate 2
 desiccated 3
 defloration 2
@@ -4805,7 +4805,7 @@ dermatosis 3
 dustermen 2
 dilleniad 1
 demonetizing 5
-disembogue 2
+disembogue 3
 depthen 2
 decumana 2
 digestory 2
@@ -8711,7 +8711,7 @@ demonstrate 2
 decorousness 1
 demoting 1
 diathermies 2
-dendrophil 2
+dendrophil 3
 dispensatrix 2
 demisacrilege 2
 dirl
@@ -10600,7 +10600,7 @@ deaminized 3
 diauli 1
 decompressing 1
 dissatisfying 2
-diplomats
+diplomats 1
 dysporomorph 1
 drawfile
 diphtheritic 2
@@ -13707,7 +13707,7 @@ danization
 disseating 3
 dissociations 2
 denationalising 3
-distrail 2
+distrail 3
 disaltern 3
 distils 4
 dissident 1
@@ -14919,7 +14919,7 @@ destroyingly 4
 daubentonia 1
 digressed 3
 derricks 1
-dermatogen 3
+dermatogen 4
 dreadless 1
 discoursively 4
 dodman 1
@@ -17559,7 +17559,7 @@ discomposed 2
 dipterology 2
 dimming 2
 dissimulations 1
-dellaring 3
+dellaring 4
 dielytra 2
 delegalizing 2
 doctrinaire 4
