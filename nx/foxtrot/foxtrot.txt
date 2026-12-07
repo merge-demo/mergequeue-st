@@ -338,7 +338,7 @@ factions 3
 forfeiture 1
 flyingly 4
 fellers 7
-flattering 2
+flattering 3
 festival 1
 fiercening 1
 featherway 5
@@ -372,7 +372,7 @@ fall 5
 forbid 3
 fairfieldite 4
 facets 2
-fancifully 3
+fancifully 4
 fairground 8
 fairy 4
 fructuous 5
@@ -2902,7 +2902,7 @@ fouettes 3
 floorcloth 1
 find 4
 fimbricate 2
-featuring 2
+featuring 3
 feudalists 8
 fractionising 5
 freetrader 7
@@ -3566,7 +3566,7 @@ funding 4
 forboding 2
 fairylands 6
 filched 2
-fellowmen 2
+fellowmen 3
 frenchism 4
 fogie 5
 flamboyance 4
@@ -5575,7 +5575,7 @@ fluorite 4
 fiddles 3
 fibbing 3
 felon 3
-fungic 3
+fungic 4
 flacourtiaceae 3
 flyby 2
 fratch 3
@@ -9742,7 +9742,7 @@ frankensteins 2
 foreboard 2
 foeship 4
 fremontodendron 5
-fidging 3
+fidging 4
 frazing 1
 foreigns 4
 fideicommissum 3
