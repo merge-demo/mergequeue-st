@@ -1217,7 +1217,7 @@ commoditable
 clobbering
 chiding 2
 canzo 1
-causativeness 1
+causativeness 2
 cestuses 1
 cecily
 caner 1
@@ -1711,7 +1711,7 @@ calorimetrically 2
 calorimotor 4
 calorist 2
 calorizing 1
-cawing 1
+cawing 2
 calosoma 2
 calotermes 1
 calotype
@@ -6085,7 +6085,7 @@ canephroi 1
 cantharidizing
 casuistical 1
 cresotic 2
-catmints 2
+catmints 3
 catnap
 cheilotomies 1
 chemosis 5
@@ -6527,7 +6527,7 @@ cavils 2
 cyaathia 1
 cavina 1
 cynicisms 2
-cavitary
+cavitary 1
 closeup 2
 cystophthisis
 cauliculi 2
@@ -8128,7 +8128,7 @@ campanulaceous 1
 colewort 1
 coelastrum 5
 chainsman 1
-capetian 1
+capetian 2
 cleanups 1
 cattiest 2
 chainsmith 1
@@ -29244,7 +29244,7 @@ caracols 1
 crypteroniaceae
 cryptical 2
 cryptically 1
-crypticness
+crypticness 1
 cosmognosis 3
 covenantally 1
 crypto
