@@ -7158,7 +7158,7 @@ clar 4
 compare
 centraxonial 1
 centre
-clinoaxis 1
+clinoaxis 2
 centreboard 1
 centred 3
 centref 2
@@ -7870,7 +7870,7 @@ capitulary 2
 carouses
 cestoidean 1
 cestoids 1
-cestraction 2
+cestraction 3
 colessees
 cestrian
 cestrum 1
@@ -19944,7 +19944,7 @@ conjugating 1
 commandable 1
 commandatory 3
 commanded 1
-commandedness 1
+commandedness 2
 coelacanthine 2
 commandeer 2
 centenarians
@@ -20588,7 +20588,7 @@ cerrero 1
 conglomerates 1
 compensatingly
 confriar 1
-cypruses
+cypruses 1
 colometrically 1
 catmalison 1
 cacodyls
@@ -25533,7 +25533,7 @@ coromell 2
 chronoscopv 2
 coronach 2
 coronachs 1
-coronadite 2
+coronadite 3
 coronados 3
 crepidomata
 craniometer
