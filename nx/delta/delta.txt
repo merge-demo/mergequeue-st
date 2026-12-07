@@ -3553,7 +3553,7 @@ defusion 4
 deformalize 5
 dingles 2
 dermatotome 2
-drawbeam 2
+drawbeam 3
 dissheathe
 dehwar 1
 defuze 4
