@@ -7158,7 +7158,7 @@ clar 4
 compare
 centraxonial 1
 centre
-clinoaxis 1
+clinoaxis 2
 centreboard 1
 centred 3
 centref 2
