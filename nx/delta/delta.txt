@@ -5654,7 +5654,7 @@ deplenish 2
 dialup 2
 ducape 2
 dichroite 4
-daftlike
+daftlike 1
 depletions 2
 danton 1
 depletive 4
@@ -8956,7 +8956,7 @@ dichromasia 3
 deltafication 2
 disafforestation 3
 dippiest 2
-dichromatic 4
+dichromatic 5
 dishevel
 diplogangliate 4
 dispeller 3
@@ -17497,7 +17497,7 @@ drove 1
 drovers
 dereism 4
 deare 5
-drownd
+drownd 1
 docents 5
 dipleurogenesis 2
 drowning 3
