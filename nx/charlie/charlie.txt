@@ -316,7 +316,7 @@ collidine 1
 crumbing 1
 cackerel 2
 crinogenic 4
-counterend 2
+counterend 3
 cacklers 3
 corycia 1
 carrageenin 2
@@ -4182,7 +4182,7 @@ cholecystotomies 2
 cardiometer 4
 cardiometric 1
 cardiomyomalacia
-cardiomyopathy
+cardiomyopathy 1
 camshaft 1
 cafoy
 cardionecrosis 2
