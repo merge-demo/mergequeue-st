@@ -7957,7 +7957,7 @@ cucullately 1
 crystalliform
 clottedness 1
 chablis 2
-coelarium 1
+coelarium 2
 crannog 1
 chabouk 1
 crankshaft 1
@@ -11644,7 +11644,7 @@ cholerigenous 1
 chelicerate 1
 cholerine
 choleroid
-cholerophobia
+cholerophobia 1
 camphylene 1
 cyanamids 1
 cholesteatoma 2
@@ -12765,7 +12765,7 @@ concionary
 chamaesaura 3
 crippingly 4
 cytidine
-cuisinary
+cuisinary 1
 chulpa
 cabassou 3
 chultun 1
@@ -15752,7 +15752,7 @@ chandelled
 cleam 1
 confectioneries
 clean 1
-cleaned
+cleaned 1
 chloramine 1
 cleanest 3
 chinching 3
@@ -30915,7 +30915,7 @@ cultivability 3
 cactaceous 4
 csc 2
 cenozoic 1
-cultivate 1
+cultivate 2
 cultivates
 cultivating
 cooeed
