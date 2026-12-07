@@ -1107,7 +1107,7 @@ crossbarred 2
 calcinate 1
 calcinator 1
 calcine 3
-coherently 2
+coherently 3
 candareen 1
 cytherea 2
 cheeser 1
@@ -7683,7 +7683,7 @@ cityward
 croquet 1
 cerniture 1
 cernuous 1
-contracter
+contracter 1
 cerographical
 ceroline
 cerolite 1
@@ -11977,7 +11977,7 @@ choric 1
 chorines 1
 collunarium
 cachina 1
-chorioallantoic
+chorioallantoic 1
 chorioallantoid
 chorioallantois
 centrifugation 2
@@ -13226,7 +13226,7 @@ characterized 2
 cupelled 1
 cyclism 1
 choanoflagellida 1
-cyclitic 2
+cyclitic 3
 commesso 2
 cyclization 1
 cyclizes 1
@@ -14567,7 +14567,7 @@ cystinosis 1
 cotehardie 3
 comburendo 1
 cystidean 1
-coumarinic
+coumarinic 1
 curtailment 1
 cryptorchid
 catholicism 1
@@ -18630,7 +18630,7 @@ comparograph 1
 comme 2
 concoction 4
 coyness 2
-cerebration 1
+cerebration 2
 castanian
 chiropterous 1
 calisaya 2
@@ -19316,7 +19316,7 @@ colonize 1
 comminating 1
 courted 2
 colonnade 3
-coughwort
+coughwort 1
 colonnaded 1
 cavatinas 1
 choreographical 2
@@ -22542,7 +22542,7 @@ clings
 conjunctively 1
 cedis
 chersonese 1
-chimbleys 3
+chimbleys 4
 cheekful 2
 conjuncts
 conjunctur 4
@@ -24443,7 +24443,7 @@ concertanto 1
 cooped
 cooperage
 cooperate
-cooperates
+cooperates 1
 carapaxes 1
 caracals 1
 crusadoes 3
@@ -26760,7 +26760,7 @@ counterborer 1
 counterboring 2
 curbstones
 counterbrand 1
-confutable 2
+confutable 3
 countercathexis
 counterchanged 2
 countercharm 2
