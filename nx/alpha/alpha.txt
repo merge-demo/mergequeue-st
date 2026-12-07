@@ -381,7 +381,7 @@ ambulant 4
 antijam 1
 andesitic
 antietam 1
-arsenide 1
+arsenide 2
 abetted 4
 adustive
 actinoelectric 2
@@ -2071,7 +2071,7 @@ aperistalsis 5
 aequoreal 1
 actinogram 1
 agglutinating 1
-acropathology 1
+acropathology 2
 amplexus 4
 aveny
 awakeable 1
@@ -10833,7 +10833,7 @@ ammeter 2
 ammeters 2
 amplexuses
 alboin 1
-aminogen
+aminogen 1
 anticonstitutionalist 1
 ammiaceous
 acidosis 2
@@ -16621,7 +16621,7 @@ alp 2
 acknowledgeable 3
 abstractions
 archeunuch 3
-acalculia 6
+acalculia 7
 apeek
 adipocyte 3
 apelles 3
