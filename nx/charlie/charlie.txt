@@ -7158,7 +7158,7 @@ clar 4
 compare
 centraxonial 1
 centre
-clinoaxis 1
+clinoaxis 2
 centreboard 1
 centred 3
 centref 2
@@ -7870,7 +7870,7 @@ capitulary 2
 carouses
 cestoidean 1
 cestoids 1
-cestraction 2
+cestraction 3
 colessees
 cestrian
 cestrum 1
