@@ -14895,7 +14895,7 @@ brakehand
 blackwork 1
 betrample 3
 bechalking 2
-berms
+berms 1
 beefs 3
 bingies 3
 bloodthirstier 2
