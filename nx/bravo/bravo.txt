@@ -791,7 +791,7 @@ bat 1
 brushcut
 bygoing 3
 banket 5
-badmouthed 6
+badmouthed 7
 burled 3
 bullfrog 3
 boltheads 3
@@ -1601,7 +1601,7 @@ bifidity 1
 beknighting 3
 brummagem 2
 ballyhoo 2
-ballyrags 2
+ballyrags 3
 bioelectrogenetic 4
 belat 6
 ballised 2
@@ -3298,7 +3298,7 @@ babbler 1
 bloodiest 1
 basions 2
 backstabbed
-branchiostegan 2
+branchiostegan 3
 beadlery 2
 backpacking 1
 balche 4
@@ -3607,7 +3607,7 @@ balaamite 2
 butchers 1
 balconet 3
 bathometry
-blockmaking 4
+blockmaking 5
 bathool 4
 balneary 1
 bathophobia
@@ -5596,7 +5596,7 @@ basinasal 3
 boulanger 1
 bela 1
 beluchi 3
-burgonets 3
+burgonets 4
 bruscus
 belash 2
 blobbed 2
@@ -5687,7 +5687,7 @@ boer 2
 beclamored 3
 buettneriaceae 1
 barony
-biogeochemical 4
+biogeochemical 5
 backboneless 2
 beleper 1
 bobs 3
@@ -8214,7 +8214,7 @@ bootlicked 2
 bifara
 bootleger 2
 bedress 3
-biff 5
+biff 6
 broadwayite 2
 bifilar 2
 bifilarly 1
@@ -16099,7 +16099,7 @@ bhotia 2
 brethren 3
 bannered 2
 bronzewing 3
-buybacks 3
+buybacks 4
 bio 1
 bcd 3
 blitzbuggy 1
@@ -16922,7 +16922,7 @@ bowse 4
 bereaver 2
 buggers 1
 buggy
-bakshi 3
+bakshi 4
 bluestockingish 3
 buggier
 bushboy 3
