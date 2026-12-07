@@ -4516,7 +4516,7 @@ farmlands 5
 feer 2
 foreigner 3
 forslake 7
-flooded 2
+flooded 3
 fountainhead 5
 fructify 4
 famille 4
@@ -5789,7 +5789,7 @@ faailk 3
 fluorocarbon 4
 faunated 5
 foreheads
-fulgurant 1
+fulgurant 2
 fribble 3
 family 3
 fevertwig 4
@@ -8167,7 +8167,7 @@ fondon 4
 farmland 4
 fulgurator 4
 foison 4
-fire 1
+fire 2
 formulates 3
 flatcaps 4
 faithful 3
