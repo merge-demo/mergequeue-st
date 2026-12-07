@@ -3553,7 +3553,7 @@ defusion 4
 deformalize 5
 dingles 2
 dermatotome 2
-drawbeam 2
+drawbeam 3
 dissheathe
 dehwar 1
 defuze 4
@@ -4997,7 +4997,7 @@ denasalize 4
 disconsolateness 1
 dialypetalae 2
 disgusting 3
-dictamen 1
+dictamen 2
 deappetizing 2
 denasalized 1
 dequeued
@@ -10292,7 +10292,7 @@ dionysia 3
 dionysiac 3
 dionysiacally 2
 dionysus 3
-drumwood
+drumwood 1
 dirigibles 3
 diastrophy 1
 dionize 2
