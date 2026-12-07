@@ -876,7 +876,7 @@ abscond 2
 absconded 1
 amnesiac 2
 apperceptive 2
-absconder 1
+absconder 2
 agonizes
 archegoniate 1
 agha 1
@@ -7273,7 +7273,7 @@ auditive 1
 alanines
 alannah 2
 alagau
-audiologists
+audiologists 1
 altercations
 alienicolae 3
 anglewing 3
@@ -16455,7 +16455,7 @@ antres 4
 antrophose 2
 antrorse 2
 antrorsely 2
-antroscope 3
+antroscope 4
 areopagus 2
 antrotomy 2
 aspring 1
@@ -21349,7 +21349,7 @@ asynchronisms 1
 antichurchian 2
 asyndetic 1
 androphore
-amyloses
+amyloses 1
 analectic 2
 amphoras 5
 allogenic
@@ -23152,7 +23152,7 @@ attemptive 4
 aurochs
 alstroemeria 2
 attains 1
-aneurysmal 1
+aneurysmal 2
 acrospired 3
 artaba 3
 amus 1
