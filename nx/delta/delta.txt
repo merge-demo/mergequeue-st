@@ -326,7 +326,7 @@ daidlie
 dupatta 1
 dimeran 1
 dummyweed 2
-disarm 6
+disarm 7
 deltaite 2
 denumberment 4
 damier 1
@@ -3520,7 +3520,7 @@ desaturate 2
 desiccated 3
 defloration 2
 dagobas 2
-desmomyaria
+desmomyaria 1
 dufoil 3
 drapery 2
 drowsiest 1
@@ -6249,7 +6249,7 @@ diplokaryon 3
 disingenuous 3
 debat 2
 doldrums 1
-diact 4
+diact 5
 dermatoneurosis 2
 dustuck 3
 disprize 1
@@ -6417,7 +6417,7 @@ desensitized 2
 downwards 4
 desiccative
 diogenite 1
-desaccharification 1
+desaccharification 2
 desmatippus 3
 defalcation 4
 decarburisation 2
@@ -8210,7 +8210,7 @@ diaconicum 1
 divers 2
 damasked 3
 dissectors 4
-dulcor
+dulcor 1
 diorism 4
 diadochic 2
 diadochite 1
@@ -8654,7 +8654,7 @@ demagogies 1
 divulgate 3
 decoymen
 drumbling 2
-diaspidine 3
+diaspidine 4
 diaspirin 2
 dossals
 dots 3
@@ -9837,7 +9837,7 @@ defacers
 darnings 1
 dactylosternal 4
 dissertation
-downweighted 3
+downweighted 4
 dives 2
 duocosane 2
 dispapalize
@@ -10971,7 +10971,7 @@ dutifulness 1
 disagreeing 5
 disagreements 2
 deodorised 3
-disrelation 2
+disrelation 3
 disagreing
 dethronable
 dematerialise
@@ -13000,7 +13000,7 @@ dioscuri 2
 dight 1
 distater 3
 dispand 1
-dusts 1
+dusts 2
 descaling 2
 diphthongized 4
 dispar 2
@@ -13204,7 +13204,7 @@ desmopathy 5
 dechloridizing 2
 deportable 5
 disreverence 3
-displeasing 1
+displeasing 2
 dassie 2
 discountenancer 5
 displeasures 3
@@ -14154,7 +14154,7 @@ disanimate
 diol 1
 desacralize 2
 diapason 2
-dentification 1
+dentification 2
 doyst 3
 disulfonic 1
 dispread
@@ -14563,7 +14563,7 @@ decomposition 2
 divisor 2
 digitalein 2
 deckels 2
-desalinize 1
+desalinize 2
 dondine 5
 divisorial 1
 dreint 1
@@ -15659,7 +15659,7 @@ dunce 1
 dartrose 2
 didrachma 4
 defatted 1
-decollator 3
+decollator 4
 doric 1
 dopped 5
 deforced 1
@@ -17746,7 +17746,7 @@ demipauldron 3
 discriminable 1
 durables 2
 deliquesce 1
-dedifferentiation 4
+dedifferentiation 5
 decanonization 1
 dubbins 1
 dicarbonate 1
