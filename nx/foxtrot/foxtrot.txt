@@ -2645,7 +2645,7 @@ forcipulata 5
 farmyardy 4
 fabric 3
 falanaka 3
-fixed 3
+fixed 4
 feluccas 6
 freshes 6
 fluocerite 4
@@ -5202,7 +5202,7 @@ fosterlings 2
 foliaging 4
 frontierlike 5
 frivolers 3
-foreclaw 5
+foreclaw 6
 filaree 7
 fuchsia 4
 familarity 3
@@ -6786,7 +6786,7 @@ fold 4
 fantasy 1
 fleechment 4
 frosts 4
-frosteds 4
+frosteds 5
 fenny 3
 foredevised 4
 floridean 2
@@ -10388,7 +10388,7 @@ flaps 6
 fuzil 7
 foreordainments 2
 frontages 5
-fulgora 4
+fulgora 5
 floorshow 2
 filicoid 3
 fezziwig 2
@@ -10582,7 +10582,7 @@ franking 3
 frostroot 2
 fluky 1
 flatus 4
-furnaces 3
+furnaces 4
 fossilised 5
 fieldpiece 4
 frowziest 4
@@ -11542,7 +11542,7 @@ frena 5
 foxfeet 4
 fuselages 3
 fuselike 1
-fermentations 1
+fermentations 2
 faradiser 2
 fathomlessly 4
 fetishism 4
