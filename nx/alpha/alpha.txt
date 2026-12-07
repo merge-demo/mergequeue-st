@@ -1483,7 +1483,7 @@ acclaimer 2
 afterwrist 2
 arrowheaded 2
 acclimatable 1
-acclimatement 1
+acclimatement 2
 attires
 alewhap 2
 acclimates
@@ -6889,7 +6889,7 @@ anticommercialism 1
 axiomatizes 1
 arabs 1
 airling
-airposts
+airposts 1
 airlock 4
 atmospherical
 annoyingness 1
@@ -8912,7 +8912,7 @@ algorismic 1
 allodia
 alicula 5
 amniatic 1
-allodiality 1
+allodiality 2
 asherim
 amphistomoid 2
 algetic 2
@@ -10138,7 +10138,7 @@ anaheim
 amboina 1
 amboinas
 aviatrixes 1
-antiegoistic 3
+antiegoistic 4
 azedarach 1
 anthropogeny
 absinthe 1
@@ -11041,7 +11041,7 @@ australians 3
 amorally 1
 adminstration 3
 actinomorphy
-astraeid 1
+astraeid 2
 aesthiology 1
 androphagous 3
 amorettos
@@ -11225,7 +11225,7 @@ amphibrachic
 ayenst 1
 amphicarpaea 1
 amphicarpia 2
-autallotriomorphic 2
+autallotriomorphic 3
 abrin 1
 acold 2
 ascaricide 1
@@ -13357,7 +13357,7 @@ anisomyodous 4
 archegay 1
 amebiform
 aetosaurus 3
-aeipathy 3
+aeipathy 4
 anematized 2
 anisophylly 2
 anisophyllous 2
@@ -13447,7 +13447,7 @@ amorphism 4
 ankusha 2
 anomala 1
 anlace 2
-albinistic 5
+albinistic 6
 anlagen 1
 acapnial 1
 assigners 2
@@ -13460,7 +13460,7 @@ alibies 1
 annabergite 2
 antimnemonic 2
 annaly 3
-antigrammaticalness 2
+antigrammaticalness 3
 apathetic 1
 adiposeness 1
 annalists
@@ -17032,7 +17032,7 @@ ables 2
 apocarp
 amaethon
 anthropomorphic
-apoquinine 4
+apoquinine 5
 acroscleroderma 2
 apocha 1
 automorphic 1
@@ -17949,7 +17949,7 @@ ahind
 akoulalion 3
 authorling 2
 auspicated 4
-appropriateness 3
+appropriateness 4
 appropriating 1
 appropriator 1
 appellative
@@ -18359,7 +18359,7 @@ arterialised 3
 amphiploid
 antrotome 1
 albuginaceae 2
-adcraft 1
+adcraft 2
 araire 1
 amphigory
 appendage 3
@@ -20131,7 +20131,7 @@ arraignment 1
 aurophobia 1
 allolalia 2
 atomy 1
-adenodermia 2
+adenodermia 3
 arraigns
 apharsathacites 2
 arraying 2
@@ -22172,7 +22172,7 @@ anabaptistry
 asthenophobia
 anguid 4
 asthma 1
-ascensive 6
+ascensive 7
 asthmas
 angolans 1
 arviculture 1
@@ -22340,7 +22340,7 @@ adret 2
 augmentation 2
 alrighty 3
 angiolymphoma 2
-astrochemistry 3
+astrochemistry 4
 aurignacian
 astrocytic 2
 achilleid 1
@@ -22738,7 +22738,7 @@ acclimatizing
 aggies 3
 abridgers
 atonia
-athort 1
+athort 2
 athrive 1
 algebraizing 3
 archplunderer 1
