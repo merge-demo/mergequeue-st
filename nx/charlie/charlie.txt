@@ -5778,7 +5778,7 @@ counterinsurgents 1
 catclaw
 cate 1
 cocitizen 2
-catechesis 3
+catechesis 4
 catechetic 2
 congenator
 chapatti
@@ -8574,7 +8574,7 @@ ceratiidae 1
 craggan 1
 cowpeas 1
 composit 2
-chimneying 1
+chimneying 2
 capsulized 1
 changedale
 chirognomy 3
@@ -9928,7 +9928,7 @@ carcinomas 2
 crackjaw 2
 cephalotaceous
 chemotrophic 2
-chemotropically
+chemotropically 1
 cheoplastic 1
 chempaduk
 chemurgical 3
@@ -22123,7 +22123,7 @@ chlorine
 confound
 cellulous 1
 carragheen 1
-confounded 2
+confounded 3
 chironomic 3
 cromerian 2
 catholicizer 2
@@ -24005,7 +24005,7 @@ conveyors 2
 creamsacs 1
 campanili 1
 chamaesiphon 5
-convenances 2
+convenances 3
 convene 1
 comedically
 communaliser 2
@@ -24631,7 +24631,7 @@ cypripedium 3
 copingstone
 chaplainry 2
 copiosity 2
-chanteyman 1
+chanteyman 2
 copious 2
 copiousness 2
 cloners 1
@@ -25233,7 +25233,7 @@ coachlet 2
 corymblike 1
 capitally 1
 codifiability 1
-cystidia 1
+cystidia 2
 cuffy
 creakingly 5
 chalastic 2
@@ -29518,7 +29518,7 @@ crackerberry 1
 cristobalite 1
 cerebrums
 crystoleum
-crystolon
+crystolon 1
 crit 2
 criteria 2
 cryptogamous 1
