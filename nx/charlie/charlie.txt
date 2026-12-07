@@ -1217,7 +1217,7 @@ commoditable
 clobbering
 chiding 2
 canzo 1
-causativeness 1
+causativeness 2
 cestuses 1
 cecily
 caner 1
@@ -1711,7 +1711,7 @@ calorimetrically 2
 calorimotor 4
 calorist 2
 calorizing 1
-cawing 1
+cawing 2
 calosoma 2
 calotermes 1
 calotype
@@ -6085,7 +6085,7 @@ canephroi 1
 cantharidizing
 casuistical 1
 cresotic 2
-catmints 2
+catmints 3
 catnap
 cheilotomies 1
 chemosis 5
@@ -6527,7 +6527,7 @@ cavils 2
 cyaathia 1
 cavina 1
 cynicisms 2
-cavitary
+cavitary 1
 closeup 2
 cystophthisis
 cauliculi 2
@@ -8128,7 +8128,7 @@ campanulaceous 1
 colewort 1
 coelastrum 5
 chainsman 1
-capetian 1
+capetian 2
 cleanups 1
 cattiest 2
 chainsmith 1
@@ -12739,7 +12739,7 @@ chugalug 1
 concussant
 chugalugged 4
 candidas 2
-characteries 2
+characteries 3
 canonisation 3
 chauvinists 1
 clotter 2
@@ -14733,7 +14733,7 @@ citybuster
 citicorp 4
 canamary
 closen 2
-culler
+culler 1
 coursy 1
 cowering 1
 cityfied
@@ -17295,7 +17295,7 @@ cotylar 2
 chlamydomonadidae 1
 canonically 2
 cymogenes 2
-coaptation
+coaptation 1
 cylindricalness 1
 coapted
 conclamant
@@ -18091,7 +18091,7 @@ conicoid 1
 contentless
 conjugable 2
 cardinalism 2
-compactile 1
+compactile 2
 coenobitical 1
 carbinol 1
 coannexing 2
@@ -20466,7 +20466,7 @@ cupressineous 1
 callousing 2
 corycavine 1
 chirpiness 2
-comparableness
+comparableness 1
 cionotome 2
 comparascope 2
 comparate 3
@@ -23929,7 +23929,7 @@ contumelious 2
 contund 1
 crippledom 1
 contused 1
-castlery 1
+castlery 2
 casinos
 contuses
 contusion
@@ -26182,7 +26182,7 @@ cosmonautical
 countdowns 1
 cosmonautically 2
 creekside 1
-cervelat 2
+cervelat 3
 cosmonauts 1
 cosmoplastic 1
 cosmopoietic 1
@@ -27331,7 +27331,7 @@ coups 1
 chemicking
 cephalobranchiata
 comodo 2
-circumciser 1
+circumciser 2
 coupstick
 coupure 3
 courage 3
@@ -29244,7 +29244,7 @@ caracols 1
 crypteroniaceae
 cryptical 2
 cryptically 1
-crypticness
+crypticness 1
 cosmognosis 3
 covenantally 1
 crypto
