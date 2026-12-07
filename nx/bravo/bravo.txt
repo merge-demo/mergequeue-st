@@ -2821,7 +2821,7 @@ beisa 1
 biquadrate 4
 baroswitch 2
 bld 3
-brakie 2
+brakie 3
 bitis 2
 ballgowns 3
 begalled 1
