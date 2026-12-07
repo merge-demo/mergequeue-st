@@ -28765,7 +28765,7 @@ croaking 2
 costliness
 catenary
 cres 1
-counteraffirmation
+counteraffirmation 1
 cresc
 comparativeness 1
 cordelier
