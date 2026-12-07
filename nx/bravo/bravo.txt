@@ -2380,7 +2380,7 @@ barbotine 1
 bones 3
 butterless 3
 bluelines 1
-bastinade
+bastinade 1
 belligerency 1
 bachelorlike 1
 barbula 3
@@ -11357,7 +11357,7 @@ bricked 2
 bromegrass 2
 bluchers 2
 bloodhound 2
-belouke
+belouke 1
 bludgeon 3
 bludgeons 3
 bludger 2
@@ -12122,7 +12122,7 @@ beanery 1
 bagpudding
 boldfaced 1
 blightbird 2
-boldfacedness 1
+boldfacedness 2
 boldfacing 4
 bewitchments 1
 bleb 4
@@ -13040,7 +13040,7 @@ blether 3
 bastardice 2
 borboridae 1
 beslow
-borborygmatic 2
+borborygmatic 3
 bettongia
 bunrakus 1
 bacteriolysis 2
@@ -14638,7 +14638,7 @@ blackneb 1
 bonito 2
 branniness 2
 boucharde 4
-binodal 2
+binodal 3
 bassara 3
 boasted 3
 branning
@@ -17328,7 +17328,7 @@ bahutu 1
 brasser 3
 bucoliast 1
 bunchy 2
-bunchier 2
+bunchier 3
 bunchily 3
 bunchiness 3
 buncoing 4
