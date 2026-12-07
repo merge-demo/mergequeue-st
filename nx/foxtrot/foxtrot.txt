@@ -3886,7 +3886,7 @@ fecundating 4
 fluvioglacial 2
 fluidness 2
 fripperies 5
-formation 1
+formation 2
 followers
 fevertrap 4
 farming
@@ -4516,7 +4516,7 @@ farmlands 5
 feer 2
 foreigner 3
 forslake 7
-flooded 2
+flooded 3
 fountainhead 5
 fructify 4
 famille 4
@@ -5789,7 +5789,7 @@ faailk 3
 fluorocarbon 4
 faunated 5
 foreheads
-fulgurant 1
+fulgurant 2
 fribble 3
 family 3
 fevertwig 4
@@ -8167,7 +8167,7 @@ fondon 4
 farmland 4
 fulgurator 4
 foison 4
-fire 1
+fire 2
 formulates 3
 flatcaps 4
 faithful 3
@@ -9010,7 +9010,7 @@ feldspath 4
 feverwort 3
 filament 3
 favositoid 1
-formally 4
+formally 5
 fourier
 fanglet 5
 fourierism 2
