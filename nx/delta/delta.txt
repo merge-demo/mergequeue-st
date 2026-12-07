@@ -1258,7 +1258,7 @@ drink 4
 durational 1
 daterman 1
 datil 1
-devotement 1
+devotement 2
 dating 3
 disaffirmative 2
 dothienenteritis 1
@@ -2488,7 +2488,7 @@ dishonourary 1
 declaim 2
 dichasial 2
 diaclastic 1
-dichorisandra
+dichorisandra 1
 dresser 3
 declaimer 3
 dk 2
@@ -5667,7 +5667,7 @@ dispansive 4
 dermoossification 1
 discern 4
 dreamingful 3
-dried 2
+dried 3
 dipneumonous 1
 decastich 5
 dysthymia 1
@@ -7455,7 +7455,7 @@ desmotropism
 drivable 1
 debating
 dubhgall 2
-distalia 3
+distalia 4
 detruding 2
 disulphid 3
 detruncation 2
@@ -10709,7 +10709,7 @@ decompensatory 3
 diarthrosis
 discreditable 3
 deckie 5
-diprotodan 2
+diprotodan 3
 delian
 dragonlike 3
 dips
@@ -11438,7 +11438,7 @@ diplodia 5
 dicarboxylic 4
 djuka
 deployments
-disaccharid 2
+disaccharid 3
 discoideae 3
 despatchers 4
 debriding 4
