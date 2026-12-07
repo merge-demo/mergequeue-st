@@ -5368,7 +5368,7 @@ castano
 crawler 2
 calibered 2
 castanopsis
-castanospermum
+castanospermum 1
 castaways 1
 casted
 crankled 3
@@ -11777,7 +11777,7 @@ cissoids 5
 chukkas 2
 chondromyxosarcoma 1
 chondromucoid 1
-chondropharyngeus
+chondropharyngeus 1
 cataphysic 3
 carpale
 chondroplast
@@ -30122,7 +30122,7 @@ circa 3
 crowingly 1
 consimile 2
 chasseur 1
-crowned 3
+crowned 4
 caprylate
 counsels 3
 circumvolutory
