@@ -14563,7 +14563,7 @@ decomposition 2
 divisor 2
 digitalein 2
 deckels 2
-desalinize 1
+desalinize 2
 dondine 5
 divisorial 1
 dreint 1
