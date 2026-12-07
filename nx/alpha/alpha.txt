@@ -694,7 +694,7 @@ aquatones
 anhydrosis
 aborigines 1
 abort 1
-aborted 1
+aborted 2
 antiscorbutic 3
 abortient
 anacardic 2
@@ -11496,7 +11496,7 @@ alephs 3
 ausonian
 ateeter 1
 adonic 2
-amygdalae 6
+amygdalae 7
 amu 5
 arteriae 1
 amuchco 3
@@ -13145,7 +13145,7 @@ anilino 2
 alone
 adoperation 1
 anilla 2
-amiss 1
+amiss 2
 amental
 archemperor 4
 apotelesmatical 2
@@ -20767,7 +20767,7 @@ artiodactyla 3
 autocrats
 antielectron 1
 appendixed 2
-antimasonry
+antimasonry 1
 anaphoria 3
 agoniadin 1
 airths 1
@@ -21623,7 +21623,7 @@ alfur 3
 achenodia 1
 acheilous 1
 anteflected 2
-alkalizes 4
+alkalizes 5
 acetometrically
 anisomerous
 assayable 3
