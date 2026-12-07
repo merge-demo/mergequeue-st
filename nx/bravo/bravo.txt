@@ -1078,7 +1078,7 @@ bondmen 5
 babyhouse 3
 blousier 3
 buzzards 5
-burghal 4
+burghal 5
 birdlimed 1
 bomos 4
 borosalicylate 1
@@ -1406,7 +1406,7 @@ baldish
 ballparks 4
 baldmoney 1
 bryogenin 2
-baldmoneys
+baldmoneys 1
 bellwaver 1
 baldpatedness 1
 balds 2
@@ -5355,7 +5355,7 @@ brevicipitidae 3
 bacteriogenic
 blueweed 2
 besoothement 1
-biflecnode 1
+biflecnode 2
 buyable 1
 bromobenzene 6
 barodynamic
@@ -6852,7 +6852,7 @@ bioluminescent 1
 bescourge 3
 buckeroos 5
 bust 4
-bescramble 1
+bescramble 2
 bescreen 1
 barit 2
 brutalize 1
@@ -15694,7 +15694,7 @@ broadcast
 broadcaster 4
 bullyragging 1
 bonnetieres
-baneberry 2
+baneberry 3
 bromeliaceous 2
 bacteriologist 1
 brutage 1
