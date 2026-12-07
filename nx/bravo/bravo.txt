@@ -369,7 +369,7 @@ backgammon
 board 1
 barbarical 4
 barwares 2
-breaststroke 2
+breaststroke 3
 background 3
 backhand 5
 backhandedness 4
@@ -912,7 +912,7 @@ baghdad
 backway 4
 builders 2
 bagios 3
-berascals 2
+berascals 3
 bedrenching 4
 babishness
 biacromial 1
@@ -1334,7 +1334,7 @@ balat 2
 belying
 basellaceous 1
 balatron 2
-benzaldiphenyl 4
+benzaldiphenyl 5
 boser 4
 bermudian 1
 bernoullian 1
@@ -5524,7 +5524,7 @@ benefactive 1
 begnawn 1
 blotted 3
 beisance 3
-bouvier
+bouvier 1
 broadloom 3
 bejant 3
 blintz 1
@@ -6471,7 +6471,7 @@ backdate 4
 balefully
 bellon 1
 bepatched 5
-bettergates 1
+bettergates 2
 bailo 1
 boxings 3
 byrlawmen 2
@@ -10280,7 +10280,7 @@ beets 2
 benevolist 3
 blacksnake 2
 baneful 1
-boltonite 2
+boltonite 3
 bliaut 3
 ballsy
 bogyism 2
@@ -13016,7 +13016,7 @@ beadings 7
 brideless 4
 bombazine 1
 balanid 4
-boracous 2
+boracous 3
 baffling
 bruchidae 2
 barbecued 2
@@ -14581,7 +14581,7 @@ banefulness
 basifies 1
 balladeer 1
 berretta 1
-branchlet 1
+branchlet 2
 bailer 3
 branchman 3
 brandenburg 2
@@ -15298,7 +15298,7 @@ bisharin 2
 blueblaw 1
 bestrewed
 behusband 3
-butenes 3
+butenes 4
 bicornous 1
 bridesmaid 1
 bridesmaids
@@ -16448,7 +16448,7 @@ barque 2
 benzdioxtriazine 4
 balsamy 5
 bogy 1
-bumicky
+bumicky 1
 brushback
 butt 1
 bladesmith 2
@@ -17716,7 +17716,7 @@ burma 2
 begazed 3
 bestead 3
 bollard
-beshouts 2
+beshouts 3
 birling 1
 bookways 3
 bombshell
