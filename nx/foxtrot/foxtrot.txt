@@ -800,7 +800,7 @@ fluctuations 1
 fanjet 4
 fastened 2
 fons 3
-feckly 5
+feckly 6
 flemings 1
 footbath 1
 forerequest 4
@@ -4287,7 +4287,7 @@ firmarii 5
 furmeties 1
 flunkeys 3
 forrader 3
-farhand 9
+farhand 10
 flutemouth 5
 forebodement 6
 forbearantly 2
@@ -8102,7 +8102,7 @@ fessing 2
 falbala 5
 funic 6
 forestral 10
-forestries
+forestries 1
 firebrats 6
 furnitures 7
 fumigating 2
@@ -11475,7 +11475,7 @@ fiction 5
 furcately 3
 fissury 3
 ferntickle 1
-fin 3
+fin 4
 ferri 1
 foliolose 4
 freelancing 3
@@ -11612,7 +11612,7 @@ fraternal 6
 febrifugal 2
 for 1
 fetch 2
-forcarve 1
+forcarve 2
 frough 3
 frack 6
 forewinning
