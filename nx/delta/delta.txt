@@ -326,7 +326,7 @@ daidlie
 dupatta 1
 dimeran 1
 dummyweed 2
-disarm 6
+disarm 7
 deltaite 2
 denumberment 4
 damier 1
@@ -3520,7 +3520,7 @@ desaturate 2
 desiccated 3
 defloration 2
 dagobas 2
-desmomyaria
+desmomyaria 1
 dufoil 3
 drapery 2
 drowsiest 1
@@ -8210,7 +8210,7 @@ diaconicum 1
 divers 2
 damasked 3
 dissectors 4
-dulcor
+dulcor 1
 diorism 4
 diadochic 2
 diadochite 1
@@ -9837,7 +9837,7 @@ defacers
 darnings 1
 dactylosternal 4
 dissertation
-downweighted 3
+downweighted 4
 dives 2
 duocosane 2
 dispapalize
@@ -12846,7 +12846,7 @@ divertissant 1
 decuplet 4
 deferentiality 1
 dominative 3
-draggletailedly 1
+draggletailedly 2
 dhanvantari 4
 dysmenorrheic 1
 dustups 1
@@ -13000,7 +13000,7 @@ dioscuri 2
 dight 1
 distater 3
 dispand 1
-dusts 1
+dusts 2
 descaling 2
 diphthongized 4
 dispar 2
@@ -16234,7 +16234,7 @@ diseasing 2
 distempering
 deplete 1
 dendroceratina 2
-dissue 1
+dissue 2
 dacryocystoblennorrhea 6
 dindymus
 distilled 6
