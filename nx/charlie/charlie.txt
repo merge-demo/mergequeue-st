@@ -4182,7 +4182,7 @@ cholecystotomies 2
 cardiometer 4
 cardiometric 1
 cardiomyomalacia
-cardiomyopathy
+cardiomyopathy 1
 camshaft 1
 cafoy
 cardionecrosis 2
