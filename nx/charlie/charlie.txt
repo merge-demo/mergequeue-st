@@ -124,7 +124,7 @@ codshead
 cabinetmaking 2
 capacitated 2
 cabinetted 1
-coumalic 2
+coumalic 3
 chordophone
 clitelline 1
 cabinetworker
@@ -2174,7 +2174,7 @@ castrations 6
 camphocarboxylic 1
 camphoid 5
 choryos 2
-camphol 2
+camphol 3
 campholic 2
 compilatory
 coleorhiza 3
@@ -7117,7 +7117,7 @@ centners 3
 centones 1
 centonism 1
 capitals 1
-centonization
+centonization 1
 centos 1
 cerebropathy 1
 centra 2
@@ -21354,7 +21354,7 @@ centremost 1
 conciliarism 3
 chromonemic 1
 commissionship
-carbones
+carbones 1
 carbonator
 conciliations 2
 conciliator
@@ -28048,7 +28048,7 @@ crambe
 crambes
 crambidae 2
 chemosynthetically 4
-crambos 4
+crambos 5
 crambus
 cramel 2
 corsie 2
@@ -30467,7 +30467,7 @@ cascables 1
 ctenodont 1
 cellulifugally 4
 cymotrichous 2
-circumstantiates 3
+circumstantiates 4
 ctenodus 3
 coffinite
 chloridize
