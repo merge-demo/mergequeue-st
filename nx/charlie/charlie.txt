@@ -1107,7 +1107,7 @@ crossbarred 2
 calcinate 1
 calcinator 1
 calcine 3
-coherently 2
+coherently 3
 candareen 1
 cytherea 2
 cheeser 1
@@ -3578,7 +3578,7 @@ comatulae 1
 comminuting
 captor 3
 capturable 1
-catechized 2
+catechized 3
 captured
 captures 1
 capturing 1
@@ -7683,7 +7683,7 @@ cityward
 croquet 1
 cerniture 1
 cernuous 1
-contracter
+contracter 1
 cerographical
 ceroline
 cerolite 1
@@ -11977,7 +11977,7 @@ choric 1
 chorines 1
 collunarium
 cachina 1
-chorioallantoic
+chorioallantoic 1
 chorioallantoid
 chorioallantois
 centrifugation 2
@@ -15835,7 +15835,7 @@ cleavable
 cleavage 3
 cleavages
 cleaveful 1
-cleavelandite 1
+cleavelandite 2
 contentness 2
 cleaver 2
 cleavers 1
@@ -22542,7 +22542,7 @@ clings
 conjunctively 1
 cedis
 chersonese 1
-chimbleys 3
+chimbleys 4
 cheekful 2
 conjuncts
 conjunctur 4
@@ -26760,7 +26760,7 @@ counterborer 1
 counterboring 2
 curbstones
 counterbrand 1
-confutable 2
+confutable 3
 countercathexis
 counterchanged 2
 countercharm 2
