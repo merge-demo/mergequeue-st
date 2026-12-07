@@ -2645,7 +2645,7 @@ forcipulata 5
 farmyardy 4
 fabric 3
 falanaka 3
-fixed 3
+fixed 4
 feluccas 6
 freshes 6
 fluocerite 4
@@ -2672,7 +2672,7 @@ farcers
 falsely 9
 fittonia 2
 fluoridating 5
-fistular 3
+fistular 4
 fertilizational 3
 funeral 5
 fallowed 4
@@ -5202,7 +5202,7 @@ fosterlings 2
 foliaging 4
 frontierlike 5
 frivolers 3
-foreclaw 5
+foreclaw 6
 filaree 7
 fuchsia 4
 familarity 3
@@ -6786,7 +6786,7 @@ fold 4
 fantasy 1
 fleechment 4
 frosts 4
-frosteds 4
+frosteds 5
 fenny 3
 foredevised 4
 floridean 2
@@ -6861,7 +6861,7 @@ foliose 7
 flachery 5
 flittingly 3
 forgeman 1
-foliot 5
+foliot 6
 floribunda 4
 forthby 3
 ferritungstite 3
@@ -8191,7 +8191,7 @@ foreuse 3
 fillercap 1
 fetishistic 6
 fibulas 7
-fasthold 1
+fasthold 2
 fribbling 1
 fideicommissor 4
 fingerboards 4
@@ -8681,7 +8681,7 @@ findon 5
 flamberge 2
 filterability 5
 fourposters 6
-filigraned 5
+filigraned 6
 futharks 1
 feet 1
 frustrable 1
@@ -9643,7 +9643,7 @@ flagellant 3
 fretting 5
 florilage 2
 fussing 3
-fatalists 4
+fatalists 5
 faqir 3
 foreseeability 6
 filipinize 3
@@ -11408,7 +11408,7 @@ flavoursome
 flams 3
 functionlessness 3
 floors 1
-frosk
+frosk 1
 feater 4
 fringe 3
 forksmith 2
@@ -11542,7 +11542,7 @@ frena 5
 foxfeet 4
 fuselages 3
 fuselike 1
-fermentations 1
+fermentations 2
 faradiser 2
 fathomlessly 4
 fetishism 4
