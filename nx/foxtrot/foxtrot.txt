@@ -66,7 +66,7 @@ facebar 3
 facebow 5
 fenchone 5
 faceharden 2
-flagships 4
+flagships 5
 flecken 2
 facellite 3
 ferrocyanide 5
@@ -5606,7 +5606,7 @@ flannelmouthed 2
 flowery 3
 furbearer 4
 flammulation 4
-froebelist 2
+froebelist 3
 frillier 3
 fanaticized 1
 forefeel 4
