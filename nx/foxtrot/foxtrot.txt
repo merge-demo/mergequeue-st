@@ -3630,7 +3630,7 @@ foregut 3
 filiformed 4
 footmaker 6
 frisbees 3
-flook 3
+flook 4
 farmable 2
 fridstool 3
 flashing 6
@@ -4617,7 +4617,7 @@ fitchew 3
 fitified 5
 fluoridizing
 frontomalar 5
-fourragere 3
+fourragere 4
 fdtype
 flavory 4
 fullams 4
@@ -10111,7 +10111,7 @@ flyball 2
 foamiest 1
 factitiousness 6
 footnotes 4
-fetalism 4
+fetalism 5
 fuscescent 4
 flammability 2
 fellowed
