@@ -13405,7 +13405,7 @@ ascill
 anywhence 2
 appurtenance 1
 anywhither 2
-anywither
+anywither 1
 anhalonium
 areolar
 androgenic
@@ -19538,7 +19538,7 @@ argumental 2
 autecious 1
 anesthesiant 2
 asynchronous
-aramayoite 2
+aramayoite 3
 accede
 amiga 1
 adjacency
