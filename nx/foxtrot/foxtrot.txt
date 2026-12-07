@@ -2042,7 +2042,7 @@ farouche 1
 feltwork 8
 falconet 3
 fourpounder 6
-ferngrower 4
+ferngrower 5
 frontspiece 3
 feinter 3
 faucalize 1
@@ -8681,7 +8681,7 @@ findon 5
 flamberge 2
 filterability 5
 fourposters 6
-filigraned 5
+filigraned 6
 futharks 1
 feet 1
 frustrable 1
