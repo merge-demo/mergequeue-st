@@ -9704,7 +9704,7 @@ coexclusive 1
 cheilodipteridae
 cheilodipterus 2
 colostral 1
-cheiloplasty
+cheiloplasty 1
 cheilostomata 1
 cheilostomatous
 complied 1
@@ -19807,7 +19807,7 @@ convening
 carburometer 1
 crepitous 2
 cafenet
-comecrudo
+comecrudo 1
 comeddle 2
 chidingly
 cincinnati
