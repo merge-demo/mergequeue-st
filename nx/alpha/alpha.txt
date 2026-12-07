@@ -2457,7 +2457,7 @@ actinozoon 3
 aedes 1
 academicianship
 acipenserine
-antihemisphere
+antihemisphere 1
 amarthritis
 artistdom 5
 acipenseroidei 3
@@ -6801,7 +6801,7 @@ affluents 2
 almagra 1
 amyelinic 3
 adipocerous 2
-adopt 4
+adopt 5
 airbrushing 1
 amitabha 1
 airburst 2
@@ -11720,7 +11720,7 @@ antiquist 3
 acrocentric 2
 anaerobion 2
 apocrisiary 3
-anaerobiont
+anaerobiont 1
 anaerobiosis
 anaerobiotic
 anaerobium
@@ -21559,7 +21559,7 @@ aspidiske
 autotypies
 aspidistra
 aullay
-aurorean 1
+aurorean 2
 aspidistras
 aspidium 3
 aspidobranchiata 1
@@ -22307,7 +22307,7 @@ astream 4
 adamically 2
 astrictive
 astrictively
-axialities 2
+axialities 3
 autodynamic 1
 antal 2
 astride 1
