@@ -5012,7 +5012,7 @@ fissive
 filmcard 4
 flaneur 1
 frescoes 5
-foremartyr 2
+foremartyr 3
 filet 3
 fluctuable 2
 faceable 3
@@ -5456,7 +5456,7 @@ fainest 4
 formulator 1
 famished 6
 foresummer 5
-feridjee 1
+feridjee 2
 furfuration 1
 fanatic 4
 fretsome 5
@@ -5788,7 +5788,7 @@ flurriedly 3
 faailk 3
 fluorocarbon 4
 faunated 5
-foreheads
+foreheads 1
 fulgurant 1
 fribble 3
 family 3
@@ -8329,7 +8329,7 @@ frontlets 1
 flintify 4
 finableness 2
 forgoer 4
-fidges 1
+fidges 2
 forgoers 1
 fetas 3
 flasher 3
