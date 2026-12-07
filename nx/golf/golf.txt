@@ -3493,7 +3493,7 @@ guytrash 4
 grenadin 4
 gegenschein 1
 goth 3
-geums 1
+geums 2
 garmentworker 6
 ganglions 2
 gymnorhina 5
@@ -10521,7 +10521,7 @@ gibs 3
 gulix 1
 grallic 1
 geast 6
-galeorchis 6
+galeorchis 7
 gilly 5
 gadsbodikins 4
 gonal 3
