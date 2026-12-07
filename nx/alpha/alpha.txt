@@ -531,7 +531,7 @@ acidities 2
 absterge 1
 acecaffin 3
 ague 1
-axolemma 1
+axolemma 2
 abjurement 1
 abjurer 2
 abjurers 1
@@ -2313,7 +2313,7 @@ apsid
 anabas 2
 arsenicate 2
 areographer
-archegosaurus 2
+archegosaurus 3
 acichloride 2
 aciculae 3
 amended 1
@@ -7925,7 +7925,7 @@ arterionecrosis 3
 amor
 austerely 4
 aleikoum
-accidentality 1
+accidentality 2
 agammaglobulinemia 6
 aleiptic 2
 actinology
@@ -8573,7 +8573,7 @@ allabuta 5
 antiphonal 1
 alamannic 3
 admrx 1
-archaeologically
+archaeologically 1
 allagite 1
 ailuroid 1
 allagostemonous 4
@@ -9450,7 +9450,7 @@ alsophila 1
 allusory 3
 adamitic 1
 alstonia
-alstonite 2
+alstonite 3
 amphiphloic
 anticathode 2
 alimentatively 1
@@ -10817,7 +10817,7 @@ acrolith 1
 amitrole
 ancre 1
 aureolas 2
-antiagglutinating 1
+antiagglutinating 2
 aged
 amiantuses 2
 amyxorrhea 2
@@ -12266,7 +12266,7 @@ afacing 4
 andrewsite 3
 anchimonomineral 6
 aetiogenic 5
-aegirite 3
+aegirite 4
 anchorages 2
 afterloss 2
 anchorlike 2
@@ -12344,7 +12344,7 @@ anconas 1
 anconeus
 aeroneurosis 2
 ancony 4
-anconoid
+anconoid 1
 aruncus 2
 argufiers 1
 ancora 2
@@ -12779,7 +12779,7 @@ anepia
 angetenar 1
 antipriming 1
 angiectasis 2
-apocathartic 3
+apocathartic 4
 apostemate 1
 anomocarpous 1
 apyrous
@@ -13303,7 +13303,7 @@ addossed 4
 anisobranchiate 5
 assailant
 anisocercal 3
-acetifying
+acetifying 1
 anisocytosis 1
 aval 1
 apograph 2
@@ -14166,7 +14166,7 @@ acclamator 3
 antenumber 1
 adrostal 1
 antenuptial 3
-aplasias 2
+aplasias 3
 anteocular 1
 amphoriskoi 1
 animalize 1
@@ -17059,7 +17059,7 @@ arthrotropic
 apocopes 1
 apocrenic 1
 agatha 1
-apocryph 1
+apocryph 2
 anaplasia 1
 atikokania 1
 actuates 1
@@ -18861,7 +18861,7 @@ alamire 2
 alloplasty 1
 amis 2
 antiaphthic
-asculae
+asculae 1
 awards 5
 accorder 1
 archhumbug 2
@@ -24089,7 +24089,7 @@ accumulations 2
 accusatrix 2
 approximable 3
 autoecism 3
-alloimmune 1
+alloimmune 2
 anacondas 1
 apogenous 2
 arrtez
