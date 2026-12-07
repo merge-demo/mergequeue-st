@@ -316,7 +316,7 @@ collidine 1
 crumbing 1
 cackerel 2
 crinogenic 4
-counterend 2
+counterend 3
 cacklers 3
 corycia 1
 carrageenin 2
@@ -22123,7 +22123,7 @@ chlorine
 confound
 cellulous 1
 carragheen 1
-confounded 2
+confounded 3
 chironomic 3
 cromerian 2
 catholicizer 2
@@ -24631,7 +24631,7 @@ cypripedium 3
 copingstone
 chaplainry 2
 copiosity 2
-chanteyman 1
+chanteyman 2
 copious 2
 copiousness 2
 cloners 1
@@ -29518,7 +29518,7 @@ crackerberry 1
 cristobalite 1
 cerebrums
 crystoleum
-crystolon
+crystolon 1
 crit 2
 criteria 2
 cryptogamous 1
