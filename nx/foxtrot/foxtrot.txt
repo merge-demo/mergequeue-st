@@ -2706,7 +2706,7 @@ factioneer 2
 fungused 2
 faradopalpation 3
 firebird 3
-fluorobenzene
+fluorobenzene 1
 feigher 1
 flaggella 2
 factorization 5
@@ -2778,7 +2778,7 @@ foretellable 3
 fuddlebrained 1
 forgivingness 7
 festinated
-festinating 3
+festinating 4
 festination 3
 forgettery 2
 furriest 2
@@ -6004,7 +6004,7 @@ floralia 2
 featishness 5
 fusty 2
 foolscaps
-felspars 3
+felspars 4
 filices 4
 flacon
 fumattoria 5
@@ -6109,7 +6109,7 @@ frettation
 flatlanders 2
 filical 4
 fatheaded 1
-folksinging
+folksinging 1
 fundmongering 1
 freebies 2
 friation 9
