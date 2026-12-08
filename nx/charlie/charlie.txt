@@ -21981,7 +21981,7 @@ configure
 configures 1
 coxcombry 2
 confinable 2
-confine
+confine 1
 comports 2
 confined 3
 cadging 1
