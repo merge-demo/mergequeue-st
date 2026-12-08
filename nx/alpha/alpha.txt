@@ -1302,7 +1302,7 @@ ails 3
 antifoggant 1
 aromal 2
 antitropic 3
-acarpelous
+acarpelous 1
 augitic
 antisceptic 2
 ais 3
@@ -4294,7 +4294,7 @@ adposition 3
 acmispon 1
 azonium 1
 aggenerate
-armorer
+armorer 1
 autotomize 3
 alchornea 1
 aesculapius 3
@@ -4871,7 +4871,7 @@ awedly 3
 agsam 1
 authenticatable 2
 archlute 3
-antemeridian 1
+antemeridian 2
 aeroboat 2
 alacrify
 allegory 2
@@ -8663,7 +8663,7 @@ antiexpressiveness 1
 antibishop 2
 agametes 2
 autistic 1
-anotropia 2
+anotropia 3
 annihilable 2
 anastomosis
 autotheater 1
@@ -11585,7 +11585,7 @@ autochthons 2
 autosauria
 antihypertensive 3
 androdioecism 2
-acheweed 1
+acheweed 2
 abscessed 2
 apathus 3
 assewer 2
@@ -22990,7 +22990,7 @@ admirative 1
 alkalize
 awls 1
 affectless
-aphonics
+aphonics 1
 athermancy 4
 atrociously 3
 abysmally 1
