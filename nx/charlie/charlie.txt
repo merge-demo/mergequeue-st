@@ -12541,7 +12541,7 @@ coadjacency 2
 chromoscopy 4
 capacitances 1
 coobah 2
-chromosomally 1
+chromosomally 2
 celoscope
 cornercap 1
 collophore 2
@@ -12843,7 +12843,7 @@ crookshouldered 3
 crithmene 1
 chuppah 1
 cornuate
-cecile
+cecile 1
 chuprassy 1
 canasta 2
 calorite 1
@@ -15432,7 +15432,7 @@ clarification 2
 clarifier 2
 clarifiers 3
 chiefry 2
-clarifying 1
+clarifying 2
 clarin 1
 cleaved 1
 clarinet 2
