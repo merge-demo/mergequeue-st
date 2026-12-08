@@ -1135,7 +1135,7 @@ branky 1
 barkstone 2
 bromines 3
 bedimmed 2
-bluethroat 2
+bluethroat 3
 bargestone 1
 breakwind 1
 burseraceae 5
@@ -7718,7 +7718,7 @@ bagleaves 1
 bulbotuber 3
 boomy 1
 besin 3
-behavioral 3
+behavioral 4
 bhangi 2
 bhara 3
 bevy 4
@@ -9609,7 +9609,7 @@ bisectrices 2
 bednighted 1
 busybodyness 1
 bullheadedness 4
-bisects 3
+bisects 4
 bottleflower 2
 banalize 6
 bosky 4
@@ -9985,7 +9985,7 @@ biland 2
 bergerette 5
 basommatophora 2
 bultong 2
-bryum 3
+bryum 4
 balustraded 2
 besauce 1
 baresma
@@ -14465,7 +14465,7 @@ bewailment 2
 blackbeetle 1
 bingee 3
 bathochromic
-breeds
+breeds 1
 bowralite 1
 banquette 5
 bigamy 2
@@ -15233,7 +15233,7 @@ breastplough 5
 blunted
 brushman 4
 blockheadedness 3
-bryce 1
+bryce 2
 brick 2
 battened 2
 brickbat 4
@@ -17441,7 +17441,7 @@ balsawood
 birdnester 3
 brocage 2
 bluewing 1
-bughouses 2
+bughouses 3
 bunkie 1
 buffi 1
 boccies 2
