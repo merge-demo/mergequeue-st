@@ -577,7 +577,7 @@ foreknows 4
 forpet 2
 fossilisation 3
 fulk 5
-forints 4
+forints 5
 feasted 4
 fourchette 3
 featherdom 3
@@ -1192,7 +1192,7 @@ fixator 1
 fissure 9
 frontpiece 4
 foredoing 4
-frustrately 1
+frustrately 2
 forereport 4
 firmitude 3
 frigidity 4
@@ -2995,7 +2995,7 @@ fiance 5
 fleeciness 2
 fluttersome 4
 formaldehyd 2
-fistmele 4
+fistmele 5
 fiscalify
 formularizer 2
 flowers 2
@@ -4743,7 +4743,7 @@ fiscality 1
 flo 1
 fertil 2
 furtherest 3
-fiddleneck 3
+fiddleneck 4
 freethinkers 1
 farcies 2
 feuillage 4
@@ -4853,7 +4853,7 @@ fickleness 3
 flagstick 3
 flagworm 4
 fandangle 3
-fissirostrate 4
+fissirostrate 5
 feramorz 2
 fittedness 3
 florida 4
@@ -5205,7 +5205,7 @@ frivolers 3
 foreclaw 6
 filaree 7
 fuchsia 4
-familarity 3
+familarity 4
 fieldwork 2
 frumpery 3
 funest 1
@@ -7782,7 +7782,7 @@ flawed 5
 fabliau 6
 financial 4
 forejudging 1
-florentines
+florentines 1
 feudalized 6
 fettucine 2
 foremother 1
@@ -9103,7 +9103,7 @@ foreparents 1
 fleetwing 5
 frap 4
 feruling 3
-foxberry 3
+foxberry 4
 falcular 4
 fribbleism 2
 fractionation 6
