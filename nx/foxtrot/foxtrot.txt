@@ -3915,7 +3915,7 @@ filopodia 1
 false 2
 filea 4
 fined 4
-faulty 3
+faulty 4
 farmy 4
 formature 2
 forlese 5
@@ -9408,7 +9408,7 @@ facesaving 4
 formularisation 5
 foretimed 6
 fritillaria 5
-federator
+federator 1
 frigatoon 2
 fascinates 4
 flocculant 3
@@ -9531,7 +9531,7 @@ financed 4
 fishwoman 2
 facinorous 5
 ffa 8
-frauleins 2
+frauleins 3
 formaliter 3
 fissiparousness 4
 flatbottom
@@ -10759,7 +10759,7 @@ flam 2
 flotsams 4
 fideisms 4
 frumps 6
-forcedly 8
+forcedly 9
 frustrating 3
 fairing 6
 frustrative 3
