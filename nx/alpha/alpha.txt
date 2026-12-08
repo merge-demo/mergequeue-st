@@ -1122,7 +1122,7 @@ agra 2
 abusefully
 abusefulness
 arabinose
-antiegoism 3
+antiegoism 4
 aminomyelin 1
 aroint 1
 abuses 4
@@ -1302,7 +1302,7 @@ ails 3
 antifoggant 1
 aromal 2
 antitropic 3
-acarpelous
+acarpelous 1
 augitic
 antisceptic 2
 ais 3
@@ -4294,7 +4294,7 @@ adposition 3
 acmispon 1
 azonium 1
 aggenerate
-armorer
+armorer 1
 autotomize 3
 alchornea 1
 aesculapius 3
@@ -5585,7 +5585,7 @@ alives 4
 aftermark 2
 atenist
 auriculo 4
-antisialic 2
+antisialic 3
 aftermilk 3
 arteriovenous
 azophosphin 1
