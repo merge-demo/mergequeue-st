@@ -1302,7 +1302,7 @@ ails 3
 antifoggant 1
 aromal 2
 antitropic 3
-acarpelous
+acarpelous 1
 augitic
 antisceptic 2
 ais 3
@@ -4294,7 +4294,7 @@ adposition 3
 acmispon 1
 azonium 1
 aggenerate
-armorer
+armorer 1
 autotomize 3
 alchornea 1
 aesculapius 3
@@ -13025,7 +13025,7 @@ assimilable 2
 athelings
 alkalisable 1
 angareeb 1
-apolitically 2
+apolitically 3
 apologist 2
 afar 5
 angulous 1
