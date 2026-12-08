@@ -10216,7 +10216,7 @@ fleishig 1
 formalism 3
 flint 3
 frangibleness 3
-feebly
+feebly 1
 facingly 1
 farce 4
 foxchop 1
@@ -11117,7 +11117,7 @@ frostwork 4
 functionalist 3
 fundamentalist 1
 font 5
-fiendlier 7
+fiendlier 8
 flops 3
 fervanite 2
 foyaite 4
