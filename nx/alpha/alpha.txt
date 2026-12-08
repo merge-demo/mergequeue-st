@@ -39,7 +39,7 @@ allseeds 1
 aurine 2
 aethogen 2
 aerometeorograph 2
-abaciscus 2
+abaciscus 3
 aquanaut 2
 autopsist 1
 accessorily 1
@@ -1122,7 +1122,7 @@ agra 2
 abusefully
 abusefulness
 arabinose
-antiegoism 3
+antiegoism 4
 aminomyelin 1
 aroint 1
 abuses 4
@@ -1302,7 +1302,7 @@ ails 3
 antifoggant 1
 aromal 2
 antitropic 3
-acarpelous
+acarpelous 1
 augitic
 antisceptic 2
 ais 3
@@ -3047,7 +3047,7 @@ arrimby 2
 antesignanus 4
 angioparesis
 antifoaming 2
-accoil 5
+accoil 6
 altaltissimo 1
 actinocrinid 2
 aphasias 2
@@ -4294,7 +4294,7 @@ adposition 3
 acmispon 1
 azonium 1
 aggenerate
-armorer
+armorer 1
 autotomize 3
 alchornea 1
 aesculapius 3
@@ -5618,7 +5618,7 @@ aftersound 1
 anterevolutional 2
 afterspring 3
 anatron 2
-arsenicism
+arsenicism 1
 anhele
 afterstretch 2
 amphitriaene 4
@@ -6455,7 +6455,7 @@ arthrotome 3
 arapaimas 3
 agrostemma 3
 acrogamy 1
-agrostography
+agrostography 1
 algesthesis 3
 antivenom
 agrostologic 1
@@ -11499,7 +11499,7 @@ adonic 2
 amygdalae 7
 amu 5
 arteriae 1
-amuchco 3
+amuchco 4
 amuck 2
 amueixa 4
 abdominovaginal 1
@@ -12730,7 +12730,7 @@ autoheterosis 2
 activity
 angelically
 alambique
-amb 2
+amb 3
 atonalism
 angelicalness 1
 angelicic 3
@@ -13025,7 +13025,7 @@ assimilable 2
 athelings
 alkalisable 1
 angareeb 1
-apolitically 2
+apolitically 3
 apologist 2
 afar 5
 angulous 1
@@ -17867,7 +17867,7 @@ apprehending 2
 antonomasy 2
 algraphy 2
 awan
-afterwash
+afterwash 1
 argininephosphoric 1
 aleutite 1
 apprense 1
@@ -19675,7 +19675,7 @@ aggregates 2
 aristocraticism
 araroba 2
 affabrous
-amanuensis 1
+amanuensis 2
 aristocratism
 aristocrats 1
 adrectal 1
@@ -19973,7 +19973,7 @@ amines
 arnberry 1
 adenotome 2
 alkanol 1
-address
+address 1
 antiscientifically
 announcements 1
 arne 1
