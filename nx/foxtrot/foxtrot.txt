@@ -1192,7 +1192,7 @@ fixator 1
 fissure 9
 frontpiece 4
 foredoing 4
-frustrately 1
+frustrately 2
 forereport 4
 firmitude 3
 frigidity 4
@@ -3626,7 +3626,7 @@ fimbristylis 2
 florally 3
 fuchsines 3
 foreordination 9
-foregut 3
+foregut 4
 filiformed 4
 footmaker 6
 frisbees 3
@@ -4303,7 +4303,7 @@ forequarters 2
 fluyt 3
 factive 2
 fet 5
-fusee 5
+fusee 6
 ferd 3
 flamethrower
 funditor 4
@@ -5666,7 +5666,7 @@ fluidising 7
 fireable 6
 flimsiness 2
 fairleads 2
-flinch 8
+flinch 9
 flagleaf 2
 fatted 4
 fishnets 3
@@ -6809,7 +6809,7 @@ forseeable 5
 fluidics
 ferme 4
 frontal
-footbeat
+footbeat 1
 faithfuls 2
 finmark 3
 forams 2
@@ -8109,7 +8109,7 @@ fumigating 2
 fiendfully 7
 ferrochromium 6
 fissuriform
-flusterated 4
+flusterated 5
 frippet 3
 forejudged 2
 forenews 1
