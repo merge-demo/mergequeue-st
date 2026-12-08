@@ -3460,7 +3460,7 @@ bastions 3
 boughpot 2
 bef 3
 bastite
-brushfire 2
+brushfire 3
 brigade 2
 basto 3
 baguios 2
@@ -5282,7 +5282,7 @@ brimless 2
 bubbies 3
 batrachoididae 2
 botulinal
-bontebuck 2
+bontebuck 3
 beady 2
 betsy 4
 beggiatoaceae 4
@@ -6253,7 +6253,7 @@ becalmed 2
 bimodulus
 benni 2
 bennies 2
-benomyl 1
+benomyl 2
 benightedness 1
 benorth
 benefact 2
@@ -6849,7 +6849,7 @@ benkulen
 bigener 2
 buicks 1
 bioluminescent 1
-bescourge 3
+bescourge 4
 buckeroos 5
 bust 4
 bescramble 2
@@ -7944,7 +7944,7 @@ bungalows 2
 batoka 1
 buaze 3
 butic 1
-baseline 2
+baseline 3
 butanone 1
 bowlders 1
 bistoury 2
@@ -8763,7 +8763,7 @@ birchen 2
 bedrown 4
 bicentennial 1
 bloodcurdlingly 4
-benedight 1
+benedight 2
 bungo 2
 beezer
 binaphthyl 1
@@ -11768,7 +11768,7 @@ bobsleded 2
 bigeyes
 bacteriopurpurin 5
 barrens 4
-bucephala
+bucephala 1
 biology 1
 beringleted 3
 backed 1
@@ -13531,7 +13531,7 @@ bouch 1
 beatae 1
 blacksmith 2
 blesmol 1
-belime
+belime 1
 baccae 3
 blackbrush 4
 barometrography 2
@@ -14341,7 +14341,7 @@ broachers 3
 bye 3
 biznaga 3
 boatowner 3
-blubbing 1
+blubbing 2
 barefit 1
 brahmachari 3
 blacklist 3
@@ -15474,7 +15474,7 @@ bota 1
 bifurcations 2
 battledoring 1
 brilliancies 2
-backtrack 4
+backtrack 5
 bagged 3
 brilliandeer 1
 buonamani
