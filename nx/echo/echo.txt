@@ -2606,7 +2606,7 @@ electrophoretogram 4
 exturb 4
 estimated 1
 elanet 2
-eave
+eave 1
 eu 2
 ecthetically 2
 execrations 1
