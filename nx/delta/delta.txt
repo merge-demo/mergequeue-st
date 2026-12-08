@@ -1416,7 +1416,7 @@ dispel 2
 downdale 3
 dismain 2
 demonomanie 1
-dorsiflexor 1
+dorsiflexor 2
 digitals 1
 delis 3
 drapability 4
@@ -1801,7 +1801,7 @@ debarbarization 1
 dilemma 3
 debark 2
 detaining 5
-dropseed 3
+dropseed 4
 drawknife 2
 debarking 4
 digamist 3
@@ -5431,7 +5431,7 @@ deossification 1
 deuterostomatous 3
 dissipates
 deoxycorticosterone 4
-dandically
+dandically 1
 dismounting 1
 diprotodontia 1
 dreadlessly 2
@@ -8873,7 +8873,7 @@ dicaryotic
 dicastery 1
 dichotomist 1
 dicasteries 1
-debaucheries 3
+debaucheries 4
 dicastic 3
 dysmenorrhea 2
 diccon 1
@@ -10363,7 +10363,7 @@ diospyraceous 4
 deforming
 daisee 1
 debonairly 4
-dyotheletical
+dyotheletical 1
 dancettee 4
 dhurnas 1
 diotic 1
@@ -11618,7 +11618,7 @@ doggonest 1
 dipetalous 1
 distributution 1
 discorded 5
-discordous 2
+discordous 3
 desmoscolex 2
 dotishness 5
 dialogged 1
@@ -12985,7 +12985,7 @@ dauntless
 depredicate 1
 dinoceratidae 2
 disorganization
-dinning 1
+dinning 2
 dace 3
 deconsecrating 1
 disorientate 2
@@ -13434,7 +13434,7 @@ dumbheaded 1
 drawglove 5
 dimetient 1
 disregardant 4
-disregarded
+disregarded 1
 drumskin 2
 disregardfulness 3
 dingbat 1
@@ -16876,7 +16876,7 @@ dozes 5
 depreciations 3
 dissyllabise 4
 diffidence 3
-demargarinate 5
+demargarinate 6
 drawspring 2
 dispersible 1
 divergingly 2
