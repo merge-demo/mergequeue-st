@@ -7942,7 +7942,7 @@ disallowable 1
 demicylinder 2
 downsteepy 6
 diathermal 1
-decimeters
+decimeters 1
 dextroaural 2
 dismes 4
 drupiferous 4
