@@ -24341,7 +24341,7 @@ cookable 4
 carbureter 2
 chapeau
 creation 2
-crull
+crull 1
 creatable 4
 classist 2
 coarrange 1
