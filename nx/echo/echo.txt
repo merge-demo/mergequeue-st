@@ -2606,7 +2606,7 @@ electrophoretogram 4
 exturb 4
 estimated 1
 elanet 2
-eave
+eave 1
 eu 2
 ecthetically 2
 execrations 1
@@ -6014,7 +6014,7 @@ equitriangular 2
 evenminded 2
 empiry 1
 eyrie 2
-estoque 2
+estoque 3
 expromissor 3
 endosarcs 3
 expire 4
@@ -7686,7 +7686,7 @@ enteroplasty
 erechtheus 2
 electropolish 2
 eonisms 4
-ean 1
+ean 2
 empannel 4
 eudiometrical 7
 eftsoon 1
@@ -13652,7 +13652,7 @@ elinvar 4
 epsilon 4
 epiphytically
 eremurus 2
-encoronet 3
+encoronet 4
 emamelware 3
 epitaph 3
 extending 3
