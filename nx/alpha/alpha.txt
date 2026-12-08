@@ -1302,7 +1302,7 @@ ails 3
 antifoggant 1
 aromal 2
 antitropic 3
-acarpelous
+acarpelous 1
 augitic
 antisceptic 2
 ais 3
@@ -2246,7 +2246,7 @@ antecabinet 3
 aphotaxis 1
 alleviation
 achrodextrinase 3
-anticentralism 1
+anticentralism 2
 achroglobin 3
 acts 2
 achroiocythaemia
@@ -3047,7 +3047,7 @@ arrimby 2
 antesignanus 4
 angioparesis
 antifoaming 2
-accoil 5
+accoil 6
 altaltissimo 1
 actinocrinid 2
 aphasias 2
@@ -3637,7 +3637,7 @@ acumination 1
 adharma 1
 asphalt 3
 abada 4
-antipodagron 4
+antipodagron 5
 aepyornis 1
 agelessly 5
 adelomorphic 3
@@ -4294,7 +4294,7 @@ adposition 3
 acmispon 1
 azonium 1
 aggenerate
-armorer
+armorer 1
 autotomize 3
 alchornea 1
 aesculapius 3
@@ -4871,7 +4871,7 @@ awedly 3
 agsam 1
 authenticatable 2
 archlute 3
-antemeridian 1
+antemeridian 2
 aeroboat 2
 alacrify
 allegory 2
@@ -8663,7 +8663,7 @@ antiexpressiveness 1
 antibishop 2
 agametes 2
 autistic 1
-anotropia 2
+anotropia 3
 annihilable 2
 anastomosis
 autotheater 1
@@ -11499,7 +11499,7 @@ adonic 2
 amygdalae 7
 amu 5
 arteriae 1
-amuchco 3
+amuchco 4
 amuck 2
 amueixa 4
 abdominovaginal 1
@@ -11585,7 +11585,7 @@ autochthons 2
 autosauria
 antihypertensive 3
 androdioecism 2
-acheweed 1
+acheweed 2
 abscessed 2
 apathus 3
 assewer 2
@@ -12730,7 +12730,7 @@ autoheterosis 2
 activity
 angelically
 alambique
-amb 2
+amb 3
 atonalism
 angelicalness 1
 angelicic 3
@@ -17867,7 +17867,7 @@ apprehending 2
 antonomasy 2
 algraphy 2
 awan
-afterwash
+afterwash 1
 argininephosphoric 1
 aleutite 1
 apprense 1
@@ -22990,7 +22990,7 @@ admirative 1
 alkalize
 awls 1
 affectless
-aphonics
+aphonics 1
 athermancy 4
 atrociously 3
 abysmally 1
@@ -25063,7 +25063,7 @@ anatripsology 1
 antiserums 1
 aworry 3
 antelation 1
-anaesthetist
+anaesthetist 1
 arcadianism 2
 aguinaldo
 adaptations 1
