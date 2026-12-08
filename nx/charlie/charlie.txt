@@ -6122,7 +6122,7 @@ cats
 catskill 1
 catso
 catsos 2
-carloadings 2
+carloadings 3
 catspaw 1
 catstane
 catstep
@@ -12541,7 +12541,7 @@ coadjacency 2
 chromoscopy 4
 capacitances 1
 coobah 2
-chromosomally 1
+chromosomally 2
 celoscope
 cornercap 1
 collophore 2
@@ -15105,7 +15105,7 @@ cladodont 2
 closetful 1
 cruelties 1
 chubbily
-cornucopiae
+cornucopiae 1
 cladodontidae 1
 cladodus
 cladogenesis
@@ -15432,7 +15432,7 @@ clarification 2
 clarifier 2
 clarifiers 3
 chiefry 2
-clarifying 1
+clarifying 2
 clarin 1
 cleaved 1
 clarinet 2
@@ -25611,7 +25611,7 @@ corporality 1
 cristivomer 1
 colugos 1
 corporalities
-corporals 3
+corporals 4
 cytostatically 2
 corporalship 2
 corporas
