@@ -755,7 +755,7 @@ grovers 3
 gansa 4
 gestapos 6
 grapewise 3
-gerim 3
+gerim 4
 gunbearer 3
 gambles 3
 gerkin 2
@@ -6203,7 +6203,7 @@ goatfishes 2
 gigmanic 3
 gytrash 6
 gilbertine 4
-gymnastics
+gymnastics 1
 glissader 8
 gregor 3
 garrisoned 4
@@ -7275,7 +7275,7 @@ gormandism 2
 gormandize 3
 glomi 5
 gormandizes 5
-gastroenteroptosis 3
+gastroenteroptosis 4
 gunbright 4
 gundeck 3
 gangsa 1
@@ -7448,7 +7448,7 @@ geest 5
 gougers 5
 gadids 2
 galbulidae 1
-gastralgy 6
+gastralgy 7
 galactogogue 4
 greable 2
 gynecophore 6
@@ -9164,7 +9164,7 @@ gusain 2
 grandnephew 5
 glaceed 2
 garapata 3
-geogonic 1
+geogonic 2
 gyms
 gouldian
 glauconitization 4
