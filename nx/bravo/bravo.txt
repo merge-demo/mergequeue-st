@@ -2669,7 +2669,7 @@ bilge
 bimensal 3
 bable 1
 bribeable 3
-barling 1
+barling 2
 barghest 3
 breechloader 2
 basiliscus 3
@@ -12322,7 +12322,7 @@ betrayer
 bombardments 2
 bombline 3
 bowdrill 1
-bombast
+bombast 1
 buglers 1
 bezzi 1
 beldame 3
