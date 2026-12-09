@@ -1991,7 +1991,7 @@ cameration 2
 camery
 camerier 1
 camerine 1
-casavas
+casavas 1
 camerinidae 2
 camerist
 campanero 1
@@ -2286,7 +2286,7 @@ cucullaris 1
 cholecyst
 canadian
 coagulase 2
-canadianize 4
+canadianize 5
 compassionable 1
 catchwords
 centaurus
@@ -4946,7 +4946,7 @@ columels
 chondriosomes 3
 cesarean 2
 circumambages
-cartelist
+cartelist 1
 costars 1
 cupeling 3
 chateaubriand
@@ -23850,7 +23850,7 @@ civilisedness 1
 cutins
 contribution 3
 chenier 2
-criterium
+criterium 1
 cephalob 1
 conopophaga 1
 contributional 1
