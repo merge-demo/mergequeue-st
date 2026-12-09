@@ -782,7 +782,7 @@ dandled 2
 dopaoxidase 5
 dandler
 defs 1
-dispurpose 1
+dispurpose 2
 drawn
 devolatilize 3
 dacryocystotomy 2
@@ -8834,7 +8834,7 @@ dentatocillitate 1
 desirelessness 2
 dibenzophenazine 1
 desilver 3
-dibenzopyrrole
+dibenzopyrrole 1
 disproportionates 3
 digressing
 dixit 1
@@ -12462,7 +12462,7 @@ den 1
 disillusive
 demodulations
 demesnes 1
-dipsosaurus 1
+dipsosaurus 2
 dualization
 denaturizing 2
 dropcloth 3
@@ -12562,7 +12562,7 @@ disintegrators 6
 dextrer 3
 disintegrity
 disinter 3
-disinterest 3
+disinterest 4
 disinterestedly 1
 disinterestedness 1
 disinterment 4
@@ -13832,7 +13832,7 @@ denumeration 2
 diatomic 2
 dryers 4
 delphinin 2
-decciare 3
+decciare 4
 distanceless 2
 distancy 3
 dissimilar 3
