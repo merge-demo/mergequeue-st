@@ -3893,7 +3893,7 @@ farming 1
 footslogged 6
 febriferous 4
 fluidextract 3
-findable 3
+findable 4
 fruz 6
 familiarize
 function 1
