@@ -1823,7 +1823,7 @@ becombed 1
 baserunning 2
 belonid 3
 bikie 2
-bruiting 3
+bruiting 4
 bechtler 1
 blocklike 4
 benthamite 6
@@ -6695,7 +6695,7 @@ blitter 1
 balaamitical 2
 beeishness 2
 bellpull 3
-brontosaurus
+brontosaurus 1
 berm 2
 berme 4
 bathe 1
@@ -9704,7 +9704,7 @@ bourette 2
 bismite
 bismuthal 3
 bumblefoot 1
-bismuthate
+bismuthate 1
 becurl 3
 burhinus 1
 birchbark 2
@@ -15521,7 +15521,7 @@ brims 3
 brindisi 2
 barbitalism
 bromo 2
-beignet 1
+beignet 2
 bihai 1
 bans
 bondless
@@ -15911,7 +15911,7 @@ bopyridian 5
 bromhydrate 2
 besprinkling 2
 bromid 3
-bromidically 2
+bromidically 3
 bibliographer 3
 baulea 1
 brominate 5
@@ -15951,7 +15951,7 @@ barbeyaceae 6
 biose 2
 beekeeper 2
 bucrania 3
-bromoprotein 4
+bromoprotein 5
 baham 5
 barbated 3
 billtong 2
@@ -16895,7 +16895,7 @@ blurring 1
 bootmaker 1
 barbu 4
 bivalves 3
-bulbil 2
+bulbil 3
 barvell 2
 bufotalin 2
 bufotoxin 1
