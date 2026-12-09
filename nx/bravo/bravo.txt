@@ -622,7 +622,7 @@ bastiment 2
 bacteriodiagnosis 1
 bromates 1
 benomyls 3
-behearse 1
+behearse 2
 bacterid 3
 birdcages 3
 baraka 2
@@ -1193,7 +1193,7 @@ bajochi 1
 borborygmus
 bemeaned 3
 bajra 6
-bogeyed 3
+bogeyed 4
 brickset 4
 beltmen 2
 baized 4
@@ -5183,7 +5183,7 @@ bellbind 2
 beardfish 1
 befriender 2
 benignly 2
-blasphemously 4
+blasphemously 5
 balanoblennorrhea 2
 befriending
 bugbanes 2
