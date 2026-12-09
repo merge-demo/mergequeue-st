@@ -4149,7 +4149,7 @@ geomagnetic 5
 gimped 4
 gimpier 6
 guidable 4
-galactolytic
+galactolytic 1
 gliosa 1
 gigantosaurus 4
 ghibelline 2
@@ -4574,7 +4574,7 @@ gunlocks 4
 gaudy 8
 guerinet 2
 glossitic 4
-goldsmithry 4
+goldsmithry 5
 guttersnipish 2
 gyppers 4
 graphometer 2
@@ -8635,7 +8635,7 @@ geometrizing 3
 graziers 2
 ghoul 4
 gazon 4
-gullied 4
+gullied 5
 gambol 3
 goslarite 3
 gregge 4
@@ -10789,7 +10789,7 @@ genialness 3
 gonadectomy 7
 gresil 3
 gandered 4
-gignitive 3
+gignitive 4
 gamesomely 3
 guttated 4
 galeage
