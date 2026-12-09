@@ -722,7 +722,7 @@ falcation 4
 featherweed 1
 fluorination 4
 fenrir 1
-forepart 1
+forepart 2
 frankalmoigne 4
 foulmart 6
 fruitful 4
@@ -2378,7 +2378,7 @@ francic 4
 fluther 4
 fusile 5
 forgoes 4
-freeloving 5
+freeloving 6
 flaccidities 3
 futures 2
 footganger 3
@@ -3445,7 +3445,7 @@ frazzle 1
 fantasist 3
 fifteens 2
 faithless 4
-frauds 7
+frauds 8
 floridan 6
 fiftieth 5
 florilegia 3
@@ -3514,7 +3514,7 @@ fusicladium 1
 fute 3
 fleetingly 4
 figures 2
-feelingless 6
+feelingless 7
 foreact 5
 fasciculi 2
 foresting 4
@@ -3901,7 +3901,7 @@ findhorn 2
 filarees 4
 fine 1
 fineableness 4
-fumigators 2
+fumigators 3
 fusinist 6
 fluoridated 1
 fitly 9
@@ -4572,7 +4572,7 @@ fossilized 1
 fool 3
 feigned 5
 florulent 4
-frenchily 2
+frenchily 3
 fingery 3
 flippance 3
 forestwards 2
@@ -5361,7 +5361,7 @@ fascia 6
 flitterbat 2
 fruiteries 4
 ferulaic 2
-foldboater 2
+foldboater 3
 fascicular 1
 foreclosed 4
 fissured 3
@@ -5902,7 +5902,7 @@ faultfinding 1
 fdname 3
 flockings 7
 fallouts 3
-fulsamic 1
+fulsamic 2
 forgiveable 4
 folgerite 5
 frittered 3
@@ -6676,7 +6676,7 @@ fofarraw 2
 falderol 4
 fungicide 4
 fortifier 6
-faqirs 3
+faqirs 4
 feted 3
 flyblow 5
 flores 7
@@ -8870,7 +8870,7 @@ flighthead 9
 flushgate 9
 farmers 3
 forespoke 4
-fricandoes 3
+fricandoes 4
 flagellulae 5
 frakfurt
 fleeringly 2
@@ -9422,7 +9422,7 @@ functionary 3
 fummle 4
 fastenings 6
 fowk 1
-farmhold 5
+farmhold 6
 frails 2
 financer 4
 fisheater 1
@@ -11368,7 +11368,7 @@ flustrine 7
 fuchsin 6
 forfended 1
 furmenty 1
-foreassign 6
+foreassign 7
 fizzes 2
 frousier 1
 fluencies
