@@ -293,9 +293,9 @@ filar 5
 flexuosity 1
 fraternation 3
 faders 1
-feints 4
+feints 5
 feint 2
-fostell 4
+fostell 5
 finagles 3
 fibrillated 3
 fittiness 5
@@ -679,7 +679,7 @@ forzandos 2
 fobs 7
 familism 3
 firebolted 1
-farmstead 3
+farmstead 4
 forenotion 1
 ferromagnetic
 futilitarianism 5
@@ -781,7 +781,7 @@ floosy 1
 fustanelle 3
 familiarizes 1
 fantasticalness 4
-forcible 1
+forcible 2
 frisk 6
 fowl 4
 fermate 4
@@ -1250,7 +1250,7 @@ fleys 7
 fertileness 3
 fikh 2
 fastingly 2
-faradocontractility 2
+faradocontractility 3
 fastish 3
 fastnacht
 fastnesses 7
@@ -3784,7 +3784,7 @@ festooning 2
 fibrinolyses 2
 firefangs 2
 freya 3
-flawiest
+flawiest 1
 ferroconcretor 3
 fizzer 4
 fraterniser 2
@@ -4810,7 +4810,7 @@ frontoorbital
 fou 1
 fegary 4
 francisco 2
-fasciolaria 7
+fasciolaria 8
 fancifulness 4
 flinching 3
 floatiest 1
@@ -5184,7 +5184,7 @@ flangeway 3
 futter 4
 footpaddery 1
 filamentar 1
-francolin 2
+francolin 3
 frozenhearted 7
 fedifragous 2
 furmente 6
@@ -5373,7 +5373,7 @@ figged 7
 flnerie 4
 fluoridise 4
 foredetermine 3
-flunkyistic 6
+flunkyistic 7
 forthset 2
 flutists 4
 fleche 1
@@ -6414,7 +6414,7 @@ flathead 1
 furanoside 2
 flagelliferous 4
 floatmaker 5
-fatiguabilities 4
+fatiguabilities 5
 fossae 5
 fibromyositis 1
 frasera 3
@@ -8071,7 +8071,7 @@ forestation
 faceup 1
 farriers 5
 fructiculture 3
-foresteep 3
+foresteep 4
 flockmaster 3
 feyest 3
 flowerist 2
@@ -9620,7 +9620,7 @@ farsi 6
 fleeciest 2
 freebooter 1
 freebootery 6
-forestiera 1
+forestiera 2
 freebooting 5
 feltwork 2
 facete 3
@@ -9834,7 +9834,7 @@ falcula 3
 foraminal
 feminists 4
 fulminator 2
-feasance 4
+feasance 5
 freshmen 7
 fanners 6
 floorwalker 3
