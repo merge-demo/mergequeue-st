@@ -3561,7 +3561,7 @@ caption 2
 captioned 1
 convenably
 captioning
-captiousness
+captiousness 1
 captivance
 cucurbitine 2
 chaired 2
@@ -10071,7 +10071,7 @@ cheskey 2
 campine 2
 cheslep 1
 crestings 2
-clothesbrush 2
+clothesbrush 3
 chimney
 chemise 3
 counterfugue
@@ -16507,7 +16507,7 @@ changoan 1
 commercialisation 2
 cheddite 1
 cnidosac
-concentring 1
+concentring 2
 cloghaun 1
 cloghead 1
 carboxyl 1
@@ -17368,7 +17368,7 @@ conserve 1
 conveyorizer 1
 coated
 commensurations 2
-coatees
+coatees 1
 clivises 1
 craythur
 coatie 1
@@ -17888,7 +17888,7 @@ codirects
 cordonazo 1
 codist 3
 codivine
-codline 2
+codline 3
 calcigerous 2
 controlled 1
 codling
@@ -28825,7 +28825,7 @@ countertail
 cresselle
 cresset 3
 colima 1
-cressets 1
+cressets 2
 coffee 3
 cressiest 2
 cresswort 1
@@ -29347,7 +29347,7 @@ coadjutement 3
 coshering 3
 cryptomonadina
 cryptonema 2
-concernedness 2
+concernedness 3
 cryptonemiales 3
 cryptoneurous
 cml 1
