@@ -8247,7 +8247,7 @@ draped 1
 disputableness 2
 dispels 2
 diagonal 2
-diagonalizable
+diagonalizable 1
 diagonalization
 diagnosing 3
 duel 2
