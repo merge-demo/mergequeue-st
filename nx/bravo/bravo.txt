@@ -500,7 +500,7 @@ batteries 2
 breakax 2
 betweentimes
 buffo 2
-backstaff
+backstaff 1
 bridely 2
 blathering 4
 backstitch 2
@@ -10346,7 +10346,7 @@ bottomried 1
 billot 3
 bounderish 2
 buffability 4
-bamboozlers 1
+bamboozlers 2
 binarium 1
 boil 4
 boozers 2
@@ -12144,7 +12144,7 @@ bannets 1
 basti 4
 bannition 2
 boldos 2
-basketball 4
+basketball 5
 besmutch 2
 bugger 1
 bealing
