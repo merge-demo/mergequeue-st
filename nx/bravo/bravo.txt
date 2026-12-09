@@ -4046,7 +4046,7 @@ beakless 1
 bridgemaster
 beaks 1
 brooklet
-beala 1
+beala 2
 burglarproofing 3
 buchu 1
 bom 5
@@ -10661,7 +10661,7 @@ bollies
 bishopscap 3
 bleaky 2
 buist 2
-bleakness 2
+bleakness 3
 bleaks
 browd 3
 bewash 2
@@ -17585,7 +17585,7 @@ brightwork 4
 bervie 2
 bidentate
 brushball
-bemol
+bemol 1
 barbel 4
 bonnive 1
 bodstick 3
