@@ -834,7 +834,7 @@ baffleplate 2
 bewwept 1
 branchiopoo 1
 bibliophagist
-baffler
+baffler 1
 benjamins 1
 biffed 2
 balk 2
@@ -1197,7 +1197,7 @@ bogeyed 3
 brickset 4
 beltmen 2
 baized 4
-bajury
+bajury 1
 bonnaz 2
 braising
 bakal 1
@@ -1714,7 +1714,7 @@ barchan 4
 buqsha 2
 bagnios 2
 babbishly 2
-besottingly 6
+besottingly 7
 balneology 1
 breechesless 5
 bestializing 1
@@ -1820,7 +1820,7 @@ bedsprings 2
 bambute 2
 blackheart 3
 becombed 1
-baserunning 2
+baserunning 3
 belonid 3
 bikie 2
 bruiting 4
@@ -4750,7 +4750,7 @@ buckpot 4
 bedlar 1
 bazoo 2
 bibliotic 2
-blackseed 1
+blackseed 2
 bord 1
 burbled 4
 bedmate
@@ -5884,7 +5884,7 @@ boxholder 4
 begaudy 7
 basified 2
 bellweed 2
-beggardom 4
+beggardom 5
 bretons 1
 butterbur 1
 bellwether
@@ -14422,7 +14422,7 @@ boom
 blaw 2
 braininess 1
 basoga 2
-braining 2
+braining 3
 blobbing 3
 baken 4
 brothellike 3
