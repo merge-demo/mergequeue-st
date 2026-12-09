@@ -3823,7 +3823,7 @@ dicellate 2
 deionizations 2
 dichroiscope 2
 diatropic 2
-deionize 2
+deionize 3
 dephlegm
 deselects 3
 disinteresting 1
@@ -16607,7 +16607,7 @@ dissimilarities 3
 diatonically 3
 dragomanate 2
 disharmonic 3
-decompile 2
+decompile 3
 daman
 dambose 1
 dissimilated
