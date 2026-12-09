@@ -1436,7 +1436,7 @@ antifreezes
 acervuline 1
 apocatastatic 2
 antibacteriolytic 1
-acceptress 3
+acceptress 4
 accepts
 attractants 5
 apellous 6
@@ -3331,7 +3331,7 @@ acutiplantar 1
 autoluminescence 3
 acrylate 1
 assassin 3
-atomizes 1
+atomizes 2
 acutograve 2
 analogist 2
 acutonodose 2
@@ -7157,7 +7157,7 @@ arthroderm 3
 amanitas 1
 aerocartograph 3
 actuator 1
-anointers
+anointers 1
 akmuddar 1
 aknow
 aggradation 2
@@ -11767,7 +11767,7 @@ azomethine 1
 armorbearer 1
 appetizement
 acacatechin 5
-ablator 2
+ablator 3
 acnodes 3
 anagogic 4
 ambar 4
@@ -20795,7 +20795,7 @@ autophobia
 alicant 3
 alienors 1
 artlessness
-adverseness
+adverseness 1
 animalcule 2
 aet 3
 antiopium 2
@@ -23084,7 +23084,7 @@ attainor 3
 acridium 2
 attainted
 anticholagogue 2
-asepticized 1
+asepticized 2
 afferently 2
 acinar 2
 adjoiningness 1
