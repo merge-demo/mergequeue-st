@@ -4953,7 +4953,7 @@ escalop 7
 encapsule 1
 enfoncee
 erogeneity 2
-epithelioblastoma
+epithelioblastoma 1
 endogastric
 emblazonment 4
 enders 2
@@ -10733,7 +10733,7 @@ emacerate 4
 emblazer 2
 ecologic 3
 euhyostylic 1
-eukairite 7
+eukairite 8
 enfavor 3
 entameba 4
 eaver 1
@@ -10947,7 +10947,7 @@ eventognathi 2
 eyebeams 4
 eupittonic 3
 euplexoptera 2
-err 4
+err 5
 emotiometabolic 2
 embalmer 2
 evalue 3
