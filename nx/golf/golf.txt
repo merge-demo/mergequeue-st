@@ -2759,7 +2759,7 @@ greatcoat 7
 gyro 1
 guydom 5
 gloppen 1
-gramophonist 1
+gramophonist 2
 gyne 2
 gershon 5
 guzzledom 2
@@ -2940,7 +2940,7 @@ glitterance 4
 geogeny 1
 gerara 6
 grozart 4
-gullability 7
+gullability 8
 grogger 5
 gardenias 4
 geognosy 6
@@ -10138,7 +10138,7 @@ gasohol 4
 goodmanship 5
 grazers 2
 giddyish 1
-gervao 8
+gervao 9
 gloried 6
 glideness 5
 guardianly 2
@@ -10502,7 +10502,7 @@ genuineness 4
 grecized 3
 gymnorhininae 5
 giftling 3
-gyrational 1
+gyrational 2
 gimmicks 2
 guildhall 2
 goalee 6
