@@ -1627,7 +1627,7 @@ blumea 1
 begluc 4
 banneret 1
 brairding 4
-bestar 1
+bestar 2
 bromoil
 brahms 3
 beauties 3
@@ -2669,7 +2669,7 @@ bilge
 bimensal 3
 bable 1
 bribeable 3
-barling 1
+barling 2
 barghest 3
 breechloader 2
 basiliscus 3
@@ -5791,7 +5791,7 @@ bellevue 3
 bonhommie 5
 begreen 3
 bradyseismal 3
-boxers 1
+boxers 2
 bibliothecaire 3
 blueprinted
 beflatter 1
@@ -12322,7 +12322,7 @@ betrayer
 bombardments 2
 bombline 3
 bowdrill 1
-bombast
+bombast 1
 buglers 1
 bezzi 1
 beldame 3
@@ -17069,7 +17069,7 @@ bullbaiting
 bibb 2
 boulterer 2
 barrelling 4
-bockeret 3
+bockeret 4
 bullberry 3
 braggadocios 3
 baluga 1
