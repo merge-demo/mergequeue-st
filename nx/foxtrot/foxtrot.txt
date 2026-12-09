@@ -911,7 +911,7 @@ fortunateness 7
 forms 4
 flightless 1
 faxing 2
-fosterer 4
+fosterer 5
 fleecers 2
 flueric 4
 fumidity 2
@@ -1220,7 +1220,7 @@ fassalite 3
 fastbacks 4
 flagman 4
 faradism 6
-futteret 4
+futteret 5
 fama 9
 favella 8
 forevouch 4
@@ -3107,7 +3107,7 @@ festoon 8
 fonds 4
 finned 3
 flowed 4
-fapesmo 1
+fapesmo 2
 florences 5
 frankfurt 5
 freres 5
@@ -3269,7 +3269,7 @@ feelings 2
 fiddlecome 2
 fracedinous 4
 fiddlefaced 3
-fld 5
+fld 6
 fumous 3
 fiddlerfish 1
 fraticellian 3
@@ -5526,7 +5526,7 @@ fletcherism 2
 fieri 2
 fervours 4
 finnan 6
-fletchers
+fletchers 1
 furrower 9
 furnit 6
 faked 4
@@ -6664,7 +6664,7 @@ filt 2
 furuncles 2
 featherier 6
 frontad 6
-felonous
+felonous 1
 figurism 6
 foeti 4
 fumigatory 1
@@ -7336,7 +7336,7 @@ flickered 2
 forechamber 3
 foraminiferal 1
 fidgetingly 3
-foible 3
+foible 4
 friends 3
 felting 3
 fasciate 2
@@ -7485,7 +7485,7 @@ flashpan 1
 flusterer 3
 fleyedness 2
 frequent 2
-fordoes 3
+fordoes 4
 faecal 4
 flackery 6
 fray 4
@@ -8078,7 +8078,7 @@ flowerist 2
 frontward 4
 fellahs 4
 foreutter 3
-fennoman 3
+fennoman 4
 flash 5
 fluidises 4
 falconnoid 6
