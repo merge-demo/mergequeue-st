@@ -8359,7 +8359,7 @@ deplanes 1
 dialysable 2
 dorobo 2
 dahabiahs 1
-deaconess 1
+deaconess 2
 dinitrophenylhydrazine 3
 dobbins 4
 delocalizing
@@ -10318,7 +10318,7 @@ diopters 2
 decumary
 delf 3
 discounter 4
-dioptometer 4
+dioptometer 5
 disnature 2
 denudation 3
 deducement 5
