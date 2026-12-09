@@ -622,7 +622,7 @@ bastiment 2
 bacteriodiagnosis 1
 bromates 1
 benomyls 3
-behearse 1
+behearse 2
 bacterid 3
 birdcages 3
 baraka 2
@@ -1193,7 +1193,7 @@ bajochi 1
 borborygmus
 bemeaned 3
 bajra 6
-bogeyed 3
+bogeyed 4
 brickset 4
 beltmen 2
 baized 4
@@ -8077,7 +8077,7 @@ bicornuate 2
 bicornute
 beshadow 3
 bicorporate 2
-banyai 3
+banyai 4
 belleeks 4
 bacteriohemolysin 2
 bicostate 3
@@ -13214,7 +13214,7 @@ bannockburn 1
 blaoners 2
 blackboy 3
 boshbok 3
-breadthless 2
+breadthless 3
 boshes 1
 brevirostrines 3
 bosjesman 3
@@ -16827,7 +16827,7 @@ bahamas
 buffalo 1
 buffalofish 3
 burglarised 1
-bonnyvis 2
+bonnyvis 3
 buffaloing 2
 biarcuated
 biflagellate 2
