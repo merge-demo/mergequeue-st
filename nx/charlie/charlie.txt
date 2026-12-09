@@ -17338,7 +17338,7 @@ cimline 2
 coassist 1
 coassistant 3
 culpas 3
-cupola
+cupola 1
 coassume
 crystallic 2
 coassuming 1
