@@ -2388,7 +2388,7 @@ elotherium 3
 esterling 2
 embiid 1
 enlevement 3
-epepophysis
+epepophysis 1
 evangelization 2
 eyeflap 5
 edda 3
@@ -4890,7 +4890,7 @@ exactive 4
 eglestonite 2
 ecliptics 5
 estrada 5
-endamaging 6
+endamaging 7
 estreated 3
 ericeticolous 2
 exilable 7
@@ -4986,7 +4986,7 @@ entomb 3
 enqueued 2
 excuses 1
 encumbrances 1
-excipulaceae 4
+excipulaceae 5
 emboweller
 escobedo 3
 ensuer 1
@@ -5756,7 +5756,7 @@ elites 1
 expressions 4
 englobed 4
 enneahedral 3
-envelopment 4
+envelopment 5
 expulsing 2
 extirp 2
 englut 3
@@ -8149,7 +8149,7 @@ enroots 2
 expirant 6
 episodical
 earsh 1
-episodically 2
+episodically 3
 eviscerates 1
 extraliminal 6
 exuded 2
