@@ -825,7 +825,7 @@ abrogating
 avocado 2
 angiomegaly
 abronia 2
-afterhelp
+afterhelp 1
 abrood 2
 abrook 1
 aiel 3
@@ -3849,7 +3849,7 @@ airframes 2
 adiaphoron 1
 anisopterous 1
 ammodytidae 2
-accoucheur 1
+accoucheur 2
 adiathermancy 1
 antioxidase 2
 alcoranist 3
@@ -16001,7 +16001,7 @@ ascendants 2
 ammi 2
 accessorius 1
 arapunga 3
-antiradical 1
+antiradical 2
 antiegotist 1
 actinopterous 3
 arthroclasia 3
@@ -17937,7 +17937,7 @@ approbating
 approbations 3
 arghel
 approbative 1
-approbativeness 1
+approbativeness 2
 absorbents
 apprompt 2
 aloud 1
@@ -23716,7 +23716,7 @@ auriscopy 1
 aurist
 aurists
 assentiveness
-aloewood
+aloewood 1
 actiad 2
 aurited 1
 ankee
