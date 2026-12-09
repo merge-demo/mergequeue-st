@@ -4420,7 +4420,7 @@ beclaw 2
 besieged 1
 balm 3
 brandering
-budapest 3
+budapest 4
 barrators 2
 bitstone 2
 bkcy 5
@@ -7967,7 +7967,7 @@ boardroom 6
 borderside 1
 bename 4
 beclad 2
-bap 3
+bap 4
 bushels 3
 brusher 1
 bicker 1
@@ -13347,7 +13347,7 @@ botcheries 3
 botcherly 3
 bitterbump 3
 botchy 2
-botchily
+botchily 1
 becrimson 3
 botella 1
 botels 4
