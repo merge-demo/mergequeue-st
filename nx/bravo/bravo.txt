@@ -888,7 +888,7 @@ bagful
 baggagemaster 1
 bedamning 2
 brachydome 1
-baggager 3
+baggager 4
 benzidin 1
 benzalcohol 3
 beffroy 4
@@ -10453,7 +10453,7 @@ blaoner 1
 blenk
 burinist 1
 belibeled 3
-backyarder 2
+backyarder 3
 blares 6
 boongary 4
 blaring 1
@@ -12315,7 +12315,7 @@ bombardman 2
 burrfishes 2
 bootee 3
 bungfull 3
-bacteriophagic 4
+bacteriophagic 5
 bathycurrent 3
 bullwhacker 1
 betrayer
