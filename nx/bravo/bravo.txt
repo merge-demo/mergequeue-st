@@ -1197,7 +1197,7 @@ bogeyed 3
 brickset 4
 beltmen 2
 baized 4
-bajury
+bajury 1
 bonnaz 2
 braising
 bakal 1
@@ -1714,7 +1714,7 @@ barchan 4
 buqsha 2
 bagnios 2
 babbishly 2
-besottingly 6
+besottingly 7
 balneology 1
 breechesless 5
 bestializing 1
@@ -1820,7 +1820,7 @@ bedsprings 2
 bambute 2
 blackheart 3
 becombed 1
-baserunning 2
+baserunning 3
 belonid 3
 bikie 2
 bruiting 4
@@ -14422,7 +14422,7 @@ boom
 blaw 2
 braininess 1
 basoga 2
-braining 2
+braining 3
 blobbing 3
 baken 4
 brothellike 3
