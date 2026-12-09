@@ -1991,7 +1991,7 @@ cameration 2
 camery
 camerier 1
 camerine 1
-casavas
+casavas 1
 camerinidae 2
 camerist
 campanero 1
@@ -2286,7 +2286,7 @@ cucullaris 1
 cholecyst
 canadian
 coagulase 2
-canadianize 4
+canadianize 5
 compassionable 1
 catchwords
 centaurus
@@ -4089,7 +4089,7 @@ centaurian 1
 cardialgia
 cirrostome 2
 calla
-cardiameter 4
+cardiameter 5
 carnationed 1
 chlorotic
 cunners 3
@@ -4946,7 +4946,7 @@ columels
 chondriosomes 3
 cesarean 2
 circumambages
-cartelist
+cartelist 1
 costars 1
 cupeling 3
 chateaubriand
@@ -7351,7 +7351,7 @@ cephalomant 2
 catlin 3
 cleansing 1
 cephalomere 4
-cyclostylar
+cyclostylar 1
 cephalometric
 cephalonasal 2
 cephalopathy 1
@@ -10191,7 +10191,7 @@ crease 3
 chi 1
 codworm 1
 croisard 3
-coussinet 1
+coussinet 2
 chia 2
 chyack 1
 chianti 2
@@ -15930,7 +15930,7 @@ cleptobioses 1
 conics
 coadministration 1
 coryphylly
-cobelligerent 2
+cobelligerent 3
 cold 1
 clerestoried 1
 cliched 2
@@ -20681,7 +20681,7 @@ complementariness
 complemented 1
 ciminite 1
 calc 1
-carotin
+carotin 1
 complementer 3
 cooniest 3
 caudotibial 1
@@ -23850,7 +23850,7 @@ civilisedness 1
 cutins
 contribution 3
 chenier 2
-criterium
+criterium 1
 cephalob 1
 conopophaga 1
 contributional 1
@@ -29328,7 +29328,7 @@ cryptographal
 chimaerid 3
 certiorating 1
 cryptoheresy
-cryptoheretic 1
+cryptoheretic 2
 cryptolite 2
 cytochalasin 3
 cryptolith
