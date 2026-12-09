@@ -422,7 +422,7 @@ flitting 1
 fogmen 1
 fairway 2
 fragilariaceae 4
-fieldbird 4
+fieldbird 5
 forebitt 1
 fauvette 4
 furthy 4
@@ -975,7 +975,7 @@ foreplan 2
 formate 2
 foreorder 2
 fenester 5
-flustrating
+flustrating 1
 factorability 6
 forweend 2
 flashes 1
@@ -5689,7 +5689,7 @@ fountains 2
 firebrands 3
 flingy 2
 fleurette 3
-funded 6
+funded 7
 fiddlestring 6
 freestyle
 fishwife 2
@@ -6936,7 +6936,7 @@ formalisation 3
 fittyfied 5
 forbode 1
 fastball 4
-foxlike 2
+foxlike 3
 farthingales 2
 formication 3
 ferally 6
@@ -7891,7 +7891,7 @@ fingan 2
 fizz 4
 forbear 3
 foreran 5
-fascination 2
+fascination 3
 fenugreek 4
 figgle 3
 forereading 1
