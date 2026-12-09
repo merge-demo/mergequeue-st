@@ -1025,7 +1025,7 @@ foraging 5
 fogas 2
 faro 4
 fluoridization 5
-fluorogen 6
+fluorogen 7
 floter 3
 foredestining 1
 furriery 2
@@ -8219,7 +8219,7 @@ formicinae 3
 folles 3
 faddle 4
 fraught 7
-flourishable 1
+flourishable 2
 fordrive 1
 flockbed
 fichus
@@ -9585,7 +9585,7 @@ founts 8
 flask 3
 fibrovasal 2
 fermenter 4
-freckle 3
+freckle 4
 fieldmouse 3
 fallowness 2
 financier 6
