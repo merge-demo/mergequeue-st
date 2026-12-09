@@ -1398,7 +1398,7 @@ blots 4
 baldhead 2
 bilestone 3
 baldheads 3
-bilcock 1
+bilcock 2
 borneols 4
 beblain 1
 bushings 3
@@ -3573,7 +3573,7 @@ bathymetry 2
 bathymetrical 2
 biggonet 3
 bulleted 1
-bathing
+bathing 1
 bastinadoes 3
 beckoning 2
 bridgekeeper 4
@@ -6628,7 +6628,7 @@ bergylt 1
 berginization 1
 befile 1
 branchipodidae 1
-bicycloheptane 1
+bicycloheptane 2
 bumpily 2
 baseheartedness 3
 bagass 3
@@ -14345,7 +14345,7 @@ blubbing 2
 barefit 1
 brahmachari 3
 blacklist 3
-brahmana 1
+brahmana 2
 balloonful 3
 bookboard 3
 bikini 2
@@ -18288,7 +18288,7 @@ buttgenbachite 1
 bolimba 1
 boomeranging 2
 burrowing
-butty 1
+butty 2
 biovulate 3
 blow 2
 bubber 3
