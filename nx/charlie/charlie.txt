@@ -4410,7 +4410,7 @@ calandridae
 centimes 1
 coleochaete
 coheartedness 2
-cusec 1
+cusec 2
 concrew
 cynara 1
 carinula 1
@@ -10659,7 +10659,7 @@ calci 4
 cavies 2
 coagment 2
 cookbooks
-caribou
+caribou 1
 cytoplasmic
 chimes 3
 chymes
@@ -13117,7 +13117,7 @@ cyc 4
 cicad
 cycadaceae 2
 canopied 2
-crimpiest
+crimpiest 1
 convulsional
 cicadas 2
 cliffiest 1
@@ -18988,7 +18988,7 @@ coenobitic 1
 ciseleur
 culbut 4
 colleaguing
-collect 1
+collect 2
 certify 1
 collected 1
 cranberry
