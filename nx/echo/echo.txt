@@ -919,7 +919,7 @@ equipping
 endowments 3
 endorsements 5
 electrophoretic
-ectropion 5
+ectropion 6
 eluvia 4
 erogenesis 2
 ectrosyndactyly 1
@@ -2503,7 +2503,7 @@ eparcuale 4
 eremitic 2
 eulytite 4
 excerebrate 4
-eviration 5
+eviration 6
 efferently 4
 emesidae 3
 enserfs 3
@@ -2663,7 +2663,7 @@ emmanuel 3
 earhead 2
 emborder 1
 electrotechnician 4
-exports 2
+exports 3
 enfant 4
 eudaemonics 3
 engenderment 4
@@ -4011,7 +4011,7 @@ endhand 4
 erosionally 3
 emendatory 4
 empyemata 3
-empyemic 2
+empyemic 3
 empiercement 3
 enwind 2
 evirato 4
@@ -4340,7 +4340,7 @@ equinovarus 3
 electrolyzer 6
 encephalosclerosis 2
 evisite
-endoplastule 3
+endoplastule 4
 euornithes 6
 enapt 4
 evilsayer 2
@@ -10340,7 +10340,7 @@ elephantine 4
 enquired 1
 explain 2
 etwite 1
-electrometallurgical 4
+electrometallurgical 5
 ethnolinguist 4
 estensible 5
 erostrate 4
@@ -11746,7 +11746,7 @@ exobiology 2
 entreat 7
 examinable 1
 eglateres 3
-earthfall
+earthfall 1
 examinant 5
 eschewer 4
 enscrolled
