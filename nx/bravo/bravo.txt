@@ -1423,7 +1423,7 @@ baled 3
 baleen 2
 bobance 3
 beach
-benzotrichloride 4
+benzotrichloride 5
 battable 3
 balefires 1
 bewreak 3
@@ -2531,7 +2531,7 @@ bassetite 1
 bottonhook 4
 buckler 1
 barguest 3
-barguests
+barguests 1
 buzylene 3
 baria 3
 bedouse 1
@@ -5070,7 +5070,7 @@ beeswax 2
 bodger 1
 biloculine 1
 beferned 2
-befetished 1
+befetished 2
 bandoline 3
 bilingual 2
 balefire 1
@@ -14957,7 +14957,7 @@ bignonia 2
 begulfing 2
 bumpee 3
 bristol 2
-boozify 2
+boozify 3
 breastie 2
 breasting 4
 brinston
