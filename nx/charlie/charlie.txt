@@ -5760,7 +5760,7 @@ clockcase
 crystallogy 1
 cowpock 2
 caudillism 1
-catchline
+catchline 1
 catchphrase 1
 cocona 2
 cynoscion 1
@@ -16461,7 +16461,7 @@ clockwatcher 4
 cingulum 1
 clockwise
 clockworked 2
-clavigerous
+clavigerous 1
 carthamin 2
 corbeled 4
 chaldron 2
@@ -21281,7 +21281,7 @@ communally 4
 cleveland 1
 concerts 1
 conopodium
-concession 1
+concession 2
 concessionaire 1
 concessional 1
 chausseemeile
@@ -21955,7 +21955,7 @@ cratemaker 1
 comble
 confidentialness 1
 confidently 2
-confidentness
+confidentness 1
 confider 1
 confiders 2
 chaetosoma
