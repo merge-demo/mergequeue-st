@@ -771,7 +771,7 @@ beadsman 2
 bowstrung 1
 bechatter 2
 boric 4
-badinages 5
+badinages 6
 beblotch 1
 bearcoot 1
 bumboatmen 3
@@ -844,7 +844,7 @@ bulbus 4
 bartletts 1
 bushelbasket 1
 bonelike 3
-bedene 2
+bedene 3
 bouleuteria 4
 bouleversement 4
 brickyard 1
@@ -3303,7 +3303,7 @@ beadlery 2
 backpacking 1
 balche 4
 baccalaureat 1
-basiotripsy 1
+basiotripsy 2
 branchway 5
 boobyism 1
 bookwork
@@ -4285,7 +4285,7 @@ beebees 4
 bebeerus 1
 bryonin 3
 bizarre
-beblooding
+beblooding 1
 bluestockingism 2
 bebloods 2
 burke 4
@@ -7098,7 +7098,7 @@ bespew 4
 boucherism
 banded 4
 bandfiling 3
-batan 1
+batan 2
 bonking 1
 breadthwise 5
 bungaloid 2
@@ -8674,7 +8674,7 @@ benshea 1
 bunjara
 beriberi
 bilsh 2
-bitumen 7
+bitumen 8
 boreiad 5
 bifluorid 3
 blepharostat 4
@@ -14460,7 +14460,7 @@ biontic 2
 brow 5
 brachygraphy 1
 birdshots 2
-bowldery 2
+bowldery 3
 bewailment 2
 blackbeetle 1
 bingee 3
@@ -14579,7 +14579,7 @@ buckaroos 3
 batteryman
 banefulness
 basifies 1
-balladeer 1
+balladeer 2
 berretta 1
 branchlet 2
 bailer 3
