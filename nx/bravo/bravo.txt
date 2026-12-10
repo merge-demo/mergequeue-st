@@ -4767,7 +4767,7 @@ besplit 1
 bedpost 3
 bypasses 1
 bedrabbling 3
-bedrails 1
+bedrails 2
 binnacle 1
 bedral 3
 boltwork 2
@@ -7145,7 +7145,7 @@ bachelorism 3
 bloodied 2
 barefoot 1
 bogglingly
-boxiana 4
+boxiana 5
 babylonism
 besra 2
 berhymes 2
