@@ -3999,7 +3999,7 @@ absinthes
 adjust 1
 animalculum 1
 abdal 3
-astre 3
+astre 4
 armozeen
 adjusting 2
 attuning 3
@@ -7754,7 +7754,7 @@ amplifier
 alcoranic 2
 aff 3
 alcosol 1
-analyticities 4
+analyticities 5
 adnascence 1
 angustia 2
 ald 2
@@ -19390,7 +19390,7 @@ affies
 albespine 1
 avouchment
 assortedness 1
-aseptify 1
+aseptify 2
 anagogically
 apothegmatically 1
 anthracnose 1
