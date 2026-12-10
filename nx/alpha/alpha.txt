@@ -1337,7 +1337,7 @@ autodrainage 3
 acates
 acatholic 4
 attemptless 1
-aromatic 2
+aromatic 3
 aggregant 1
 aberdonian 1
 aluminaphone
@@ -2956,7 +2956,7 @@ alienist 2
 across 2
 aubrietas 3
 alvus 2
-allege
+allege 1
 alice
 assaultive 1
 autotuberculin 2
@@ -10332,7 +10332,7 @@ amenorrhoea 2
 adeem 2
 aeronauts 1
 atlantodidymus 5
-angulinerved
+angulinerved 1
 aortostenosis 3
 arctic 2
 almanacs 2
@@ -10713,7 +10713,7 @@ auckland 3
 antimonarchial 3
 aminate 1
 avoy
-asok 2
+asok 3
 autogenously 3
 allotriophagia 1
 amphistylar
@@ -10729,7 +10729,7 @@ aminoanthraquinone
 apodictically 2
 aminoazo 1
 accouchement 1
-abusers
+abusers 1
 acidophilic 2
 autodiffusion
 aminobenzaldehyde 1
@@ -10862,7 +10862,7 @@ apprised 1
 affricates
 anack 1
 ammonate 1
-auxiliation 1
+auxiliation 2
 abortogenic
 angleworms
 azureness 2
@@ -10918,7 +10918,7 @@ argolian 2
 ammono 1
 ammonoidea 2
 ammonoidean 3
-anaglyphy 1
+anaglyphy 2
 ammonoids 1
 ammonolitic 1
 assemblage 1
@@ -11930,7 +11930,7 @@ apophlegmatism 1
 ankylenteron 2
 anamorphosis 3
 accurre 1
-acetarious
+acetarious 1
 archvagabond 3
 aspermatous 1
 autochromy
@@ -12045,7 +12045,7 @@ aluminium 2
 anarchies
 analyzation 2
 affrights 3
-adela
+adela 1
 astromancy 3
 anarchist 3
 anarchists 1
@@ -17835,7 +17835,7 @@ agnathostomata 4
 amelioratively
 appraises 2
 appraising 1
-abogados
+abogados 1
 autoalkylation 1
 acrotretidae
 abacate 3
@@ -19454,7 +19454,7 @@ affectively 1
 amphipodiform 1
 armgaunt 4
 argillic
-assessing 2
+assessing 3
 anatomisation 1
 aelurophobe
 adrenocorticosteroid
@@ -22734,7 +22734,7 @@ americium 3
 ascared 1
 annumerate 2
 allomerous 1
-acclimatizing
+acclimatizing 1
 aggies 3
 abridgers
 atonia
