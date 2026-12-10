@@ -4142,7 +4142,7 @@ energids 2
 enslumber 1
 expungement 2
 erythrodermia 2
-externum 8
+externum 9
 encl 2
 encaustes 2
 exporter 2
@@ -5672,7 +5672,7 @@ engenders 3
 extravagantes 1
 electrorefining 5
 ergotaminine 3
-empirism 3
+empirism 4
 euphuistical 2
 erupts 3
 erastus 3
@@ -5703,7 +5703,7 @@ engrege 3
 engirdled 5
 exodromy 6
 engirdling 2
-emplectite 2
+emplectite 3
 engirds 3
 electroblasting 2
 eyeglance 3
@@ -6463,7 +6463,7 @@ erythrochroism
 evincingly 3
 exstruct
 euphonicalness
-entocyst 5
+entocyst 6
 enlivens 3
 erubescence 2
 excludable 3
@@ -12470,7 +12470,7 @@ exhorts 1
 exaltations 8
 exhumate 1
 egoisms 2
-esquire 2
+esquire 3
 evacuative 1
 eighteen 1
 endosymbiosis 5
