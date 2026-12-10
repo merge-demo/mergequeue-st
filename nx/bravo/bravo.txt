@@ -2527,7 +2527,7 @@ boccia 4
 blueblack 4
 beslash 1
 buenos 2
-bassetite 1
+bassetite 2
 bottonhook 4
 buckler 1
 barguest 3
@@ -5017,7 +5017,7 @@ bowlines 1
 bhowani 5
 beslubber 3
 beetiest 1
-beetled 4
+beetled 5
 blockage 3
 bedarkened 2
 boite
@@ -5269,7 +5269,7 @@ bloods 2
 begetter 5
 biogeochemistry 1
 bundlings 4
-byssin 3
+byssin 4
 burrier 1
 beggary 4
 beeriest
@@ -7372,7 +7372,7 @@ bastionet 3
 blotching 6
 bridgeward 4
 betinge 1
-betire
+betire 1
 betis 2
 byproduct 3
 birdbath 1
@@ -15675,7 +15675,7 @@ butat
 brittleness 3
 batrachotoxin 3
 britzska 2
-branchage 2
+branchage 3
 bangiaceae 3
 bashlyks 2
 britts
