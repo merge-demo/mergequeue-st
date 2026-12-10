@@ -5535,7 +5535,7 @@ dibber 2
 dustfall 1
 draftable 2
 depended 3
-descends 2
+descends 3
 darker 1
 dolichopellic 1
 dependence 2
