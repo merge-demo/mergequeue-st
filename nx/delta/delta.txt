@@ -5535,7 +5535,7 @@ dibber 2
 dustfall 1
 draftable 2
 depended 3
-descends 2
+descends 3
 darker 1
 dolichopellic 1
 dependence 2
@@ -10388,7 +10388,7 @@ dioxid 2
 devoured 2
 dioxides 1
 donald 3
-decimetre
+decimetre 1
 dinitril 2
 dentatocrenate 1
 dotards 3
