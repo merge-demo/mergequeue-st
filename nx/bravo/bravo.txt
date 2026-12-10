@@ -1162,7 +1162,7 @@ banqueter 2
 bridges 1
 baitfish 3
 buffeter 1
-ballard 1
+ballard 2
 baiting 5
 bethanking 2
 baittle 2
@@ -1423,7 +1423,7 @@ baled 3
 baleen 2
 bobance 3
 beach
-benzotrichloride 4
+benzotrichloride 5
 battable 3
 balefires 1
 bewreak 3
@@ -2531,7 +2531,7 @@ bassetite 1
 bottonhook 4
 buckler 1
 barguest 3
-barguests
+barguests 1
 buzylene 3
 baria 3
 bedouse 1
@@ -3247,7 +3247,7 @@ bloodwit 3
 breird 1
 begunk
 beautifying 3
-bisalt
+bisalt 1
 bote 2
 blottesquely 3
 babbling 2
@@ -3656,7 +3656,7 @@ befouls 1
 baculiform 1
 bedighting 1
 bipinnately
-batlon 3
+batlon 4
 blackball 4
 budded
 bumbleberry 2
@@ -11614,7 +11614,7 @@ boarded 1
 blastoffs 3
 burans 1
 boardsmanship 1
-boatloads 4
+boatloads 5
 blonde 3
 bedrapes 2
 buceros 2
@@ -12090,7 +12090,7 @@ balladier 1
 bokhara 4
 baronized 2
 boronic 2
-berengarian 2
+berengarian 3
 bovinely 5
 bokharan 4
 bokom 4
@@ -13340,7 +13340,7 @@ bauld
 botchedly
 broilers 2
 bichord
-bukat 5
+bukat 6
 benadryl 1
 bridgeman 3
 botcheries 3
@@ -14957,7 +14957,7 @@ bignonia 2
 begulfing 2
 bumpee 3
 bristol 2
-boozify 2
+boozify 3
 breastie 2
 breasting 4
 brinston
