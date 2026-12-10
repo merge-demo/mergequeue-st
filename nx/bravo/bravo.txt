@@ -2531,7 +2531,7 @@ bassetite 1
 bottonhook 4
 buckler 1
 barguest 3
-barguests
+barguests 1
 buzylene 3
 baria 3
 bedouse 1
@@ -5070,7 +5070,7 @@ beeswax 2
 bodger 1
 biloculine 1
 beferned 2
-befetished 1
+befetished 2
 bandoline 3
 bilingual 2
 balefire 1
