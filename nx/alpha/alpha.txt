@@ -1250,7 +1250,7 @@ aqueously 1
 acanthopteran
 ataunt
 airlike
-acanthopterygian
+acanthopterygian 1
 adversed
 aucubas
 acromia 1
@@ -1860,7 +1860,7 @@ acephalous 2
 anathematise 1
 awnings 1
 alackaday 1
-akoasma 2
+akoasma 3
 adduct 3
 agrest 2
 antiketogenesis 1
@@ -15247,7 +15247,7 @@ anacoenoses 2
 amylogens
 antiflattering
 accordantly
-antiflatulent 4
+antiflatulent 5
 antiflux 3
 anticlergy 1
 antiforeignism 4
@@ -20541,12 +20541,12 @@ antra
 arna 2
 absenteeship 4
 arthral
-almondy 4
+almondy 5
 amesace 2
 anginophobia
 academe 1
 adoptive
-amie 2
+amie 3
 arthrectomy 1
 alae 4
 acroteria
