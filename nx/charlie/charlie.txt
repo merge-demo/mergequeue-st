@@ -2907,7 +2907,7 @@ congenialize
 cant
 connectionless
 cantabank 5
-canonic 1
+canonic 2
 columbier
 curatively 2
 cacaos
@@ -3651,7 +3651,7 @@ chivied 6
 caracolling 1
 caracora 3
 caract 1
-caractacus
+caractacus 1
 caradoc 2
 carafes 1
 craspedote 2
@@ -30137,7 +30137,7 @@ clavolae 3
 complementing
 coincidency
 crownwork
-crownwort
+crownwort 1
 crowshay 1
 cryocautery 2
 crowstepped
