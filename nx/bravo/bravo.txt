@@ -3045,7 +3045,7 @@ brimmers 6
 brushpopper
 beachhead 2
 bartonella 3
-backswordsman 3
+backswordsman 4
 blepharedema 2
 bubba 3
 bartramian 3
@@ -3955,7 +3955,7 @@ bocstaff 1
 brickbats 1
 bdelloura 1
 barbra 2
-bisected 3
+bisected 4
 bassette
 bunch
 bristols 1
@@ -4297,7 +4297,7 @@ bacterious 2
 bebreech 2
 bigeminy 3
 backcourtman 3
-bebrother 5
+bebrother 6
 blouselike 2
 bebrush 4
 bebuttoned 1
@@ -12851,7 +12851,7 @@ bodily 1
 birkies 2
 baresarks 3
 burrowed 2
-busera
+busera 1
 bisaxillary 5
 bedelve
 branchiopulmonata 1
@@ -16623,7 +16623,7 @@ buccanning 3
 blastogeny 3
 bilaminated
 biometry 2
-bousy 3
+bousy 4
 blazing 2
 botryogen
 bessemerizing 2
