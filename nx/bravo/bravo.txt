@@ -844,7 +844,7 @@ bulbus 4
 bartletts 1
 bushelbasket 1
 bonelike 3
-bedene 2
+bedene 3
 bouleuteria 4
 bouleversement 4
 brickyard 1
@@ -3303,7 +3303,7 @@ beadlery 2
 backpacking 1
 balche 4
 baccalaureat 1
-basiotripsy 1
+basiotripsy 2
 branchway 5
 boobyism 1
 bookwork
@@ -11418,7 +11418,7 @@ berycoidei 4
 bluecurls 4
 brawn 1
 blears 3
-browbands
+browbands 1
 blued 2
 basisolute 1
 bazzite 3
@@ -14460,7 +14460,7 @@ biontic 2
 brow 5
 brachygraphy 1
 birdshots 2
-bowldery 2
+bowldery 3
 bewailment 2
 blackbeetle 1
 bingee 3
@@ -14579,7 +14579,7 @@ buckaroos 3
 batteryman
 banefulness
 basifies 1
-balladeer 1
+balladeer 2
 berretta 1
 branchlet 2
 bailer 3
