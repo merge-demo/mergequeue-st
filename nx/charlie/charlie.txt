@@ -184,7 +184,7 @@ caboshed
 cabotage
 clangored
 cabotin 1
-cabotinage 1
+cabotinage 2
 cherishing
 caliculi 1
 cabre 1
@@ -6497,7 +6497,7 @@ cavemen 3
 cavernal 1
 cavernlike
 cavernoma 2
-cavernous
+cavernous 1
 cavernously 3
 cavernulous
 caves 2
@@ -8647,7 +8647,7 @@ chantier 2
 curiousness
 capreomycin 2
 chanties 4
-chantilly 1
+chantilly 2
 conformity 2
 connubially 3
 chantingly 1
@@ -16523,7 +16523,7 @@ clogwyn 2
 clogwood
 calvinian 1
 cloyedness
-chloralization 2
+chloralization 3
 cloyingly 2
 cysteinic 1
 complexions 4
@@ -17558,7 +17558,7 @@ cloddishly 1
 coccidian
 centimos
 cystolithectomy 2
-coccidiidea
+coccidiidea 1
 corticotropin 1
 coccydynia 1
 coccidioidal
@@ -18908,7 +18908,7 @@ collaborationists 1
 californiana 3
 collaborative 2
 collaboratively 1
-clomping
+clomping 1
 cacti 2
 clothworker 1
 collaborator 2
@@ -28161,7 +28161,7 @@ cranioschisis 2
 cranioscopy 4
 chimerism 1
 chelonidae 1
-cameos
+cameos 1
 craniotomy
 craniotopography 1
 craniums 1
