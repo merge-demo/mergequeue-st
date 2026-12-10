@@ -1578,7 +1578,7 @@ deadish
 dysgenesic 1
 dhanush 1
 demand
-disposition
+disposition 1
 deadlines 2
 determinatively 3
 desitive 1
@@ -5113,7 +5113,7 @@ defer 2
 daughterlike 1
 dismastment 1
 deanimalize 2
-densitometric 2
+densitometric 3
 deniably 1
 denial 2
 dentinoid 2
@@ -15683,7 +15683,7 @@ dorad 2
 dipylon
 dysaptation
 deteriorates 3
-dorado
+dorado 1
 doralium 2
 diabetical 1
 downbye 4
