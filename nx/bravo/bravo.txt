@@ -15175,7 +15175,7 @@ brickliner 1
 brewership
 brewhouse 3
 brewhouses 4
-bulked
+bulked 1
 businesslikeness 4
 benzofuroquinoxaline 2
 blockaderunning 2
