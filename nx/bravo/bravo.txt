@@ -1550,7 +1550,7 @@ bloodmonger 1
 blackware 3
 boarder 3
 ballas 2
-baronetised 3
+baronetised 4
 blacktopping
 banks 3
 beeherd 1
@@ -2527,7 +2527,7 @@ boccia 4
 blueblack 4
 beslash 1
 buenos 2
-bassetite 1
+bassetite 2
 bottonhook 4
 buckler 1
 barguest 3
@@ -3398,7 +3398,7 @@ brachydactylia 3
 bassetta 6
 blockbuster 3
 bandstands 3
-barthite 2
+barthite 3
 basiophthalmous 4
 bassy
 bufferrer 2
@@ -5017,7 +5017,7 @@ bowlines 1
 bhowani 5
 beslubber 3
 beetiest 1
-beetled 4
+beetled 5
 blockage 3
 bedarkened 2
 boite
@@ -5452,7 +5452,7 @@ behenate 7
 behenic 1
 bemixed 1
 booing 2
-brettice 4
+brettice 5
 behymn 3
 brutes
 behither 3
@@ -7372,7 +7372,7 @@ bastionet 3
 blotching 6
 bridgeward 4
 betinge 1
-betire
+betire 1
 betis 2
 byproduct 3
 birdbath 1
@@ -13291,7 +13291,7 @@ blitzkriegs 1
 beano 1
 boswellian 5
 boswelliana 3
-barrulet 3
+barrulet 4
 boulders 3
 beng
 bowge 4
@@ -15675,7 +15675,7 @@ butat
 brittleness 3
 batrachotoxin 3
 britzska 2
-branchage 2
+branchage 3
 bangiaceae 3
 bashlyks 2
 britts
@@ -17110,7 +17110,7 @@ bulletless 2
 branchiobdella 2
 basecoat 3
 bulletlike 2
-burghmote
+burghmote 1
 braconniere 1
 breadseller
 biffies
