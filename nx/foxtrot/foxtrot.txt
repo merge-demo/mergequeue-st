@@ -80,7 +80,7 @@ flunkeyhood 1
 forme 4
 filching 5
 faces 4
-folkright 5
+folkright 6
 flattening 2
 flowerfence 4
 foliobranch 4
@@ -3218,7 +3218,7 @@ fougade 1
 flexibly 2
 fb 3
 fusicoccum
-ficklest 5
+ficklest 6
 foliage 5
 ficklety 5
 fosterable 2
@@ -6336,7 +6336,7 @@ fuzzy 1
 funicle 3
 flack 4
 futural 3
-fullback 1
+fullback 2
 finessed 4
 fixtureless 5
 fourb 6
