@@ -7704,7 +7704,7 @@ annot
 alcoholdom
 abbrev 1
 alcoholemia 1
-alcoholically 3
+alcoholically 4
 appetition 2
 anaudia 2
 appendicocaecostomy 2
@@ -9060,7 +9060,7 @@ allotropical 1
 allotropically 1
 allotropies 2
 allots 3
-ashamedly 3
+ashamedly 4
 adrostral 2
 anurans 1
 allotted 3
@@ -24516,7 +24516,7 @@ autoxidation 2
 autoxidator 3
 autoxidizability
 autoxidizable 5
-autoxidize
+autoxidize 1
 accloy
 antepenultimate 5
 administrated 1
