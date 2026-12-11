@@ -4850,7 +4850,7 @@ ef 1
 encumbrance 2
 extrabureau 5
 english
-encumbrous 4
+encumbrous 5
 evolves 5
 eyednesses
 enterocoelic 3
