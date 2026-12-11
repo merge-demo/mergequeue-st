@@ -2517,7 +2517,7 @@ barge 3
 bergere
 bult 3
 bargelike 2
-bargellos 2
+bargellos 3
 beswinge 1
 begroans 2
 barger 3
@@ -5325,7 +5325,7 @@ blueheads 3
 bethesdas 3
 burrer 3
 bivariate 3
-buroo 2
+buroo 3
 beglide
 batekes 3
 burkers 3
@@ -9270,7 +9270,7 @@ bring
 bipyridyl 3
 birgand 2
 bougainvillia 1
-biangulated 1
+biangulated 2
 broadsides
 bacterioidal 3
 bedouinism 3
@@ -13255,7 +13255,7 @@ bossdom 1
 boastful 3
 bructeri 1
 baromacrometer 2
-brislings 3
+brislings 4
 bankshall 4
 boblet 3
 bossed 1
@@ -13489,7 +13489,7 @@ borstall 2
 baronethood 4
 blatant 2
 bisulfate 1
-bottoming 1
+bottoming 2
 betweenness 2
 balderdash
 benefic
@@ -14057,7 +14057,7 @@ believed 3
 bedangled 2
 beardy
 brachiator 2
-brachyaxis 4
+brachyaxis 5
 brachycephali 3
 brachycephalism 2
 bragging 2
@@ -15230,7 +15230,7 @@ buzziest 1
 bellowsmaker 1
 bloater 5
 breastplough 5
-blunted
+blunted 1
 brushman 4
 blockheadedness 3
 bryce 2
@@ -18132,7 +18132,7 @@ bedfordshire 3
 battalion 2
 badmouthing 2
 butene 4
-butenyl 2
+butenyl 3
 babuina 3
 blurrier 1
 balletomane 3
