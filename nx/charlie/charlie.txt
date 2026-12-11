@@ -4230,7 +4230,7 @@ chlorites
 cavaliered
 chinatown 1
 care
-citeable
+citeable 1
 coerect 1
 constitutiveness
 coronated 1
@@ -6878,7 +6878,7 @@ celtidaceae 2
 celtiform 3
 consortiums 3
 celtis 2
-celtism
+celtism 1
 cotyla 1
 contemporaries 1
 clockroom 1
@@ -7387,7 +7387,7 @@ chippering
 contrate 2
 cephalotractor 1
 cephalotrocha
-cephalotus
+cephalotus 1
 cephalous 3
 cephas
 conchucu 3
@@ -29875,7 +29875,7 @@ cabots
 cosmorganic 2
 crossbelt
 crossbill
-crossbite 1
+crossbite 2
 capiatur 1
 cassiepeia 2
 curriculums
