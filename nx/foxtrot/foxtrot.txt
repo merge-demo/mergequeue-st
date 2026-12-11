@@ -596,7 +596,7 @@ frighter 4
 fragaria 2
 floodways 1
 fleshes 8
-forehand 2
+forehand 3
 folly 3
 farrantly 3
 funnies 2
@@ -2411,7 +2411,7 @@ fleshlessness 5
 frizettes 2
 flakelet 5
 fistularia 3
-flavous 1
+flavous 2
 filipuncture 7
 felanders 2
 flytiers 1
@@ -2559,7 +2559,7 @@ facette 1
 forewarningly 4
 forequarter 9
 fluvicoline
-fleerer 4
+fleerer 5
 flimp 2
 ferricyanide 4
 fervency 2
@@ -3979,7 +3979,7 @@ fictionally 5
 fibres 5
 fraulein 3
 friarling 4
-fairydom 1
+fairydom 2
 felicitation 4
 frontlessness 1
 forechoose 3
@@ -4540,7 +4540,7 @@ fanatically 3
 foreglance 1
 fisheress 2
 fairyfolk 4
-filibranchia 3
+filibranchia 4
 fishgigs 9
 fatiguing 3
 fealties 11
@@ -5539,7 +5539,7 @@ faldage
 frapped 2
 furbelowing 3
 fankle 2
-fingerbreadth 3
+fingerbreadth 4
 feticides 4
 forepaw 3
 feynesses 3
@@ -6278,7 +6278,7 @@ flared 3
 fissiparation
 fortissimos 3
 footlock 4
-fearnought 2
+fearnought 3
 fakirism 5
 forceful 3
 fluidounce 9
@@ -6675,7 +6675,7 @@ faence 4
 fofarraw 2
 falderol 4
 fungicide 4
-fortifier 6
+fortifier 7
 faqirs 4
 feted 3
 flyblow 5
@@ -7241,7 +7241,7 @@ farfetchedness 1
 fatidically 1
 favellidia 4
 feodary 6
-flaxboard 2
+flaxboard 3
 forepeak 2
 fordwine 4
 footstall 6
@@ -7380,7 +7380,7 @@ feedlots 7
 flyness 2
 fistnote 9
 flaccidity 7
-forbidals 6
+forbidals 7
 fasted 2
 featous 3
 foobar 4
@@ -8068,7 +8068,7 @@ fieldie 5
 favoured 2
 fredricite 1
 forestation
-faceup 1
+faceup 2
 farriers 5
 fructiculture 3
 foresteep 4
@@ -8175,7 +8175,7 @@ featurette 7
 fanegadas 2
 fundmonger 5
 forcepses 3
-forevers 2
+forevers 3
 forclose 7
 foregate 3
 forthwith 2
@@ -8404,7 +8404,7 @@ foveolated 5
 fireboard 2
 faradmeter 2
 fotched 5
-frontenis 2
+frontenis 3
 fightable 2
 forking 2
 flaveria 4
@@ -9140,7 +9140,7 @@ frankist 3
 forespeaker 5
 featy 6
 falsification 4
-flourisher 1
+flourisher 2
 firmance 4
 furbishable 4
 foxly 2
@@ -9284,7 +9284,7 @@ flopped 2
 flagellum 4
 furzetop 3
 fenagling 4
-femality 3
+femality 4
 fumuli 3
 fichat 4
 feretra 1
@@ -9568,7 +9568,7 @@ finiteness 5
 fringier 6
 finiglacial 4
 fiador 7
-ferritin 4
+ferritin 5
 fabraea 8
 flavonol 3
 furcilia 3
@@ -9996,7 +9996,7 @@ frightens 3
 fallibilist 3
 frighting 5
 floridness 1
-friedrichsdor 4
+friedrichsdor 5
 flaggingly 3
 flutterless 4
 fakeers 7
@@ -10088,7 +10088,7 @@ flauntily 2
 feasibleness
 ferriferous 3
 foolheadedness
-falseness
+falseness 1
 fireblende 9
 flushness 4
 forecasted 5
@@ -11588,7 +11588,7 @@ feudee 3
 fanleaf 3
 federalization 6
 fruitlike 4
-fthm 4
+fthm 5
 fusionist 1
 forlanas 6
 fragmentation 3
