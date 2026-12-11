@@ -721,7 +721,7 @@ baddies 6
 boral 2
 bade
 badness
-buckbrush 2
+buckbrush 3
 baff 4
 blueish
 baboen 2
@@ -3944,7 +3944,7 @@ buttonholes 6
 butternose 3
 bdellium
 balarao 1
-bdelliums 3
+bdelliums 4
 brownist 3
 bdelloid 3
 bdellometer 2
@@ -7159,7 +7159,7 @@ brightly 3
 barricades
 bessel 3
 bessemerize 1
-bugleweed 4
+bugleweed 5
 besses 4
 bessie 3
 ballon 1
@@ -7328,7 +7328,7 @@ beneplacit 2
 biangular 2
 boatels 1
 babirussa
-bethink
+bethink 1
 boatswain 4
 bootstrapping
 bunglers
@@ -9766,7 +9766,7 @@ bistate 2
 biosyntheses 3
 bibliophage 2
 biochemist 3
-brainwashed
+brainwashed 1
 bacilliparous 4
 brahmsite 2
 bedeck 3
@@ -10677,7 +10677,7 @@ blearness 4
 bleated 1
 butcherdom 1
 bleaty 3
-bibliognostic 2
+bibliognostic 3
 bluejoint 1
 bejesus 1
 boatfalls 2
@@ -12534,7 +12534,7 @@ bonfires 1
 benchy 2
 bongoes 3
 bypast 3
-bannimus 3
+bannimus 4
 beaus 1
 bedposts 3
 burseeds 2
@@ -14898,7 +14898,7 @@ bechalking 2
 berms 1
 beefs 3
 bingies 3
-bloodthirstier 2
+bloodthirstier 3
 breadwinning 1
 breakability 1
 breakable 1
@@ -18111,7 +18111,7 @@ bellylike 4
 breakably
 brins 2
 benzal 1
-bealtared 3
+bealtared 4
 bloodlettings 4
 buskin 3
 barognosis 1
