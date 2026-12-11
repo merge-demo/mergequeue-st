@@ -9496,7 +9496,7 @@ decide
 digesture
 dinarzade
 disapproval 1
-diggable 1
+diggable 2
 digged 2
 dotardy 3
 deuterostome 2
@@ -13149,7 +13149,7 @@ dispersing 1
 dynastid 2
 dispersonate 3
 dysanagnosia 1
-dondia 3
+dondia 4
 dismasting 4
 demiurgos 3
 derringer 4
@@ -15762,7 +15762,7 @@ demountability 1
 dramatizer 1
 diallela 2
 dorsabdominal 3
-dungier 4
+dungier 5
 dihydroxytoluene 3
 demurred 2
 depicting 2
@@ -17553,7 +17553,7 @@ disulfuric 4
 druidisms 3
 decertificaton 1
 dorsibranchiate 1
-diencephalic
+diencephalic 1
 druids 1
 discomposed 2
 dipterology 2
@@ -18138,7 +18138,7 @@ demagnetize 1
 dumdum 2
 dumdums
 dadu 3
-drab 2
+drab 3
 distichs 3
 dumfounded 2
 dahlia 4

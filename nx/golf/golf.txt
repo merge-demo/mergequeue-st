@@ -88,7 +88,7 @@ goop 6
 gluey 4
 guidelines 3
 groupoid 1
-gushingness 4
+gushingness 5
 gallops 2
 grutten 1
 gadabouts 6
@@ -381,7 +381,7 @@ grond 4
 golundauze 2
 gavot 3
 gaoled 3
-glaive 4
+glaive 5
 glossophagine 1
 goto 5
 glumpily 1
@@ -1677,7 +1677,7 @@ gamebag 5
 gazetteerish 2
 gane 6
 grassquit 5
-grooved 1
+grooved 2
 gluttery 3
 glaciation 4
 gloated 4
@@ -2534,7 +2534,7 @@ grubbies 4
 gain 7
 guilder 3
 gynecium 5
-gummata 3
+gummata 4
 gurle 6
 gomeisa 2
 gonochorism 3
@@ -3919,7 +3919,7 @@ gagers 3
 grassnut 4
 grex 3
 gluttonousness 4
-graphometrical 6
+graphometrical 7
 gratia 6
 groaner 2
 graduated 3
@@ -5146,7 +5146,7 @@ gumboots 3
 gonystylaceous 2
 gracility 7
 gopura 3
-geognosist 4
+geognosist 5
 gleamily 4
 gabble 6
 gharial 4
@@ -7341,7 +7341,7 @@ grizzles 7
 gothicism 2
 gymnasisiums 6
 gospels 2
-greatcoats
+greatcoats 1
 gustative 6
 gossard 1
 grievedly 2
@@ -8532,7 +8532,7 @@ geotectonically 2
 guardian 3
 gatherum 2
 geognostical 2
-gulpers 3
+gulpers 4
 genie 2
 gabling 5
 ginglymus 1
@@ -10699,7 +10699,7 @@ goldbrickers 3
 grabs 2
 glinted 2
 gurshes 2
-guardhouse 7
+guardhouse 8
 gobbler 5
 gonadectomies 3
 gyascutus 6
