@@ -2454,7 +2454,7 @@ fermentativeness 2
 faradize 1
 falus 9
 footbridges 4
-fermentescible
+fermentescible 1
 filiform 4
 fielding 7
 falla 4
@@ -5421,7 +5421,7 @@ foisonless 5
 fabian 5
 feasten 2
 forebodes 2
-fabricators 3
+fabricators 4
 forefigure 3
 furor 4
 flurt 3
@@ -6398,7 +6398,7 @@ fetichic 1
 fendillate 3
 farinas 1
 ferinely 3
-fluoroform 2
+fluoroform 3
 fricasseing 10
 fluoboric 2
 forefoot 1
@@ -8087,7 +8087,7 @@ foredevote 4
 felicitates 2
 fluidisation 3
 frustrate 5
-fifteenths 4
+fifteenths 5
 flammably 1
 fairies 3
 figuredly 6
