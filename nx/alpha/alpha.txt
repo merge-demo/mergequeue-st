@@ -706,7 +706,7 @@ abortin 1
 antihydropin
 autonephrotoxin 2
 alkaid 3
-allayment 3
+allayment 4
 autotoxaemia 1
 abortional
 antiglobulin 2
@@ -3240,7 +3240,7 @@ assurge 1
 arachide
 anagrammatising 1
 affrighting 2
-artamidae 1
+artamidae 2
 approvement
 antiaggressively 3
 arty
@@ -4614,7 +4614,7 @@ atomatic 2
 antas 3
 advisableness 4
 amidon 5
-adiaphorism 1
+adiaphorism 2
 advisal 1
 autohypnotism
 antheridial 2
@@ -6187,7 +6187,7 @@ agnatha 1
 agnatical 3
 amoreuxia 3
 addressor 2
-antistaphylococcic
+antistaphylococcic 1
 abatable 1
 agnation 1
 azotised 2
@@ -10267,7 +10267,7 @@ ameerates 1
 analgesia 3
 ameiosis
 angiolymphitis 2
-alloying 1
+alloying 2
 analcitite 3
 ameiuridae
 absorbition
@@ -16535,7 +16535,7 @@ aphonia 3
 aortectasis 2
 asea 2
 aortic 5
-augelite
+augelite 1
 amurcous 2
 analyzers 2
 aortomalaxis 1
@@ -20576,7 +20576,7 @@ acidulates
 arthrocleisis 1
 abear 4
 atomizer 2
-arthrodymic 3
+arthrodymic 4
 analytic 3
 aristotelian 2
 alkoxy 3
