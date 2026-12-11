@@ -1503,7 +1503,7 @@ boroglycerate 3
 barras 2
 bludgeoned 1
 beeches 3
-ball 2
+ball 3
 bushtit 4
 ballad 2
 benzylic 2
@@ -1517,7 +1517,7 @@ bespottedness 1
 beglad 2
 bathyhyperesthesia
 bemadamed 3
-borstal
+borstal 1
 blanching
 booked 2
 bedsick 2
@@ -3198,7 +3198,7 @@ baboonroot 2
 basiarachnoiditis 4
 bronchiarctia 2
 broughtas 1
-basically 2
+basically 3
 befriends 3
 biaxially 2
 basicerite 2
@@ -4556,7 +4556,7 @@ bool 3
 bedabble 3
 beagles 1
 barricadoed 3
-biggening 1
+biggening 2
 behavioristic 2
 bedad 2
 bedaggle 1
@@ -6588,7 +6588,7 @@ brotula 5
 beetlers 4
 bacharach 4
 bukh 1
-bodyplate 2
+bodyplate 3
 beant 4
 bereaves 7
 backsplice 1
@@ -10142,7 +10142,7 @@ bookishness 3
 besoul 3
 burhmoot 1
 blackbody 1
-bloodings 3
+bloodings 4
 blackbuck 1
 biomicroscopies 3
 backfiller 2
@@ -13033,7 +13033,7 @@ bradyteleocinesia 1
 baccillla 3
 bevomit 2
 borani 2
-borasca 5
+borasca 6
 bemeet 2
 borassus 3
 blether 3
