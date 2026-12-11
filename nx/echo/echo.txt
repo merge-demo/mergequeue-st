@@ -3557,7 +3557,7 @@ eyewater 2
 eutaxite 2
 enshelter 4
 exceeder 4
-equoid
+equoid 1
 epicureanism 2
 exothermally 5
 epidesmine 1
@@ -4378,7 +4378,7 @@ elaeis 2
 ebriously 4
 encapsulation 3
 emitted 1
-encapsuled 2
+encapsuled 3
 enure 6
 encapsuling 6
 endurability 3
@@ -11917,7 +11917,7 @@ entomologise 5
 epigenetic 2
 emulsive 3
 etheneldeli 6
-ennui 3
+ennui 4
 enunciatively 1
 epimenidean 4
 eucalyptic 3
