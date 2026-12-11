@@ -544,7 +544,7 @@ ethiopians 2
 eavesdropper 2
 encrimson 3
 echinomys 5
-entrained 1
+entrained 2
 erythrene 3
 escolars 2
 endoperitonitis 2
@@ -4523,7 +4523,7 @@ empeoplement 3
 enchanted
 eunuchise 6
 euthycomic 1
-extraregular
+extraregular 1
 encephalola 2
 esoterism 3
 executionist 2
@@ -5249,7 +5249,7 @@ emendating 3
 effector 4
 elaborators 1
 endorsees 5
-epicoracoidal
+epicoracoidal 1
 eustachium 3
 enravishes 6
 externes 2
@@ -9384,7 +9384,7 @@ entonic 5
 explainer 2
 excruciating 4
 endeavor 1
-expection 2
+expection 3
 electroretinographic 4
 echeneid 5
 enantobiosis 1
@@ -11532,7 +11532,7 @@ elegancies 6
 epicurean 2
 elastometer 1
 encheiria 1
-erotylid 6
+erotylid 7
 exhaling 1
 eserin 1
 extractable 2
@@ -12212,7 +12212,7 @@ electrophonic 1
 epiphonemas 2
 eudemonist 1
 englue 1
-exacervation 2
+exacervation 3
 excogitation 2
 enflame 2
 entrechats 3
