@@ -1104,7 +1104,7 @@ burel 1
 bayonets 2
 benefactors 2
 bifacial 4
-blksize 2
+blksize 3
 bayong 3
 babongo 3
 baloney 3
@@ -5292,7 +5292,7 @@ boggier 1
 beggingly 3
 birsy 2
 backstab 1
-beneficiaire 1
+beneficiaire 2
 brachytic 1
 barretries 4
 boltonia
@@ -7218,7 +7218,7 @@ balearic
 bequirtle
 bestrew 2
 bearwoods
-bladdernut 1
+bladdernut 2
 bestrewment
 besnow
 baconist 1
@@ -15053,7 +15053,7 @@ biosatellite 5
 benzdiazine 3
 barraters 2
 breedable 1
-borderies 1
+borderies 2
 bendlet 2
 breeder 3
 breakneck 1
