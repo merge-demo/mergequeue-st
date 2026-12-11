@@ -2224,7 +2224,7 @@ feminineness 1
 freshmanhood 3
 fikie 1
 fiscus 2
-firebombs 4
+firebombs 5
 fuliguline 4
 flatcars 3
 fructosan 6
@@ -3507,7 +3507,7 @@ fraternity 4
 fleches 6
 falcones 2
 fastigiate 3
-flotsam
+flotsam 1
 futtock 2
 fulgorid 6
 fusicladium 1
@@ -3714,7 +3714,7 @@ furling 2
 flocoon 3
 fillips 3
 flics 2
-flexibilty
+flexibilty 1
 fecundates 1
 fillmore 1
 forwear
@@ -7896,7 +7896,7 @@ fenugreek 4
 figgle 3
 forereading 1
 forereckon 4
-foredates 4
+foredates 5
 flannelbush 2
 forerun 3
 fname 3
