@@ -28156,7 +28156,7 @@ craniopharyngeal 1
 code
 craniorhachischisis 1
 clamb 1
-countercheck
+countercheck 1
 cranioschisis 2
 cranioscopy 4
 chimerism 2
@@ -28699,7 +28699,7 @@ crenels 2
 crengle 2
 creophagy 2
 chromidiogamy 2
-contin 1
+contin 2
 creephole 1
 calcining 1
 clung 4
@@ -29092,7 +29092,7 @@ chloryl
 crinel 1
 coperiodic 3
 cringeling 1
-cringes 2
+cringes 3
 compter
 chookie 1
 chlorophylliferous
