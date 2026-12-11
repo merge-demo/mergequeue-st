@@ -4305,7 +4305,7 @@ factive 2
 fet 5
 fusee 5
 ferd 3
-flamethrower
+flamethrower 1
 funditor 4
 fructiferousness 4
 fretworked 5
