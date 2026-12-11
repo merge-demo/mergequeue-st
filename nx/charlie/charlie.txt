@@ -1042,7 +1042,7 @@ clame 3
 calcanea 1
 chimpanzee 1
 chilopoda 2
-calcanean
+calcanean 1
 calcaneoastragaloid
 calcaneoplantar 2
 countersale 1
@@ -3536,7 +3536,7 @@ capsulogenous 4
 cataphyllum 1
 callus 1
 capsulolenticular 2
-capsulopupillary
+capsulopupillary 1
 chromospheres 1
 capsulorrhaphy 1
 cupboards 2
@@ -22143,7 +22143,7 @@ confounds 2
 chiule 3
 confraction
 craftsmanly 1
-calix
+calix 1
 clams 1
 cepter
 catalysts
@@ -24505,7 +24505,7 @@ chlorosis
 copa 1
 copable 1
 confraternity 2
-copacetic
+copacetic 1
 cornland
 creammaking 2
 copaene
