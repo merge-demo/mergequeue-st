@@ -2098,7 +2098,7 @@ campaigns 2
 colostric 1
 campane 1
 campanella 1
-coadjuvancy
+coadjuvancy 1
 campania 3
 cecils
 comdg 1
@@ -2938,7 +2938,7 @@ counterseal 3
 concaulescence
 chrysoidine 1
 cantatas 2
-cantation
+cantation 1
 cantatrice 2
 coverts
 chestily 1
@@ -2958,7 +2958,7 @@ custumals 1
 cryptoprocta
 cantering 1
 curling 1
-cantharic 1
+cantharic 2
 cantharidae 1
 cake 2
 chytrid 2
@@ -5900,7 +5900,7 @@ camsteary 2
 caller 1
 catercornered
 catered 2
-codpiece 2
+codpiece 3
 caterer 1
 caterers 1
 cytolymph 1
@@ -7035,7 +7035,7 @@ cheap 3
 choledochostomy
 centenier 1
 centennia 1
-cytaster 2
+cytaster 3
 condonations 1
 cack 3
 centennially 2
@@ -7791,7 +7791,7 @@ cerviciplex
 cervicispinal 4
 cervicitis 1
 cervicoauricular 3
-cobitis
+cobitis 1
 cervicobuccal 1
 cervicodynia 1
 cervicolabial 2
@@ -9130,7 +9130,7 @@ coderive 1
 cerebrovisceral
 churchlier 1
 conversationize
-chartulae
+chartulae 1
 chartulary 1
 cypris 3
 cartoned 2
@@ -14962,7 +14962,7 @@ cytopharynxes
 citrinin 1
 citrinins 2
 citrins
-coumarouna
+coumarouna 1
 calceolately 1
 citrometer 2
 contaminous
@@ -15227,7 +15227,7 @@ crassina 1
 clam 2
 cabriolet 1
 circumnavigatory
-clamantly 1
+clamantly 2
 clamaroo
 cywydd
 clamatory 2
@@ -16380,7 +16380,7 @@ copolymerizations 3
 chromobacterieae 2
 cylindruria 4
 camenae 3
-clitoral
+clitoral 1
 colostomy 3
 coverers 3
 cantonese 5
@@ -19576,7 +19576,7 @@ columbine 3
 climactic 1
 chamfrons 4
 cusp 3
-centriole
+centriole 1
 crocky
 copesetic 1
 columbotantalate 1
@@ -20694,7 +20694,7 @@ cooperations 3
 chionididae 1
 curvous 1
 collut 2
-cylindering
+cylindering 1
 completement 1
 contortuplicate 1
 croftland 1
@@ -20753,7 +20753,7 @@ cytoplast
 chefdoms 2
 cerebropontile 1
 complexness
-complexometry 1
+complexometry 2
 caveman 1
 chandry 4
 cacalia
@@ -21834,7 +21834,7 @@ conepatl 1
 conepatls
 circumnutatory 1
 cetorhinus 1
-cones 2
+cones 3
 conestoga 3
 counterpose 3
 confab
@@ -30444,7 +30444,7 @@ cantaloupe 1
 carpetwork 2
 csch 4
 csect 1
-cpu 1
+cpu 2
 cholecystectomies 4
 csmp 1
 csp
@@ -30858,7 +30858,7 @@ caryopteris
 culming 2
 culms
 coolidge 6
-corneocalcareous 2
+corneocalcareous 3
 cranioclasm 2
 cleithrum
 copaline 1
@@ -31780,7 +31780,7 @@ cut 3
 cavalryman
 collicle
 cutaneously 2
-crankous 2
+crankous 3
 collegiality 1
 cutaways 1
 cutback 3
