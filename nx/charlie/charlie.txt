@@ -3536,7 +3536,7 @@ capsulogenous 4
 cataphyllum 1
 callus 1
 capsulolenticular 2
-capsulopupillary
+capsulopupillary 1
 chromospheres 1
 capsulorrhaphy 1
 cupboards 2
@@ -22143,7 +22143,7 @@ confounds 2
 chiule 3
 confraction
 craftsmanly 1
-calix
+calix 1
 clams 1
 cepter
 catalysts
