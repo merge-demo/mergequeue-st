@@ -464,7 +464,7 @@ cartages
 catheretic 1
 cancelable 2
 cacumination 2
-coleopterous 1
+coleopterous 2
 cacuminous
 cacur 2
 cad
@@ -689,7 +689,7 @@ cobblerless 1
 compensable 2
 caffeinic 1
 caffeins
-coctoantigen 4
+coctoantigen 5
 carries 4
 caffeism 1
 cud 3
@@ -8240,7 +8240,7 @@ comas 1
 chalcography 3
 caucho
 cumbered
-corticium 2
+corticium 3
 chalcographic
 chalcographical 2
 chalcographist
@@ -15293,7 +15293,7 @@ cellaret 1
 congous
 clamourous 1
 checkrow 1
-clamoursome 1
+clamoursome 2
 clamped
 cholestanol 1
 clamps 1
@@ -18455,7 +18455,7 @@ centrale 2
 cograil 3
 chilipepper 2
 crestmoreite 2
-chaogenous 2
+chaogenous 3
 coguarantor 3
 cogway 2
 cerite 1
@@ -23185,7 +23185,7 @@ cajou 1
 constitutionalism 2
 cabalistic
 constitutionalist
-cushie 3
+cushie 4
 cuchan 2
 constitutionalize
 constitutionals 1
@@ -27879,7 +27879,7 @@ crabbiest 2
 crabbily
 crabbing
 crabcatcher
-cytohyaloplasm
+cytohyaloplasm 1
 concerting 1
 crabeating 1
 canchas
