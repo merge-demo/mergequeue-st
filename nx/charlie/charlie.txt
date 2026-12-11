@@ -4230,7 +4230,7 @@ chlorites
 cavaliered
 chinatown 1
 care
-citeable
+citeable 1
 coerect 1
 constitutiveness
 coronated 1
@@ -7387,7 +7387,7 @@ chippering
 contrate 2
 cephalotractor 1
 cephalotrocha
-cephalotus
+cephalotus 1
 cephalous 3
 cephas
 conchucu 3
@@ -9530,7 +9530,7 @@ casehardens 1
 cricotracheotomy
 calaththi 3
 checkrein 1
-checkroll 1
+checkroll 2
 compathy 3
 checkrope 4
 cumulant 1
