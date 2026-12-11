@@ -5924,7 +5924,7 @@ beden 3
 backswordmen 1
 batswing 1
 blitzkrieg 2
-butterroot 3
+butterroot 4
 belast 3
 berber 1
 brandenburgs 5
@@ -9237,7 +9237,7 @@ bipeltate
 benettle 3
 bipennate
 brunches
-bevor
+bevor 1
 befouling 4
 baldrics 2
 built 1
@@ -14937,7 +14937,7 @@ bayoneted 1
 bricks 3
 breakweather 4
 basiglandular 2
-brain 2
+brain 3
 bankings 2
 brachets
 blastemal 2
