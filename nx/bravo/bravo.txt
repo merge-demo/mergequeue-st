@@ -3944,7 +3944,7 @@ buttonholes 6
 butternose 3
 bdellium
 balarao 1
-bdelliums 3
+bdelliums 4
 brownist 3
 bdelloid 3
 bdellometer 2
@@ -5898,7 +5898,7 @@ belonger 3
 bagonet 4
 biased 1
 barmfel
-bronchophonic 1
+bronchophonic 2
 bared 4
 belonging 1
 basisphenoid
@@ -7159,7 +7159,7 @@ brightly 3
 barricades
 bessel 3
 bessemerize 1
-bugleweed 4
+bugleweed 5
 besses 4
 bessie 3
 ballon 1
@@ -9766,7 +9766,7 @@ bistate 2
 biosyntheses 3
 bibliophage 2
 biochemist 3
-brainwashed
+brainwashed 1
 bacilliparous 4
 brahmsite 2
 bedeck 3
@@ -10677,7 +10677,7 @@ blearness 4
 bleated 1
 butcherdom 1
 bleaty 3
-bibliognostic 2
+bibliognostic 3
 bluejoint 1
 bejesus 1
 boatfalls 2
@@ -16703,7 +16703,7 @@ buckishness
 buddled
 buckism 2
 buckland 3
-bilkers
+bilkers 1
 buckle 3
 blacked 3
 befallen 1
