@@ -58,7 +58,7 @@ acineta
 acrocephalous 1
 abacus 1
 alcheringa 3
-abaddon 1
+abaddon 2
 abadengo 2
 argusfish 2
 arcadian 3
@@ -2397,7 +2397,7 @@ acies 3
 altometer 2
 acanthopod 1
 acyetic 3
-apprehend
+apprehend 1
 autocrat 4
 aciform 3
 audubonistic 3
@@ -2910,7 +2910,7 @@ abiogeneses 1
 adati
 aceratherium 1
 attagal 3
-acronymic
+acronymic 1
 akvavits 2
 autostylic
 autarchical
@@ -3308,7 +3308,7 @@ atresy 4
 acetanion 3
 army 2
 azimin 2
-ambassadeur
+ambassadeur 1
 algebraize
 acutance 1
 anankes 1
@@ -5435,7 +5435,7 @@ aflat 1
 agons 1
 argans
 appeased 1
-anacreon 1
+anacreon 2
 aflower 1
 appaume 3
 albuminised 2
@@ -6796,7 +6796,7 @@ airboat 1
 airboats 2
 anomal 1
 alters 3
-airbrained 1
+airbrained 2
 affluents 2
 almagra 1
 amyelinic 3
@@ -10760,7 +10760,7 @@ aminoquin
 aminosuccinamic 2
 applicants 1
 anthropoid 5
-araru 1
+araru 2
 abrazo 1
 aethalium 2
 amins 2
@@ -14322,7 +14322,7 @@ aramaean 5
 amphibolies 1
 autochthonous 1
 anhedonia
-anthelix 2
+anthelix 3
 archaeomagnetism
 anthem 2
 anthemas 1
@@ -15283,7 +15283,7 @@ audion
 aftersupper 2
 advoyer
 arilloid 1
-aonach
+aonach 1
 aenigmatite 3
 angiocarpian 1
 anthophila
