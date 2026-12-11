@@ -6814,7 +6814,7 @@ archsacrificer 2
 arid 5
 altars 2
 aircraftmen
-allotriomorphic
+allotriomorphic 1
 aircraftsman 1
 adsorptiveness 3
 aggro 1
@@ -14185,7 +14185,7 @@ abridges 1
 aphtha 1
 artocarpaceae 3
 amani 1
-antepectus 2
+antepectus 3
 anthropopsychic 2
 agatine 2
 anaces 1
@@ -20640,7 +20640,7 @@ antiliberals 1
 aquamanalia 1
 anserous
 acequias 1
-amynodon 1
+amynodon 2
 arthrosis 2
 anapterygota 1
 aeromagnetic 3
