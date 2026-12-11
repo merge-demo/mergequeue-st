@@ -706,7 +706,7 @@ abortin 1
 antihydropin
 autonephrotoxin 2
 alkaid 3
-allayment 3
+allayment 4
 autotoxaemia 1
 abortional
 antiglobulin 2
@@ -3345,7 +3345,7 @@ alvina 1
 autophotograph 3
 apx 1
 amblychromatic 2
-anomurous 2
+anomurous 3
 agawam 4
 amorphously
 adactylous 2
@@ -4244,7 +4244,7 @@ astronomic
 atloaxoid
 appliqueing 1
 antigrammatically 1
-apocynum
+apocynum 1
 apepsy
 acroparalysis 4
 ador 4
@@ -5960,7 +5960,7 @@ aggrade
 aggrades 5
 accademia 1
 auge 1
-arminianism 1
+arminianism 2
 aeciostage 1
 aggrammatism 2
 approachability 3
@@ -7077,7 +7077,7 @@ akebia 2
 actinia 3
 abjudicator 1
 aguacateca 2
-asparaginous
+asparaginous 1
 adoniram 2
 adductive 2
 avick
@@ -7431,7 +7431,7 @@ angularness 2
 abietene
 abomasusi
 autotractor 1
-annulus
+annulus 1
 amusiveness 1
 affinage 1
 antrum
@@ -10856,7 +10856,7 @@ antirent 1
 abides 1
 apparentement 1
 activizing 2
-assized 2
+assized 3
 aits
 apprised 1
 affricates
@@ -11456,7 +11456,7 @@ approximant 1
 adversive 3
 ampul 1
 admonitory 1
-anhydremia 1
+anhydremia 2
 apodosis 3
 ampullary 3
 ampullate 3
@@ -12550,7 +12550,7 @@ anemically
 anemobiagraph 4
 anemochord 1
 antimodernization 2
-anemochore 2
+anemochore 3
 aleutic 3
 aforehand 1
 anaboly
@@ -16219,7 +16219,7 @@ ashcake 1
 addenda 1
 anticlimaxes 2
 ailerons
-alkalinised 3
+alkalinised 4
 adipomatous 2
 antisquatting 3
 athymy 3
@@ -17004,7 +17004,7 @@ adiaphoretic 1
 artificialness
 aplacophorous 3
 ayahausca 1
-apoatropine 2
+apoatropine 3
 apobiotic
 attritional 3
 aview 1
@@ -20576,7 +20576,7 @@ acidulates
 arthrocleisis 1
 abear 4
 atomizer 2
-arthrodymic 3
+arthrodymic 4
 analytic 3
 aristotelian 2
 alkoxy 3
