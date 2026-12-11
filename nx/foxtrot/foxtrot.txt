@@ -180,7 +180,7 @@ factoryship 1
 floatiness 8
 foment 3
 flashily 1
-feuar 3
+feuar 4
 florin 4
 folletage 3
 footstock 4
@@ -266,7 +266,7 @@ ford 5
 footpounds 7
 firbolg 2
 fax 3
-flagarie 4
+flagarie 5
 fideism 4
 fissle 7
 fledges 10
@@ -3101,7 +3101,7 @@ fisherboy 7
 fennelflower 2
 fibroblastic 4
 ferngale 4
-fipple 4
+fipple 5
 flunkyism 8
 festoon 8
 fonds 4
