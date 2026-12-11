@@ -2549,7 +2549,7 @@ copiable 1
 candlelighting 2
 cohusband
 carvels 2
-circumcinct
+circumcinct 1
 candlemaker 1
 candlemaking 1
 candlemas 2
@@ -3431,7 +3431,7 @@ checkhook
 capriccetto 1
 capricci 1
 curliewurlie 4
-campa 1
+campa 2
 capriccioso 3
 carers 1
 caprices
@@ -3503,7 +3503,7 @@ cabalistical 1
 capsizes 1
 capsizing 1
 capernaitish 1
-capsomere
+capsomere 1
 capsomers 4
 capstan
 capstans 1
@@ -7094,7 +7094,7 @@ catamited
 centiliter 1
 cadent
 chimed 2
-crood 1
+crood 2
 centiloquy 1
 casziel
 canton 3
@@ -9027,7 +9027,7 @@ camogie
 charmedly
 coax 1
 consarcinate
-charmel 1
+charmel 2
 cothe 2
 copycatted
 charmfully 1
@@ -17109,7 +17109,7 @@ coadjutor 1
 coadjutors
 carduus
 coadjutorship
-coadjutress 2
+coadjutress 3
 coadjutrix 2
 coadjuvate 2
 crasser 1
@@ -17698,7 +17698,7 @@ cinchonin 1
 comaking 3
 chemosmoic
 catan 3
-cockroaches 3
+cockroaches 4
 cozing
 clavicylinder 1
 cockscombed
@@ -22937,7 +22937,7 @@ chromatone 1
 chandi
 chordata 2
 cardamums 2
-consideringly
+consideringly 1
 cotterway 3
 considers 1
 chequeen 1
@@ -23672,7 +23672,7 @@ contracyclical
 contractable 2
 contractant 3
 contractation
-contractedly
+contractedly 1
 contractedness
 carbolise 2
 contractility 1
@@ -29352,7 +29352,7 @@ cryptonemiales 3
 cryptoneurous
 cml 1
 correctitude
-casina 1
+casina 2
 cryptonymous
 cryptoperthite
 ctenii 1
