@@ -4911,7 +4911,7 @@ carrotweed 1
 corporation 1
 canonization 1
 clomben
-carrotwood 1
+carrotwood 2
 carrousel 1
 circumfused
 carrousels 3
@@ -6878,7 +6878,7 @@ celtidaceae 2
 celtiform 3
 consortiums 3
 celtis 2
-celtism
+celtism 1
 cotyla 1
 contemporaries 1
 clockroom 1
@@ -7387,7 +7387,7 @@ chippering
 contrate 2
 cephalotractor 1
 cephalotrocha
-cephalotus
+cephalotus 1
 cephalous 3
 cephas
 conchucu 3
@@ -14969,7 +14969,7 @@ contaminous
 cenobium 1
 climant 1
 carbonium
-concords 3
+concords 4
 citronalis 3
 comparison
 contraposed 1
@@ -29875,7 +29875,7 @@ cabots
 cosmorganic 2
 crossbelt
 crossbill
-crossbite 1
+crossbite 2
 capiatur 1
 cassiepeia 2
 curriculums
