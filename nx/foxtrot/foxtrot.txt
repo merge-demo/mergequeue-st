@@ -1755,7 +1755,7 @@ fluoridates 5
 featheriness 3
 frogface 1
 foreslack 3
-forsterite 5
+forsterite 6
 farfet 3
 farsalah 1
 forlorn 2
@@ -6419,7 +6419,7 @@ fossae 5
 fibromyositis 1
 frasera 3
 friars 3
-flyboat 2
+flyboat 3
 flannelled 5
 fitchet 5
 forescene 4
@@ -9983,7 +9983,7 @@ furze
 friesian 6
 forceps 3
 friezer 3
-fiercely 4
+fiercely 5
 feazing 5
 fossilated 6
 fantoms 5
