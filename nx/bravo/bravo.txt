@@ -3522,7 +3522,7 @@ batcher 3
 bargemen 1
 bravissimo 5
 bogging 2
-bois
+bois 1
 bitterhearted 1
 bateau 4
 bateleur 1
@@ -5446,7 +5446,7 @@ boardmanship 3
 boldo 1
 boatable 1
 becudgelling 5
-beetling 2
+beetling 3
 behemoths 3
 behenate 7
 behenic 1
@@ -7932,7 +7932,7 @@ bibliopole 4
 birdieback 3
 beclasp 3
 boogers 4
-brambleberries 5
+brambleberries 6
 billetty 2
 bibliopolically 5
 bibliopolist 4
@@ -12922,7 +12922,7 @@ brambling 2
 byssogenous 1
 bureaucratese 2
 bloodstain 4
-boot 2
+boot 3
 big 3
 bhandari 2
 bootees 1
@@ -13688,7 +13688,7 @@ barathrum 1
 bourdons 5
 bourg 4
 befoolable 1
-bespawl
+bespawl 1
 bourgade 3
 beeped 2
 bonailie 2
@@ -16901,7 +16901,7 @@ bufotalin 2
 bufotoxin 1
 biconcavity 1
 burglar
-buzukia 2
+buzukia 3
 bugaboo 2
 bugan 6
 brahm 2
