@@ -3536,7 +3536,7 @@ capsulogenous 4
 cataphyllum 1
 callus 1
 capsulolenticular 2
-capsulopupillary
+capsulopupillary 1
 chromospheres 1
 capsulorrhaphy 1
 cupboards 2
@@ -18158,7 +18158,7 @@ calendry 1
 coercers 2
 coercible 5
 coercionary 1
-coercitive 2
+coercitive 3
 coercive 2
 coerciveness 3
 coercivity
@@ -22143,7 +22143,7 @@ confounds 2
 chiule 3
 confraction
 craftsmanly 1
-calix
+calix 1
 clams 1
 cepter
 catalysts
@@ -24129,7 +24129,7 @@ convertibility 1
 chorioretinal 1
 cheare 1
 converting
-compromisable 2
+compromisable 3
 coresidual 2
 cackling 1
 chude 2
