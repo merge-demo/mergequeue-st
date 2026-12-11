@@ -2098,7 +2098,7 @@ campaigns 2
 colostric 1
 campane 1
 campanella 1
-coadjuvancy
+coadjuvancy 1
 campania 3
 cecils
 comdg 1
@@ -2938,7 +2938,7 @@ counterseal 3
 concaulescence
 chrysoidine 1
 cantatas 2
-cantation
+cantation 1
 cantatrice 2
 coverts
 chestily 1
@@ -2958,7 +2958,7 @@ custumals 1
 cryptoprocta
 cantering 1
 curling 1
-cantharic 1
+cantharic 2
 cantharidae 1
 cake 2
 chytrid 2
@@ -7791,7 +7791,7 @@ cerviciplex
 cervicispinal 4
 cervicitis 1
 cervicoauricular 3
-cobitis
+cobitis 1
 cervicobuccal 1
 cervicodynia 1
 cervicolabial 2
@@ -19576,7 +19576,7 @@ columbine 3
 climactic 1
 chamfrons 4
 cusp 3
-centriole
+centriole 1
 crocky
 copesetic 1
 columbotantalate 1

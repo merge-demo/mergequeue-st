@@ -2411,7 +2411,7 @@ fleshlessness 5
 frizettes 2
 flakelet 5
 fistularia 3
-flavous 1
+flavous 2
 filipuncture 7
 felanders 2
 flytiers 1
@@ -5539,7 +5539,7 @@ faldage
 frapped 2
 furbelowing 3
 fankle 2
-fingerbreadth 3
+fingerbreadth 4
 feticides 4
 forepaw 3
 feynesses 3
@@ -6278,7 +6278,7 @@ flared 3
 fissiparation
 fortissimos 3
 footlock 4
-fearnought 2
+fearnought 3
 fakirism 5
 forceful 3
 fluidounce 9
@@ -8404,7 +8404,7 @@ foveolated 5
 fireboard 2
 faradmeter 2
 fotched 5
-frontenis 2
+frontenis 3
 fightable 2
 forking 2
 flaveria 4
@@ -10088,7 +10088,7 @@ flauntily 2
 feasibleness
 ferriferous 3
 foolheadedness
-falseness
+falseness 1
 fireblende 9
 flushness 4
 forecasted 5
