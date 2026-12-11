@@ -3483,7 +3483,7 @@ craniovertebral 1
 capsella 1
 calyptras 1
 capshore 1
-capsian 2
+capsian 3
 collectress
 ceruses
 chullpa 1
@@ -10073,7 +10073,7 @@ cheslep 1
 crestings 2
 clothesbrush 3
 chimney
-chemise 3
+chemise 4
 counterfugue
 collab
 coalbox 1
@@ -23419,7 +23419,7 @@ contaminant 3
 coition 1
 contaminants 3
 cuttanee 3
-contaminate 2
+contaminate 3
 cottaged 2
 cevadine 5
 contamination
