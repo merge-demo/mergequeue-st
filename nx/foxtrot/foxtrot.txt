@@ -3892,7 +3892,7 @@ fevertrap 4
 farming 1
 footslogged 6
 febriferous 4
-fluidextract 3
+fluidextract 4
 findable 3
 fruz 6
 familiarize
