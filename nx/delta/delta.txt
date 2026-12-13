@@ -9492,7 +9492,7 @@ debenzolize 1
 desiliconize 2
 discussable 5
 digestor 5
-decide
+decide 1
 digesture
 dinarzade
 disapproval 1
