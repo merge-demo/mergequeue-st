@@ -9542,7 +9542,7 @@ consummatively 1
 checkrows
 computational 3
 chapatty
-checkstring
+checkstring 1
 cuissen 1
 checksum 1
 construct
