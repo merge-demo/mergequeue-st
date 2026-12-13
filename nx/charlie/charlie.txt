@@ -24542,7 +24542,7 @@ countermotion 2
 clampdown 1
 cerographist 1
 copastor
-copastors
+copastors 1
 copatentee 1
 copatriot
 copatroness 1
