@@ -21985,7 +21985,7 @@ confine 1
 comports 2
 confined 3
 cadging 1
-confinedly
+confinedly 1
 confiners 2
 confines 2
 confinity 1
