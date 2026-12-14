@@ -13449,7 +13449,7 @@ cif
 countergage
 camerawork 4
 cig 2
-cigarette
+cigarette 1
 cystenchyma 1
 cigarfish 3
 counterconversion 1
