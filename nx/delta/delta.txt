@@ -4944,7 +4944,7 @@ draggled 3
 diamb
 demountable 4
 devastators 2
-demounts
+demounts 1
 dempsters
 deaerate 3
 demulcents 1
