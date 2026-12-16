@@ -16455,7 +16455,7 @@ clocker 1
 clockhouse 1
 clockless 3
 cuon 2
-clockmaking 3
+clockmaking 4
 crewer 2
 clockwatcher 4
 cingulum 1
