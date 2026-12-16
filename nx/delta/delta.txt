@@ -6092,7 +6092,7 @@ dimission 4
 durgen 2
 dissolvable 2
 deckedout 1
-digestible 3
+digestible 4
 derated
 diphtheroid 3
 derater 3
