@@ -15940,7 +15940,7 @@ clergyable 3
 cotoneaster 2
 clergylike 2
 cyclos 2
-clergymen
+clergymen 1
 chandleries 1
 clergion 1
 clergywoman
