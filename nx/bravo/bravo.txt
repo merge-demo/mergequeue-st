@@ -3990,7 +3990,7 @@ brand 3
 bnf 3
 bespy
 becursed 3
-beaching 2
+beaching 3
 beachman
 buenas 4
 berchta 1
@@ -15478,7 +15478,7 @@ backtrack 5
 bagged 3
 brilliandeer 1
 buonamani
-brilliant 5
+brilliant 6
 bedflower 3
 beheading 3
 branchiostege 3
