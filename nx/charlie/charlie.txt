@@ -5755,7 +5755,7 @@ carolean
 cannon
 catchlight 3
 cultivatability
-cornein 2
+cornein 3
 clockcase
 crystallogy 1
 cowpock 2
