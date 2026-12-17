@@ -170,7 +170,7 @@ boroughwide
 bipacks 1
 bulwark 3
 boh 2
-begladded 1
+begladded 2
 baccalaureate 2
 baccalaureates 1
 baccalaureus 4
@@ -7738,7 +7738,7 @@ bathyscaphe 1
 bravoite
 buxerry 3
 bhikshu 4
-bullan
+bullan 1
 barquantine 1
 breakover 1
 bhindi 3
