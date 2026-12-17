@@ -5598,7 +5598,7 @@ enforces 3
 endocentric 4
 edenic 2
 encouraging 1
-eirene 4
+eirene 5
 epilogation 2
 enforest 3
 epacme 3
@@ -5936,7 +5936,7 @@ euflavine 4
 epicondylitis 4
 eking 3
 expectorates 3
-engrosser 6
+engrosser 7
 earrings 6
 enframing 6
 enigma 4
@@ -12575,7 +12575,7 @@ exit 3
 encrypted 3
 exsects 3
 exite 2
-eranist 3
+eranist 4
 extinction 1
 envied 2
 enherit 1
@@ -12937,7 +12937,7 @@ eosaurus 2
 erne 4
 elatrometer 2
 expeditiousness 4
-ecchymose
+ecchymose 1
 epithymetic
 evangeliary 3
 energetically 5
