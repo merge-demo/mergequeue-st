@@ -71,7 +71,7 @@ chondrocarcinoma 2
 corrosion 1
 creeping 2
 cabbagy 2
-cabbaging 3
+cabbaging 4
 cabbala 1
 comprises 4
 cabbalahs
@@ -3827,7 +3827,7 @@ celestes 1
 carboys 1
 cyathoid 2
 carbolate
-carbolated
+carbolated 1
 cerning 1
 cogitation 2
 cineolic
@@ -5043,7 +5043,7 @@ caruncles
 caruncula 3
 crusades
 canaanites 2
-carunculae
+carunculae 1
 caruncular 2
 cohue 3
 carunculated 4
