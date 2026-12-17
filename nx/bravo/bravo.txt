@@ -2036,7 +2036,7 @@ bedstand
 brachydiagonal 4
 baniya 1
 baning 1
-bandcutter 1
+bandcutter 2
 bhaiachara 3
 banisher 3
 banishing
@@ -12082,7 +12082,7 @@ brunellia 2
 brocading 3
 bullfighters 4
 brit 5
-bradycauma
+bradycauma 1
 bulbilla 2
 boites 5
 baltetei 2
