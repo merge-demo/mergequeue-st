@@ -6511,7 +6511,7 @@ extraplanetary 4
 egophonic
 entangles 3
 empanel 3
-eatings 3
+eatings 4
 entasis 6
 elemin 2
 emiction 1
@@ -8101,7 +8101,7 @@ erudit 6
 echeveria 3
 episcopate 4
 expulsions 2
-entosphere 1
+entosphere 2
 elaidinic 4
 episcopature 4
 eczemas 2
@@ -12958,7 +12958,7 @@ expatiating 6
 electable 3
 erigible 3
 expatriate 3
-expatriating
+expatriating 1
 enthusiastic 3
 escalado 4
 emboites
@@ -13662,7 +13662,7 @@ ears 2
 exopterygotic 6
 evited 1
 erme 1
-extends
+extends 1
 eponychium 3
 extensibility 3
 euphemization 1
