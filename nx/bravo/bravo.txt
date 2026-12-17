@@ -6754,7 +6754,7 @@ bufonid 3
 bergamot 2
 bushiest 3
 berry 3
-buchnerite 2
+buchnerite 3
 binturong 3
 brotherlike 4
 banshee 1
@@ -12559,7 +12559,7 @@ bacubert 1
 bud 4
 baklawas 1
 buttonwood 1
-boniness 1
+boniness 2
 bellwind 3
 brant 1
 brooklike 5
