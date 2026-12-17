@@ -3657,7 +3657,7 @@ arabicize 1
 agora 1
 adendritic
 akenbold 2
-adenylic 2
+adenylic 3
 adulterine 2
 avichi 1
 adatom
@@ -12551,7 +12551,7 @@ anemobiagraph 4
 anemochord 1
 antimodernization 2
 anemochore 3
-aleutic 3
+aleutic 4
 aforehand 1
 anaboly
 appropriated
@@ -22468,7 +22468,7 @@ arisaema 2
 anthemideae 2
 aleurones 2
 astrophotographic 3
-astrophotometer
+astrophotometer 1
 astroscopy 2
 autocratorical 3
 astroscopus
@@ -24697,7 +24697,7 @@ aarrghh 2
 amelioration 4
 acnode
 averral 3
-alii 4
+alii 5
 adelopod 3
 angiogenic 1
 adelphi 1
