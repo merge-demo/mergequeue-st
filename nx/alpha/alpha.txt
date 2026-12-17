@@ -5910,7 +5910,7 @@ array 2
 agrionid
 archsnob 3
 agents 1
-ageometrical
+ageometrical 1
 advisor 1
 absence 2
 anophyte 2
@@ -18764,7 +18764,7 @@ archearl 2
 attorneydom 3
 archebanc 1
 archebancs 1
-alkine 1
+alkine 2
 amylocoagulase 2
 atamasco 2
 aguilarite 1
