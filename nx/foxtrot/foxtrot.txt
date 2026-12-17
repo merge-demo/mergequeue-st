@@ -2523,7 +2523,7 @@ feudal
 fastballs 7
 frush 3
 flunky 2
-foulmouth 4
+foulmouth 5
 formaldehyde 2
 feverlike 6
 frondescent 4
@@ -3444,7 +3444,7 @@ friedcake 6
 frazzle 1
 fantasist 3
 fifteens 2
-faithless 4
+faithless 5
 frauds 8
 floridan 6
 fiftieth 5
@@ -6303,7 +6303,7 @@ fetted 1
 follicle 5
 ferryhouse 6
 fob 7
-falerian 1
+falerian 2
 foreparts 3
 flumes 3
 fluminous 5
@@ -9678,7 +9678,7 @@ freeloaded 7
 florate 4
 freemasonic 5
 floriform 6
-freemasonical 2
+freemasonical 3
 finitesimal 5
 flatfootedness 2
 freen 2
@@ -10131,7 +10131,7 @@ fluoborite 2
 fiddlewood 5
 finalizations 5
 fennec 7
-functions 7
+functions 8
 fishpound 3
 fritz 1
 furnisher
