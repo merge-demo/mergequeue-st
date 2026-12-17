@@ -8113,7 +8113,7 @@ coelodont 1
 chlortetracycline 1
 chumping
 craspedon 1
-closecross
+closecross 1
 chainlike
 confrontal 2
 chainmaker 2
@@ -13447,7 +13447,7 @@ courb 1
 cyesis
 cif
 countergage
-camerawork 4
+camerawork 5
 cig 2
 cigarette
 cystenchyma 1
