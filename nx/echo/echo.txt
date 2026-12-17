@@ -1610,7 +1610,7 @@ eclegma 4
 expounded 3
 escape 1
 egret 3
-exsanguine
+exsanguine 1
 emu 5
 egromancy 1
 emptiness 6
@@ -5792,7 +5792,7 @@ engouement 2
 ectropium 4
 engoument 4
 encounter 4
-exanthema 1
+exanthema 2
 entification 1
 evade 4
 emulatory
