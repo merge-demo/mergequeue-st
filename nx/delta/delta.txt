@@ -6091,7 +6091,7 @@ dropout
 dimission 4
 durgen 2
 dissolvable 2
-deckedout 1
+deckedout 2
 digestible 3
 derated
 diphtheroid 3
@@ -13228,7 +13228,7 @@ draftman 5
 desexualization 4
 diapensiaceae 2
 dorsocephalad 3
-disconcertment 4
+disconcertment 5
 disablement 2
 dyspnoeal 4
 deserveless
