@@ -4826,7 +4826,7 @@ carpos 1
 chibouk 3
 carposporangial
 catalase 1
-carlist 2
+carlist 3
 carposporous
 carpsucker 1
 cavalierish
@@ -9898,7 +9898,7 @@ cameograph 1
 catalogic 1
 chronobiology 2
 chemosphere 3
-collateral
+collateral 1
 cambisms
 chemosurgery
 chemotactic
