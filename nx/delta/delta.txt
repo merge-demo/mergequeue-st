@@ -6449,7 +6449,7 @@ diploes 1
 delinquent 3
 decadenza 2
 dactylioglyph
-disbark 3
+disbark 4
 desamidase 3
 dirian 2
 desands
@@ -7659,7 +7659,7 @@ devexity 2
 downy 2
 dobzhansky 1
 drumbled
-divesture
+divesture 1
 deunam 3
 debell 3
 dovened
@@ -12735,7 +12735,7 @@ dorsilateral
 dislocating 2
 dissemblingly 1
 droughtier
-disenslave 2
+disenslave 3
 dislocatory 3
 detroit
 dodrans 3
