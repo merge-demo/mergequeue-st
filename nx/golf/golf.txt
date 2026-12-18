@@ -2768,7 +2768,7 @@ guemul 3
 glovelike 2
 gathers 5
 gazettal 5
-gramophonical 1
+gramophonical 2
 grigris 3
 gormless 5
 glottalite 4
@@ -8036,7 +8036,7 @@ gangsman 7
 grapnels 4
 gonidiose 2
 glaucine 2
-gunstocking 4
+gunstocking 5
 gata 4
 gunstock 6
 gossiper 3
