@@ -9472,7 +9472,7 @@ checkback
 checkbite 2
 checkbits
 checkbook 1
-counterbuff
+counterbuff 1
 chachalaca
 cableways 4
 cirrigerous 3
