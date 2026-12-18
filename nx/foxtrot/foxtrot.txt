@@ -5740,7 +5740,7 @@ farding 3
 foretype 5
 fleuronnee 3
 fungous 3
-fuzzball 3
+fuzzball 4
 furnage 1
 fungistatic 7
 fougue 1
@@ -8561,7 +8561,7 @@ fetlock 6
 foresound 2
 fiddledeedee 2
 formosity 8
-fidley 3
+fidley 4
 flailing 4
 facetiation 3
 firehall 7
