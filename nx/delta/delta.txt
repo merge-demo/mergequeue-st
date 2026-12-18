@@ -5453,7 +5453,7 @@ dews 2
 deoxygenated 3
 depaints 3
 divestitures
-dilatation
+dilatation 1
 deoxyribonucleotide 2
 diaphragm 2
 dogtrot 2
@@ -11216,7 +11216,7 @@ disillusionist 2
 deictic 1
 duckpins 4
 dilatability 1
-definability 1
+definability 2
 deposure 1
 dyspathy 2
 discovered 2
@@ -12268,7 +12268,7 @@ demigrate 2
 desynchronize 6
 diphosphate 2
 diaconia 1
-delineates 2
+delineates 3
 daredevilism 3
 dormy 4
 dictynidae
