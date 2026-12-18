@@ -8237,7 +8237,7 @@ chalcogen 4
 chalcogenide
 coenaculum 1
 comas 1
-chalcography 3
+chalcography 4
 caucho
 cumbered
 corticium 3
@@ -9466,7 +9466,7 @@ crystallochemical
 callityping
 crojik 1
 check
-communizing
+communizing 1
 checkage
 checkback
 checkbite 2
