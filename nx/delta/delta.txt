@@ -18603,7 +18603,7 @@ dust 3
 delphian 2
 dustbins
 distance 1
-dustcover 2
+dustcover 3
 diatonicism 1
 dustee 3
 dusters 3
