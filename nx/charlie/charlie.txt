@@ -18245,7 +18245,7 @@ capelets 4
 chemicovital
 coffeehouse
 coffeehouses 1
-coffeeman
+coffeeman 1
 classico 1
 coffeepots 2
 colloidize
