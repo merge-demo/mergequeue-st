@@ -8919,7 +8919,7 @@ combmaker 1
 charge 2
 chargeable
 ciphertext 1
-clements 2
+clements 3
 chargeably
 chargeant 1
 charged
@@ -17348,7 +17348,7 @@ coastal 1
 coastally 2
 cohabitant 2
 coastguardman
-cheapskates 2
+cheapskates 3
 coastguardsman 2
 conspect
 coastguardsmen 3
