@@ -3509,7 +3509,7 @@ capstan
 capstans 1
 capstone 1
 capsula 1
-cons 1
+cons 2
 capsular 3
 capsulation 1
 collegatary
@@ -5312,7 +5312,7 @@ conimene 2
 cassinos 1
 cassioberry
 catamenia 1
-cassiope
+cassiope 1
 curvette 2
 cassiopeia
 cuculus 3
@@ -10124,7 +10124,7 @@ careened 3
 columnwise 2
 collective
 cheval
-chevalets 1
+chevalets 2
 chevalier 1
 centeredness 1
 cystencyte 3
@@ -17953,7 +17953,7 @@ circumvolving 2
 coelentera 1
 cookshack 3
 colics 2
-cecum 2
+cecum 3
 cattlehide 1
 coelenterate
 catharses 3
