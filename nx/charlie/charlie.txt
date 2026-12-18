@@ -4176,7 +4176,7 @@ cardiologist
 cardiologists 1
 cardiomegaly 1
 cyclus 1
-cardiomelanosis 2
+cardiomelanosis 3
 contradivide
 cholecystotomies 3
 cardiometer 4
@@ -11545,7 +11545,7 @@ choking 2
 cooptions
 cordovans 3
 crossosoma
-catagenesis 2
+catagenesis 3
 chola
 costoxiphoid 3
 cholaemia 4
@@ -25478,7 +25478,7 @@ coelastraceae 1
 cornubianite 1
 cornucopias 1
 cornule 2
-constringed
+constringed 1
 corporatism 2
 concerti
 cornupete
