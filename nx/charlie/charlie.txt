@@ -663,7 +663,7 @@ caesaropapist
 caesarotomy 2
 choice 2
 caespitose 1
-caespitosely
+caespitosely 1
 cinemize 2
 crownal
 creatins
@@ -23831,7 +23831,7 @@ cachinnate 2
 contravindication 1
 circumvascular 2
 capitalizable
-contrawise
+contrawise 1
 contrecoup 2
 contredanse 1
 contreface 3
@@ -31903,7 +31903,7 @@ cutups 3
 cruppers
 carcased 1
 cutwater 2
-cutweed 1
+cutweed 2
 cutwork 1
 cutworm
 claimless
