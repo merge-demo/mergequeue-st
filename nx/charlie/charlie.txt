@@ -3509,7 +3509,7 @@ capstan
 capstans 1
 capstone 1
 capsula 1
-cons 1
+cons 2
 capsular 3
 capsulation 1
 collegatary
@@ -17953,7 +17953,7 @@ circumvolving 2
 coelentera 1
 cookshack 3
 colics 2
-cecum 2
+cecum 3
 cattlehide 1
 coelenterate
 catharses 3
@@ -25633,7 +25633,7 @@ coxite 3
 cyclonometer 1
 cassites 1
 concetti 1
-corporativism
+corporativism 1
 coagule 6
 corporeally 1
 corporeals 4
