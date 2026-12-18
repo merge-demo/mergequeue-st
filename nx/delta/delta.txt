@@ -5635,7 +5635,7 @@ decerniture 1
 delineation
 depilitant 1
 deplace 2
-dermatine 2
+dermatine 3
 devests 5
 dipl
 disrobe 1
@@ -9800,7 +9800,7 @@ diggings 2
 dills 3
 delusiveness 2
 deputations 3
-dimetria
+dimetria 1
 distends 2
 dromos 2
 dilo 3
@@ -11875,7 +11875,7 @@ delegatus 1
 distinguished 1
 dalliance 5
 disrobes 1
-dedifferentiated 3
+dedifferentiated 4
 dropsical 1
 devoutlessness 1
 defrosters 6
