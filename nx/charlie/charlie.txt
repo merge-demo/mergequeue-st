@@ -7536,7 +7536,7 @@ cereals
 coached 1
 chariotry 4
 counterindoctrination 1
-cerebellifugal
+cerebellifugal 1
 cowan 2
 cerebellorubral 1
 cerebellum
@@ -8919,7 +8919,7 @@ combmaker 1
 charge 2
 chargeable
 ciphertext 1
-clements 1
+clements 2
 chargeably
 chargeant 1
 charged
@@ -18976,7 +18976,7 @@ collations 1
 cumaru 1
 conidial
 cesti 1
-cloine 1
+cloine 2
 ceste 2
 catouse 2
 collator 2
@@ -20525,7 +20525,7 @@ compassionateness 1
 catalepsy 1
 coiners 1
 compassive 2
-coinhere
+coinhere 1
 compassivity 1
 cwrite 2
 compatibility 2
