@@ -3236,7 +3236,7 @@ cellvibrio 2
 carpodacus
 cameleon 1
 capillitium 1
-capillose 2
+capillose 3
 caping 2
 coelelminthes
 cauli 1
@@ -4178,7 +4178,7 @@ cardiomegaly 1
 cyclus 1
 cardiomelanosis 2
 contradivide
-cholecystotomies 2
+cholecystotomies 3
 cardiometer 4
 cardiometric 1
 cardiomyomalacia
@@ -9024,7 +9024,7 @@ cobberer 4
 charm 4
 charmed 4
 camogie
-charmedly
+charmedly 1
 coax 1
 consarcinate
 charmel 2

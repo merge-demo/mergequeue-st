@@ -4028,7 +4028,7 @@ begetters 3
 beadwork
 baetuli 6
 boilermaking 1
-butcheries 1
+butcheries 2
 brevier 3
 beakerman 1
 bellite
@@ -16303,7 +16303,7 @@ brickmaker 3
 bardash 4
 brinjaul 2
 bottlehead 5
-browzer 4
+browzer 5
 bombycid 1
 biennial 1
 brr 4
