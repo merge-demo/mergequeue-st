@@ -3896,7 +3896,7 @@ fluidextract 3
 findable 3
 fruz 6
 familiarize
-function 1
+function 2
 findhorn 2
 filarees 4
 fine 2
@@ -4810,7 +4810,7 @@ frontoorbital
 fou 1
 fegary 4
 francisco 2
-fasciolaria 8
+fasciolaria 9
 fancifulness 4
 flinching 3
 floatiest 1
@@ -5287,7 +5287,7 @@ frontingly 3
 fourrag 4
 fails 11
 freemasonry 6
-flawing 2
+flawing 3
 footloose 3
 flawlessness 4
 foamed 2
@@ -8519,7 +8519,7 @@ flong 2
 flunkeyite 3
 fuzztail 2
 formularizing 4
-flatulent 5
+flatulent 6
 frontierman 1
 flustration 2
 frow 4
