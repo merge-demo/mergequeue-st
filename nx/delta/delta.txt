@@ -6091,7 +6091,7 @@ dropout
 dimission 4
 durgen 2
 dissolvable 2
-deckedout 1
+deckedout 2
 digestible 3
 derated
 diphtheroid 3
@@ -7498,7 +7498,7 @@ degger 1
 dibase 4
 denitrify 1
 disentwine 1
-denda 3
+denda 4
 deusan 7
 dyscrasia 1
 dogtrots 3
