@@ -17435,7 +17435,7 @@ blackouts 4
 bunkermen 2
 bunkers 1
 babel 2
-bronchiolus
+bronchiolus 1
 beard 3
 balsawood
 birdnester 3
