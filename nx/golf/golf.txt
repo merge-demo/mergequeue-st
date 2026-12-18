@@ -154,7 +154,7 @@ gail 4
 galactosyl 1
 galvanosurgery 2
 glacialize 7
-guesthouse 2
+guesthouse 3
 gingerroot 7
 guaiaretic 3
 gardenmaker 5
@@ -5391,7 +5391,7 @@ geared 4
 gastroesophageal 4
 ghilzai 9
 glyoxalic 3
-galliwasp 3
+galliwasp 4
 guniter 7
 glyphic 5
 gambist 6
@@ -7190,7 +7190,7 @@ gripman 1
 gainlessness 4
 gentoo 2
 grayest 3
-goodwillit 5
+goodwillit 6
 gemmiferous 5
 gravitated 4
 guardedly 1
@@ -8422,7 +8422,7 @@ greenovite 2
 gallinacei 5
 gjetost 6
 gleds 6
-gauziness
+gauziness 1
 gittern 3
 gelid
 gurging 5
@@ -10091,7 +10091,7 @@ gasoscope 5
 goalage 6
 glottid 6
 gazetteer 2
-gonystylus 3
+gonystylus 4
 goldenfleece 3
 graphospasm 4
 gnomic 2
