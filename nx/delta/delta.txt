@@ -2528,7 +2528,7 @@ deaminate 1
 drain
 dotted 1
 divulgater 2
-disregarder 4
+disregarder 5
 dimers 7
 drailing 3
 declaredly 1
@@ -2587,7 +2587,7 @@ donkeyism 1
 decoat 5
 decoct 2
 demiquaver 1
-dashes
+dashes 1
 decoctive 1
 diselder 3
 deaminizing 3
@@ -7253,7 +7253,7 @@ deterged 2
 desertlike 1
 dilettantship 3
 dendrachate 2
-decliner 3
+decliner 4
 dissolved 4
 diableries 3
 detergers 1
