@@ -1228,7 +1228,7 @@ datasetname
 datcha 1
 disparison 4
 disclamation 3
-demiassignation
+demiassignation 1
 dolorimetrically 3
 dextrines
 dialyzers 6
@@ -1327,7 +1327,7 @@ destin 2
 dissaved 1
 dishy 1
 dolf
-developing 4
+developing 5
 daltonic 1
 defial 1
 deoxidizers 2
@@ -10435,7 +10435,7 @@ deticking 1
 diphenoxylate 3
 diphysite 1
 dosimeters 1
-damask 3
+damask 4
 discolith 3
 devinct 2
 disinflame 3
