@@ -10718,7 +10718,7 @@ depriver
 drad 2
 dun 3
 delocalisation
-donship 1
+donship 2
 diacanthous 3
 drag 2
 disarranged
@@ -13273,7 +13273,7 @@ disconformable 1
 daylily 2
 dispossed 1
 distrusted 3
-daidly
+daidly 1
 domines 5
 deleerit 3
 dolichohieric 4
