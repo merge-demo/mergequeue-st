@@ -1761,7 +1761,7 @@ balsamine
 bilgiest 2
 become 2
 balsamitic 3
-balsamiticness
+balsamiticness 1
 benzoylating 3
 boldheartedly
 basileus 3
@@ -3552,7 +3552,7 @@ blackroot 4
 bathed 4
 bathes 2
 backslidden 1
-bicondylar 4
+bicondylar 5
 baryons 1
 becudgel 3
 bimini 4
@@ -4597,7 +4597,7 @@ blared 1
 bylina 2
 banters 2
 bilker 1
-baloskionaceae 3
+baloskionaceae 4
 ballbuster 4
 bedazzles 1
 bedazzlingly 4
