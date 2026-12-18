@@ -4853,7 +4853,7 @@ fickleness 3
 flagstick 3
 flagworm 4
 fandangle 3
-fissirostrate 5
+fissirostrate 6
 feramorz 2
 fittedness 4
 florida 4
@@ -7197,7 +7197,7 @@ furcraea 1
 farci 6
 formedon 1
 flection 2
-faecalith 5
+faecalith 6
 flites
 forthteller 2
 footless
