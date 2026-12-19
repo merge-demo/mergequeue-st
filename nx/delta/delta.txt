@@ -2060,7 +2060,7 @@ devotion 1
 downgate 3
 debilities
 decaying 2
-diopsimeter 2
+diopsimeter 3
 diety 3
 dummy 4
 defaced 4
