@@ -4739,7 +4739,7 @@ contested 2
 collages
 coble 2
 carpeting 2
-carpetlayer
+carpetlayer 1
 carpetmaking 3
 clubability 1
 captivation 3
