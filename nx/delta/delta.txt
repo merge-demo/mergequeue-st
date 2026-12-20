@@ -12982,7 +12982,7 @@ despisal 1
 dimout 2
 drossel 4
 dauntless
-depredicate 1
+depredicate 2
 dinoceratidae 2
 disorganization
 dinning 2
