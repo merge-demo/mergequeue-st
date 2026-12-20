@@ -22027,7 +22027,7 @@ confiscate
 countertrend 2
 crois 3
 chookies 2
-count
+count 1
 confiscates 1
 confiscation 2
 confiscations
