@@ -13524,7 +13524,7 @@ compilers
 chisel
 chrysocolla 1
 comitiva 2
-cylindroid
+cylindroid 1
 ceratites
 caudillos 3
 cylindromatous
