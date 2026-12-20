@@ -3592,7 +3592,7 @@ flashover 5
 fardels 4
 flank 4
 fructification 1
-felinity 2
+felinity 3
 floorway 4
 files 4
 filesniff 5
