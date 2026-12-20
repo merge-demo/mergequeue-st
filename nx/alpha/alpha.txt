@@ -7727,7 +7727,7 @@ alcoholmeter 5
 airmass
 anemogram 2
 alcoholmetric 3
-abaissed 2
+abaissed 3
 alcoholometer 2
 acidic 1
 apterygial
