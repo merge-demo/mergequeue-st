@@ -18038,7 +18038,7 @@ dropforging 1
 dislodgeable 2
 disseminator 1
 deporture 2
-deployable 1
+deployable 2
 dentelle 1
 dyers 4
 dulcified 3
