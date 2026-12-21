@@ -5260,7 +5260,7 @@ fossilage 2
 fills 3
 fstore 4
 fissiped 3
-flavoured 2
+flavoured 3
 fondant 4
 flavourful 6
 flexionless 6
