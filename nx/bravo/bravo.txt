@@ -12272,7 +12272,7 @@ bolt 2
 boltage 5
 bluestockings 3
 biasses 3
-blenders
+blenders 1
 boltcutter 2
 bookmark 3
 behold 4
