@@ -16649,7 +16649,7 @@ autonomies
 aperiodically 1
 ambulanced 1
 average 2
-aperiodicity
+aperiodicity 1
 acaroid
 apert 2
 arsonation 1
