@@ -13713,7 +13713,7 @@ ether 8
 espec 1
 emotionlessness 3
 etiotropic 3
-eurygnathic
+eurygnathic 1
 exterminatrix 4
 extraconscious 1
 escarp
