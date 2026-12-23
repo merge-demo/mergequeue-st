@@ -365,7 +365,7 @@ backflowing 1
 backframe 6
 bottegas 1
 backgame 1
-backgammon
+backgammon 1
 board 1
 barbarical 4
 barwares 2
