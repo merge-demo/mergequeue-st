@@ -3593,7 +3593,7 @@ fardels 4
 flank 4
 fructification 1
 felinity 2
-floorway 4
+floorway 5
 files 4
 filesniff 5
 freijo 6
