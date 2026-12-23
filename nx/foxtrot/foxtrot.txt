@@ -3634,7 +3634,7 @@ flook 4
 farmable 2
 fridstool 3
 flashing 8
-faintishness 2
+faintishness 3
 fielder 8
 floatsman 2
 froglets 6
