@@ -3129,7 +3129,7 @@ boneset 3
 baselevel 2
 bismarck 3
 bowstringing 5
-bustards 2
+bustards 3
 boswellize 2
 basella
 basellaceae 2
@@ -9431,7 +9431,7 @@ bathman 4
 balustrades 3
 benedictus 1
 bridegroom 3
-bilifaction 4
+bilifaction 5
 bobwood 3
 bovidae 3
 boga 3
