@@ -7329,7 +7329,7 @@ cephalochord 2
 cowmen 2
 cephalochordal
 cephalochordata 1
-cephaloclast
+cephaloclast 1
 cephalocone 1
 cephalodia 2
 cephalodymus 1
@@ -25658,7 +25658,7 @@ cecity 3
 corpsy 3
 cleverness 1
 corpsman 2
-corpulences 1
+corpulences 2
 coprah 1
 corpulencies 1
 cosignificative 2
