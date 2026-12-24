@@ -2707,7 +2707,7 @@ gitoxin 5
 gorlois 4
 grenades 4
 gristmiller 3
-gliadins 5
+gliadins 6
 guillotine 10
 gunboats 7
 gaedelian 1
@@ -3101,7 +3101,7 @@ grangousier
 gahrwali
 gestures 1
 gastroelytrotomy 6
-greedygut
+greedygut 1
 gets 3
 geoscientists 3
 gellant 3
@@ -3924,7 +3924,7 @@ gratia 6
 groaner 2
 graduated 3
 gourdiness 3
-gunlaying 4
+gunlaying 5
 garrotted 10
 gynostemiumia 4
 grubbily 1
