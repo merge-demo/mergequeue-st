@@ -2961,7 +2961,7 @@ blindeyes 1
 boundaries 2
 blobby 5
 benedicts 2
-barricadoes 5
+barricadoes 6
 brainsick 1
 blayk 4
 boltsmith
@@ -7955,7 +7955,7 @@ buibui
 biblus 2
 boanbura 1
 balistraria 5
-beryllium 3
+beryllium 4
 borborygmi 2
 bodymaker 3
 billing
@@ -8580,7 +8580,7 @@ bastinading 1
 billety 1
 billets 2
 bucare 3
-brainlike 3
+brainlike 4
 bonsai 4
 bassaris 5
 berylline 2
@@ -12552,7 +12552,7 @@ brails 3
 bisulphate 4
 bridehead 2
 boniface 1
-battle 3
+battle 4
 bonification 3
 bolshevik 3
 bacubert 1
