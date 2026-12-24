@@ -3888,7 +3888,7 @@ fluidness 2
 fripperies 5
 formation 3
 followers
-fevertrap 4
+fevertrap 5
 farming 1
 footslogged 6
 febriferous 4
