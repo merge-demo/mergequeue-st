@@ -2394,7 +2394,7 @@ absorbed 4
 acieration 1
 apiary 3
 acies 3
-altometer 2
+altometer 3
 acanthopod 1
 acyetic 3
 apprehend 1
@@ -5793,7 +5793,7 @@ agapeti 3
 alentours 1
 agapetid 4
 archivault 3
-agennetic
+agennetic 1
 aciculate 3
 atoning
 autocoder
@@ -20105,7 +20105,7 @@ architraval 1
 amphithalami 1
 audibertia 1
 adynamias 3
-ambassy 3
+ambassy 4
 arbalister
 ametabolism 2
 approx 1
@@ -24129,7 +24129,7 @@ autogyros 1
 adcon 1
 andiron 1
 autognostic
-acanthocarpous 1
+acanthocarpous 2
 anticapitalistic 5
 autografting
 autogram 1
