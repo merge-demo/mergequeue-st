@@ -2044,7 +2044,7 @@ falconet 3
 fourpounder 6
 ferngrower 5
 frontspiece 3
-feinter 3
+feinter 4
 faucalize 1
 flindosa 3
 forwander 7
@@ -5441,7 +5441,7 @@ forager 10
 fiendliness 3
 fashion 8
 frolickly 2
-forseek 4
+forseek 5
 fitchery 7
 fusobteria 7
 femur 4
@@ -8257,7 +8257,7 @@ fringes 2
 fairyologist 6
 furlanas 2
 fuder 4
-flaskets 4
+flaskets 5
 felines 5
 festering 5
 fluidize 6
