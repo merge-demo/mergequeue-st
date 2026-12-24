@@ -326,7 +326,7 @@ encephalograph 1
 estops 4
 eastre 3
 extramolecular 4
-empresse 3
+empresse 4
 embleming 2
 enleaf 1
 epirogenic 3
@@ -7682,7 +7682,7 @@ epirogeny 5
 electrodiagnosis 3
 epidermic 4
 epidermical 5
-enteroplasty
+enteroplasty 1
 erechtheus 2
 electropolish 2
 eonisms 4
