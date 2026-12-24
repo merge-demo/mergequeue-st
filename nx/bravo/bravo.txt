@@ -1786,7 +1786,7 @@ bitripinnatifid 4
 broquery 5
 baronnes 1
 becollier 2
-buses 5
+buses 6
 bondstone 1
 biome 2
 biretta 4
@@ -17100,7 +17100,7 @@ bullet 4
 byepath 3
 bulletheadedness 3
 baptornis 1
-bayard 1
+bayard 2
 bromian
 balancing 4
 baldpated 1
@@ -17142,7 +17142,7 @@ barbera 1
 biethnic 1
 brab 3
 baselike 3
-bullier 2
+bullier 3
 boreades 1
 borane 5
 beltir 4
