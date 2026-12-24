@@ -3630,7 +3630,7 @@ estimators 3
 emptory 7
 enddamaging 2
 equated 3
-ecocidal 4
+ecocidal 5
 epitrachelion 1
 eunuchism 3
 embread 2
@@ -9477,7 +9477,7 @@ eczematoid 4
 entach 1
 escout 4
 enstore 2
-es 4
+es 5
 equipondious 4
 exanthine 3
 escry 3
