@@ -7155,7 +7155,7 @@ centranth 1
 centrarchid 1
 centrarchoid 2
 clar 4
-compare
+compare 1
 centraxonial 1
 centre
 clinoaxis 2
