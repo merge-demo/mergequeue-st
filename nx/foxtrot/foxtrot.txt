@@ -1840,7 +1840,7 @@ farcicality 3
 funambulate 4
 foreign 1
 febricant 3
-frilly 4
+frilly 5
 frictions 5
 fore 2
 fluoroid
@@ -3888,7 +3888,7 @@ fluidness 2
 fripperies 5
 formation 3
 followers
-fevertrap 4
+fevertrap 5
 farming 1
 footslogged 6
 febriferous 4
@@ -11121,7 +11121,7 @@ fiendlier 8
 flops 3
 fervanite 2
 foyaite 4
-flatbread 3
+flatbread 4
 fimbriating 2
 feculae 4
 fastland 4
@@ -11323,7 +11323,7 @@ firedog 6
 formatted 3
 feverfew 5
 firesides 3
-fraternize
+fraternize 1
 fleabite 10
 faultfinding 6
 fluoroscopic 2
