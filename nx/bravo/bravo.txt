@@ -1874,7 +1874,7 @@ backstabber
 bandelette 2
 banderma 5
 banderol 3
-befrets
+befrets 1
 banderole 3
 bastardliness 5
 bindings
@@ -10081,7 +10081,7 @@ bizones 2
 bergeret 3
 biblos 2
 bizz 1
-bluecoats 3
+bluecoats 4
 bjorne 1
 bk 1
 brazilein 3
@@ -10371,7 +10371,7 @@ bepainting 1
 bowpin 1
 blanc 1
 beneath 1
-baltimorite 3
+baltimorite 4
 bergomask 2
 bolsheviki 1
 bumbler 3
