@@ -35,7 +35,7 @@ fibrocyst 3
 fabricates 6
 fabricator 3
 formularize 6
-flintless 2
+flintless 3
 furies 4
 farmscape 7
 flick 4
@@ -1100,7 +1100,7 @@ fractional 2
 filiates 5
 farthings 5
 forlornness 1
-fubs 4
+fubs 5
 footprints 3
 fitted 6
 foreguts 5
@@ -6550,7 +6550,7 @@ fleetly 5
 funereal 2
 frigor 2
 foretack 7
-footlights 2
+footlights 3
 flamless 4
 furrings 2
 flibbertigibbets 2
@@ -10946,7 +10946,7 @@ facilitator 3
 ferrying 3
 froust 4
 fidgeters 6
-filtration 2
+filtration 3
 flavorful 5
 forge 7
 formalins 2
@@ -11207,7 +11207,7 @@ felonwort 4
 frenzelite 5
 fastly 6
 flinter 2
-fullgrownness 3
+fullgrownness 4
 frontiersman 2
 falsetto 3
 fusobacteria 3
