@@ -7209,7 +7209,7 @@ burgee
 breaching 1
 blades 1
 beveled 6
-buckjump 2
+buckjump 3
 bongrace 1
 bauta 3
 bute 3
@@ -11854,7 +11854,7 @@ bestowals
 bodicemaking 4
 becrowding 3
 beaked 2
-begrudged
+begrudged 1
 bepale
 boucan 3
 bodilize 3
@@ -15479,7 +15479,7 @@ bagged 3
 brilliandeer 1
 buonamani
 brilliant 6
-bedflower 3
+bedflower 4
 beheading 3
 branchiostege 3
 brilliantined 4
