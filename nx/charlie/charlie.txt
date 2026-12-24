@@ -6885,7 +6885,7 @@ clockroom 1
 contingencies 1
 compaction
 caffein 2
-celtization 1
+celtization 2
 cardiorrhexis 1
 consol 2
 camis 1
@@ -7009,7 +7009,7 @@ centaurdom 1
 cuvette
 centaurea
 carretta 1
-cantoned
+cantoned 1
 clitellum 1
 centauress 3
 catechism 2
@@ -7665,7 +7665,7 @@ cephalomeningitis 2
 clampers 3
 cerionidae 1
 cerise 2
-cadere
+cadere 1
 combustively 3
 cerithiidae 2
 cerithium 2
@@ -9349,7 +9349,7 @@ cartograph
 chauvin 2
 close 1
 catery 4
-coelacanth 1
+coelacanth 2
 chauvinism 1
 chauvinist
 chauvinistic
@@ -16021,7 +16021,7 @@ cleveite 3
 confiscatory 2
 clever 1
 cowberries 1
-cleverer 1
+cleverer 2
 cleverish
 clevis 1
 codicilic 1
