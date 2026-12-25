@@ -3547,7 +3547,7 @@ bedust 1
 batfowls 1
 bestore 2
 bulbocavernosus 2
-brookites 2
+brookites 3
 blackroot 4
 bathed 4
 bathes 2
@@ -4240,7 +4240,7 @@ beauty 2
 brachyphalangia 1
 bracing 3
 brumstone 1
-breathy 2
+breathy 3
 blackwasher 2
 breadwinners 3
 bocaccios 4
@@ -14811,7 +14811,7 @@ brazenfacedness 2
 bargh 3
 brazens 1
 brazer 1
-brazers 2
+brazers 3
 brows 4
 brazier
 bern
@@ -14874,7 +14874,7 @@ bristler 4
 bluetops 4
 buttress
 bronchopulmonary 3
-besliming 5
+besliming 6
 bedewer 1
 bestializes 1
 bonetta 2
