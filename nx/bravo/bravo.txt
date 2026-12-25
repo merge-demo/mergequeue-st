@@ -12750,7 +12750,7 @@ bookmobiles 2
 botrycymose 2
 baroni 1
 burlesk 3
-bookpress 2
+bookpress 3
 bookracks 2
 blacklegging 2
 benthonic 2
@@ -13281,7 +13281,7 @@ bosthoon 3
 banderillas 2
 bipont 1
 branchstand 2
-barman 2
+barman 3
 bludge 3
 bargello 3
 balawu
