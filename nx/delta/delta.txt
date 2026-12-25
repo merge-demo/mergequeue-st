@@ -1061,7 +1061,7 @@ darnels 1
 dehepatize 2
 destandardize 3
 diplohedral 3
-dishes
+dishes 1
 diacodium 2
 deas 3
 disobliging 2
@@ -7482,7 +7482,7 @@ detur 2
 deturpate 4
 demurity 5
 dopster 1
-downtowner 1
+downtowner 2
 deuced
 dizenment 1
 deuces 3
