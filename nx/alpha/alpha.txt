@@ -11453,7 +11453,7 @@ abody
 amps 3
 assigner
 approximant 1
-adversive 3
+adversive 4
 ampul 1
 admonitory 1
 anhydremia 2
@@ -11686,7 +11686,7 @@ anacrotic 1
 altricial
 anaculture
 aortitis 2
-anacusic 1
+anacusic 2
 accidencies 2
 anadems 2
 autointellectual 1
@@ -14258,7 +14258,7 @@ allomorph 3
 agglutinant 1
 abrahamic 2
 aurite 1
-aeroscopic 2
+aeroscopic 3
 arent 2
 anisaldehyde 2
 arbuscula 2
@@ -14661,7 +14661,7 @@ apatela 1
 antialbumin 3
 assignments 2
 antialcoholic
-akerite
+akerite 1
 antialcoholism 1
 antialcoholist 1
 antialdoxime 2
@@ -19078,7 +19078,7 @@ approvals 3
 archprelatical 5
 armenize 1
 aholt 3
-ambassadors 1
+ambassadors 2
 apishness 2
 arthur 1
 allegoric 2
@@ -19151,7 +19151,7 @@ aspread 1
 agnostically 2
 adonized 2
 apneic 2
-azurmalachite 2
+azurmalachite 3
 angiomatous 3
 anticommunists 4
 allotropize 2
