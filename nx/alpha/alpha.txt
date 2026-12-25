@@ -922,7 +922,7 @@ akroterion 3
 anabong
 audiometric 1
 anaemia 3
-archband
+archband 1
 aures 3
 absyrtus 1
 amylon 1
@@ -3057,7 +3057,7 @@ actinodromous 4
 actinoelectrically 3
 antigenic 3
 aerogeography 1
-axemaster 1
+axemaster 2
 audiviser 3
 actinoelectricity 2
 actinogonidiate
