@@ -1336,7 +1336,7 @@ argentinize 4
 autodrainage 3
 acates
 acatholic 4
-attemptless 1
+attemptless 2
 aromatic 3
 aggregant 1
 aberdonian 1
@@ -11433,7 +11433,7 @@ alupag 3
 autocephaly 3
 absorptance 3
 againward 2
-aiguiere
+aiguiere 1
 amplication 2
 austerer 3
 amplicative 3
