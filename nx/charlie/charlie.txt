@@ -12612,7 +12612,7 @@ chantecler 1
 cercle 2
 cafetiere 2
 chronologizing
-chronomantic
+chronomantic 1
 chronomastix
 chronometer 2
 crom 4
@@ -24950,7 +24950,7 @@ corolliform 1
 cocaigne 2
 caulophyllum 1
 corantoes 1
-centesimi 4
+centesimi 5
 chan 2
 crowbill 1
 capitaling 2
@@ -30221,7 +30221,7 @@ cowberry 2
 cursed 1
 crudity 1
 covibration 1
-crudities 2
+crudities 3
 companions 3
 countryfied 2
 crudle 2
