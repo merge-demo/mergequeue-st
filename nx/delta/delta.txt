@@ -787,7 +787,7 @@ drawn
 devolatilize 3
 dacryocystotomy 2
 diabolisation 4
-discute 8
+discute 9
 delirament 1
 dissections 2
 diapsidan 2
@@ -2360,7 +2360,7 @@ daikon 1
 doctorfish 2
 dechloridation 2
 dendrites 2
-dechlorinate 3
+dechlorinate 4
 dillweed 2
 dysgenesis 4
 dechlorinated
