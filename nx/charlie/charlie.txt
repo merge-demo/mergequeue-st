@@ -23404,7 +23404,7 @@ copasetic 3
 caudex 2
 calami 2
 cyrtostyle
-containership
+containership 1
 comates 1
 containerships 1
 corporalism 2
@@ -25879,7 +25879,7 @@ corruptor 4
 conglutinative 2
 chapper 1
 corruptress 2
-corrupts
+corrupts 1
 corsac 2
 corsacs 1
 connarus 1
@@ -27236,7 +27236,7 @@ countervenom 2
 countervibration 2
 chymiferous 2
 countervote 1
-correlation 3
+correlation 4
 counterwager 2
 cervicaprine 2
 chlorhydrate
