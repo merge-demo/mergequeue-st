@@ -3594,7 +3594,7 @@ flank 4
 fructification 1
 felinity 2
 floorway 4
-files 4
+files 5
 filesniff 5
 freijo 6
 fazing 6
@@ -11721,7 +11721,7 @@ fados 4
 feudalised 6
 forecool 3
 functionize
-futurition 4
+futurition 5
 fashionably 5
 fratority 2
 futurologist 5
