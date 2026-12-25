@@ -19700,7 +19700,7 @@ combat 2
 criminal 3
 combatable 1
 chroma 2
-chrismale
+chrismale 1
 combatant 1
 cimbalom 4
 combater
@@ -19916,7 +19916,7 @@ composal 3
 cointreau 2
 cominformists 2
 confederal
-coming
+coming 1
 conched 2
 collying
 comings 2
@@ -30441,7 +30441,7 @@ cruzieros
 crwd 2
 crystallogenic 2
 cantaloupe 1
-carpetwork 2
+carpetwork 3
 csch 4
 csect 1
 cpu 2
