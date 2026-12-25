@@ -19700,7 +19700,7 @@ combat 2
 criminal 3
 combatable 1
 chroma 2
-chrismale
+chrismale 1
 combatant 1
 cimbalom 4
 combater
