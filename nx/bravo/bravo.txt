@@ -3528,7 +3528,7 @@ bateau 4
 bateleur 1
 brickel 4
 barbered 1
-bovista 1
+bovista 2
 bouchal 3
 bulldoggishly 2
 bogglish 4
@@ -6443,7 +6443,7 @@ barangay 1
 biternate
 bindery 3
 benzothiofuran 4
-burs
+burs 1
 benzothiophene 2
 benzoxyacetic 4
 blanchers 4
