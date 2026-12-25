@@ -1080,7 +1080,7 @@ groundway 1
 gypsums 7
 gegenion 5
 glares 3
-guarding 4
+guarding 5
 graphicness 3
 galactolipin 4
 goularo 4
@@ -2109,7 +2109,7 @@ gentianaceae 3
 goodyism 4
 garth 5
 galeiform 5
-gynocratic 3
+gynocratic 4
 ganglands 5
 guillermo 5
 gazette 3
@@ -3424,7 +3424,7 @@ gubernance 7
 gaveler 1
 geometers 1
 gudgeons 3
-gowl 5
+gowl 6
 globulins 4
 gelatinated 4
 genoa 2
@@ -6421,12 +6421,12 @@ gocart 2
 giddypate 1
 gnathostegite 1
 girnie 7
-goburra 3
+goburra 4
 glucidic 3
 gems 5
 gigartina 2
 gregorian 3
-grandeeship 4
+grandeeship 5
 geneses 8
 gallivanted 3
 gouger 8
@@ -9032,7 +9032,7 @@ graving 6
 gritstone 6
 ghent 4
 gneissose 4
-geog 8
+geog 9
 gobletful 6
 gnathophorous 1
 gnathobase 5
