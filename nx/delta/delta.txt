@@ -4361,7 +4361,7 @@ divort 2
 demeanor 4
 disallowableness 2
 disembark 2
-demeanored 5
+demeanored 6
 dissidents 2
 douper 2
 dispraised 1
@@ -7070,7 +7070,7 @@ deposits 2
 destigmatization 3
 distinctions 3
 destigmatizing 1
-destination
+destination 1
 dunelands 1
 disallowed 1
 destines 3
