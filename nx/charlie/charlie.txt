@@ -5189,7 +5189,7 @@ cashbooks 2
 caesural 3
 cambism
 cornhusks 1
-cravo 2
+cravo 3
 cavendish 3
 continuando
 casher 3
@@ -16106,7 +16106,7 @@ capacities 2
 canuck
 cliffs 1
 creators 3
-counterpull
+counterpull 1
 culturing 2
 calamints 1
 cliffside 1
@@ -18239,7 +18239,7 @@ chartings
 coffeegrower 1
 cantinas 1
 carbonari 3
-coffeegrowing 1
+coffeegrowing 2
 cladothrix 1
 capelets 4
 chemicovital
@@ -21303,7 +21303,7 @@ coterminously 2
 couponed 2
 cardiomalacia 1
 conchae 1
-conchal 2
+conchal 3
 cowfishes 1
 conchate 1
 chemigrapher 2
