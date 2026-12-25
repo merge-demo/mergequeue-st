@@ -3161,7 +3161,7 @@ capelins
 cliffing 1
 capella 1
 coatimondie 3
-closemouth 1
+closemouth 2
 caper 3
 caperbush 2
 capercaillie 1
@@ -8767,7 +8767,7 @@ cottering
 chappal
 countermine
 chappies 3
-collop 2
+collop 3
 chappin 1
 chartlet 2
 competes 2
@@ -18137,7 +18137,7 @@ chincha 2
 counterpunch 1
 chronologist 1
 clothlike
-colpeo
+colpeo 1
 chinbone
 chairless 1
 cruses 1
@@ -23243,7 +23243,7 @@ curtsey
 constructionist 1
 christened
 curmudgeonery 1
-constructive
+constructive 1
 constructively 2
 constructivist 2
 circumstantiable 1
