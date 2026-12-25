@@ -6817,7 +6817,7 @@ cellite 2
 currs 1
 continua 2
 cellmates 5
-cello 2
+cello 3
 chambermaid 1
 celloid 3
 chairmaker 2
@@ -29534,7 +29534,7 @@ criticality 1
 coheir
 criticalness 1
 coendured 2
-centervelic
+centervelic 1
 colophonist
 crabbed 4
 criticaster 2
