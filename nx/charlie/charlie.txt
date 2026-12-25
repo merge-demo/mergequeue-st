@@ -3418,7 +3418,7 @@ capreol 1
 commotional 2
 capreolar 3
 clamper 2
-canonizant 1
+canonizant 2
 capreolary 1
 capreolate 1
 chimericalness
@@ -3715,7 +3715,7 @@ coachable
 carbonadoes 1
 carapidae 2
 cineastes 2
-clawlike
+clawlike 1
 carapine
 canvasback 3
 cucumaria 3
@@ -28528,7 +28528,7 @@ coring 2
 credencive 2
 credenda
 confluently 1
-cassada 1
+cassada 2
 credentialed 4
 countercampaign 1
 croomia 2
