@@ -3485,7 +3485,7 @@ foam 4
 forger 3
 ficins 2
 fordays 6
-floorhead 1
+floorhead 2
 formuliser 4
 forjaskit 3
 forpined 1
@@ -8346,7 +8346,7 @@ faultiness 4
 futilize 3
 fireboat 2
 freestyler 11
-fusspots 5
+fusspots 6
 forepole 2
 foregame 5
 fountaining 2
