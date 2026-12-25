@@ -8491,7 +8491,7 @@ chance 3
 clow
 chemosterilants 3
 chanced
-categorical 3
+categorical 4
 chanceful 2
 cadrans
 chancefulness 2
