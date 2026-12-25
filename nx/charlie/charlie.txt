@@ -8491,7 +8491,7 @@ chance 3
 clow
 chemosterilants 3
 chanced
-categorical 2
+categorical 3
 chanceful 2
 cadrans
 chancefulness 2
@@ -26833,7 +26833,7 @@ counterengagement 1
 corporator
 cambiogenetic
 counterengine
-culm 1
+culm 2
 counterenthusiasm 1
 counterentry 1
 counterequivalent 1
