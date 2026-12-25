@@ -922,7 +922,7 @@ akroterion 3
 anabong
 audiometric 1
 anaemia 3
-archband
+archband 1
 aures 3
 absyrtus 1
 amylon 1
@@ -2513,7 +2513,7 @@ acquiring
 articulata 4
 americana 2
 antonia 2
-adipic
+adipic 1
 acnemia
 adiaphoral 2
 acnes 1
@@ -3057,7 +3057,7 @@ actinodromous 4
 actinoelectrically 3
 antigenic 3
 aerogeography 1
-axemaster 1
+axemaster 2
 audiviser 3
 actinoelectricity 2
 actinogonidiate
@@ -6228,7 +6228,7 @@ androphobia 2
 approvers 2
 attn 2
 arbitrates
-asherahs
+asherahs 1
 ago 2
 alacrities 1
 agoho 1
