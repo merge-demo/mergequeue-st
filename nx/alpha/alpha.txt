@@ -584,7 +584,7 @@ airscrew 2
 acusector 5
 actinulae 3
 apioidal 1
-ashantee
+ashantee 1
 ashlers 1
 adpromissor 1
 aerobioscope 1
@@ -1797,7 +1797,7 @@ accustomizing 2
 anisyl
 adiamorphism 1
 adsorption 2
-afflicted 3
+afflicted 4
 actualist 3
 asker 2
 abuse 2
@@ -6328,7 +6328,7 @@ anatomised 3
 agrapha 1
 agraphia 3
 anuran
-agraphic 3
+agraphic 4
 arcato 3
 antireservationist 2
 aratory 2
@@ -7714,7 +7714,7 @@ asterin 2
 alcoholysis 3
 albatrosses 4
 aguinaldos
-aspirins 1
+aspirins 2
 amygdalopathy 1
 aphorised 1
 amassed 1
@@ -24191,7 +24191,7 @@ assuage 1
 ampalea 1
 angiocholecystitis 1
 allachesthesia 1
-autolater 4
+autolater 5
 advertising
 autolatry 2
 artemia
