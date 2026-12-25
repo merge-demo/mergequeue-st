@@ -5530,7 +5530,7 @@ depauperize 1
 dorsal 3
 depeinct 4
 dwarfing
-dependabilities 1
+dependabilities 2
 dibber 2
 dustfall 1
 draftable 2
@@ -16781,7 +16781,7 @@ draught 2
 distal 2
 draughtboard 2
 daub 3
-draughtier 1
+draughtier 2
 decastylos 1
 decampment 2
 dramshop 4
@@ -16987,7 +16987,7 @@ decimalist 2
 drecks 3
 diaphanotype 3
 demihorse 3
-dullness 1
+dullness 2
 downcurve 4
 dredgeful 5
 disintegrate 2
