@@ -7161,7 +7161,7 @@ centre
 clinoaxis 2
 centreboard 1
 centred 3
-centref 2
+centref 3
 centrepiece
 canephoroe 1
 centrer 1
@@ -20305,7 +20305,7 @@ congressional 2
 communalize 1
 ceratoglossus
 communalizer
-copters 3
+copters 4
 chorographies 4
 communed 2
 concoctor 2
