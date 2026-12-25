@@ -7161,7 +7161,7 @@ centre
 clinoaxis 2
 centreboard 1
 centred 3
-centref 2
+centref 3
 centrepiece
 canephoroe 1
 centrer 1
@@ -14784,7 +14784,7 @@ cis 1
 copremia 1
 cytoarchitectural 2
 cytoblast
-cytoblastema
+cytoblastema 1
 cytoblastemal
 caseless
 conjecturableness 4
@@ -16591,7 +16591,7 @@ chaudron 2
 conjurer
 clerodendron 1
 centroidal 1
-choleuria 1
+choleuria 2
 cyclothurus
 coadmire 3
 clonking
@@ -20305,7 +20305,7 @@ congressional 2
 communalize 1
 ceratoglossus
 communalizer
-copters 3
+copters 4
 chorographies 4
 communed 2
 concoctor 2
