@@ -5793,7 +5793,7 @@ ectropium 4
 engoument 5
 encounter 4
 exanthema 2
-entification 1
+entification 2
 evade 4
 emulatory
 etherizing 6
@@ -6432,7 +6432,7 @@ ensorcellment 4
 ensorrow 2
 emblossom 3
 encumberment 3
-exclude 2
+exclude 3
 endometriosis 3
 embolismus 1
 eurypteroidea 1
@@ -11308,7 +11308,7 @@ elbowboard 2
 evaporating 4
 eviscerating 1
 endoarteritis
-excoriation 8
+excoriation 9
 esophagodynia 1
 eccoproticophoric 3
 excursing 2
