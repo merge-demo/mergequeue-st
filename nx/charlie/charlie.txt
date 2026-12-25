@@ -5456,7 +5456,7 @@ castlewise 1
 castock
 credulous 2
 clepes 3
-castoffs
+castoffs 1
 castoreum
 caftaned 2
 culverwort 2
@@ -7155,7 +7155,7 @@ centranth 1
 centrarchid 1
 centrarchoid 2
 clar 4
-compare 1
+compare 2
 centraxonial 1
 centre
 clinoaxis 2
@@ -24997,7 +24997,7 @@ corblimy 1
 corbovinum 1
 chymosin
 curatives 2
-cleistogenous
+cleistogenous 1
 corbula 1
 celidographer 2
 corchat 3
