@@ -2531,7 +2531,7 @@ bassetite 2
 bottonhook 4
 buckler 1
 barguest 3
-barguests 2
+barguests 3
 buzylene 3
 baria 3
 bedouse 1
@@ -10828,7 +10828,7 @@ blesboks 1
 blessedness 1
 blesser 5
 bowered 1
-blurb 2
+blurb 3
 blastophyllum 1
 befriz 5
 boxtree 4
@@ -15099,7 +15099,7 @@ brehonship
 blinked 2
 bytownite 5
 butterflies 2
-blindism 2
+blindism 3
 baldricks 2
 brushmaker
 bischofite 3
@@ -17774,7 +17774,7 @@ blepharoconjunctivitis
 buzzle
 burrgrailer 2
 basementless 2
-base 2
+base 3
 braiders 3
 burrhead 3
 burrheaded 2
