@@ -3,7 +3,7 @@ acanthurus
 aerobacteriologically 2
 aa 1
 antichretic
-aahs 2
+aahs 3
 allhallowtide 2
 adagy 1
 ampullae 1
@@ -332,7 +332,7 @@ acidifiers 2
 antiminsia 2
 abed 3
 acclimatizes 1
-anthophyte 1
+anthophyte 2
 anguis 2
 avar
 appeals 2
@@ -5637,7 +5637,7 @@ aftertask 1
 achromatium 3
 afterthought 1
 afterthoughts 2
-afterthrift
+afterthrift 1
 apastron 3
 armil 1
 anchoritically 2
@@ -6462,7 +6462,7 @@ agrostologic 1
 antiresonance 2
 amorado 1
 attempering 2
-antefixa 1
+antefixa 2
 agrotype 2
 aurochloride 3
 anthotaxy 1
@@ -10621,7 +10621,7 @@ anophele 2
 amygdalin 2
 alterocentric 3
 antepenuit
-antiderivative 4
+antiderivative 5
 anachromasis 4
 amygdalinic
 amygdaloid
@@ -17886,7 +17886,7 @@ apprenticing 4
 appressed 1
 autogamous 2
 ambuscader 1
-achilleas 4
+achilleas 5
 anakrousis 3
 acceptor 2
 appressoria

@@ -2223,7 +2223,7 @@ bestove 3
 bromocyanid 1
 backflash 1
 briscola 5
-blimpishness
+blimpishness 1
 bararite 3
 barathea 1
 barbellate
@@ -4598,7 +4598,7 @@ bylina 2
 banters 2
 bilker 1
 baloskionaceae 4
-ballbuster 4
+ballbuster 5
 bedazzles 1
 bedazzlingly 5
 beckon 1
@@ -6724,7 +6724,7 @@ bernacle 2
 bernardina 3
 benignant 4
 blackstick 2
-bonneter 2
+bonneter 3
 bondman 1
 becripple 1
 bernice 2
@@ -13602,7 +13602,7 @@ boulangism 3
 bouldered 3
 bevatrons 2
 byssi 2
-boulderhead 4
+boulderhead 5
 bandanna 3
 bilskirnir 2
 brairo 5
