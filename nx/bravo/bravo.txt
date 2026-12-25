@@ -6777,7 +6777,7 @@ buhls 1
 barytosulphate 2
 badian 3
 bookery 2
-bersagliere 1
+bersagliere 2
 brittles 2
 bin 1
 boeotia 3
@@ -9292,7 +9292,7 @@ byee 1
 bobolink 2
 biplanes 1
 beclogging 3
-bullterrier
+bullterrier 1
 bonavist 5
 butler
 becafico
