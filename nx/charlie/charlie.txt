@@ -16106,7 +16106,7 @@ capacities 2
 canuck
 cliffs 1
 creators 3
-counterpull
+counterpull 1
 culturing 2
 calamints 1
 cliffside 1
@@ -17916,7 +17916,7 @@ chemotactically
 cowweed
 chogak
 coediting 2
-coeditors
+coeditors 1
 cocoanuts 3
 coedits
 coeducationalism
@@ -18239,7 +18239,7 @@ chartings
 coffeegrower 1
 cantinas 1
 carbonari 3
-coffeegrowing 1
+coffeegrowing 2
 cladothrix 1
 capelets 4
 chemicovital
@@ -29931,7 +29931,7 @@ crossleted
 coelenterata 1
 carcase 3
 cuculidae 2
-crosslight 3
+crosslight 4
 crosslike 2
 carbosilicate 3
 crossline 3
@@ -30197,7 +30197,7 @@ chondroglossus 4
 cyanemia 3
 craftily 2
 cryptocleidus 1
-cruciformity 2
+cruciformity 3
 cruciformly 2
 crucily 1
 cruck 1
