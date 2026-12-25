@@ -5530,7 +5530,7 @@ depauperize 1
 dorsal 3
 depeinct 4
 dwarfing
-dependabilities 1
+dependabilities 2
 dibber 2
 dustfall 1
 draftable 2
@@ -12044,7 +12044,7 @@ dehisces 4
 discoplacentalia 1
 disenthrone 2
 denizened 2
-demerits 3
+demerits 4
 disentitled 3
 didelphine 1
 doughmen 4
@@ -13458,7 +13458,7 @@ defamous 2
 diphyesis 2
 darnix
 disrespect 2
-differentia
+differentia 1
 disrespectable 2
 disrespecter 2
 disrespective 2
@@ -16987,7 +16987,7 @@ decimalist 2
 drecks 3
 diaphanotype 3
 demihorse 3
-dullness 1
+dullness 2
 downcurve 4
 dredgeful 5
 disintegrate 2
