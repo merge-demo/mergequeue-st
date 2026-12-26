@@ -4017,7 +4017,7 @@ carcinogenesis
 carcinoid 1
 compartmental 1
 crystalloluminescence
-carcinolysin
+carcinolysin 1
 cycadiform 2
 carcinological
 carbocyclic
@@ -6618,7 +6618,7 @@ checkmated 2
 crewellery 2
 checkweigher 2
 cacafugo
-cecidomyiidae 2
+cecidomyiidae 3
 currieries 1
 cecilite
 contempt 2
@@ -25081,7 +25081,7 @@ cloves
 corecipient 3
 corectome 2
 cracovienne
-cardiomotility 4
+cardiomotility 5
 corectomy
 coredeemer 1
 coredeems 3
