@@ -1644,7 +1644,7 @@ grates 2
 gif 6
 gastrodermal 2
 gastrodermis
-gulfweed 4
+gulfweed 5
 galeopithecus
 glycin 3
 globed 3
@@ -5048,7 +5048,7 @@ glycan 3
 guilders 7
 gravery 1
 glassmaking 5
-gunfought 1
+gunfought 2
 glyc 6
 gallberries 1
 grav
