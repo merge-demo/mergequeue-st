@@ -1155,7 +1155,7 @@ educatability 3
 earlaps 2
 eident 2
 enwisen 1
-educatable 3
+educatable 4
 educatedness 5
 electrolyzable 2
 eudiometric 1
@@ -4976,7 +4976,7 @@ emplace 2
 elaeomargaric 2
 enrolled 2
 econometer 4
-eyr
+eyr 1
 entreasure 1
 encaenia 3
 evens 7
@@ -6626,7 +6626,7 @@ epibatus 2
 extraduction 1
 enthalpies 3
 excusers 3
-enarthrodial 3
+enarthrodial 4
 enterorrhagia 1
 enterorrhaphy 2
 enhalo 4
@@ -9605,7 +9605,7 @@ ethanethial 4
 esurine 2
 enlarging 6
 espadon 3
-effervescible 7
+effervescible 8
 ewer 1
 endoblast 4
 encense 2
