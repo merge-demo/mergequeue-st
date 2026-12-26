@@ -884,7 +884,7 @@ bunters 2
 begoniaceae 3
 bauxites 4
 bicolour 4
-bagful
+bagful 1
 baggagemaster 1
 bedamning 2
 brachydome 1
@@ -4257,7 +4257,7 @@ bishopbird 1
 breadths 2
 banff 4
 beautiful 2
-blowball 4
+blowball 5
 bhajan
 bonum 2
 bellhanging 3
@@ -17693,7 +17693,7 @@ biotically
 blastema 3
 bidiurnal
 blarney 3
-brachioganoid
+brachioganoid 1
 basker 2
 banbury 1
 behove 1
