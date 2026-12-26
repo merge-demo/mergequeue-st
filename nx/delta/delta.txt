@@ -15999,7 +15999,7 @@ doub 1
 downsize 3
 decrepitude 2
 direct 4
-double
+double 1
 dotter 3
 detrimentality 1
 doubleheartedness 3
