@@ -1335,7 +1335,7 @@ flaggish 7
 foretoken 4
 fatigue 5
 fossicks 3
-fatiguesome 5
+fatiguesome 6
 fragmenting 1
 fishbones 2
 frundel 5
@@ -4634,7 +4634,7 @@ fullnesses 4
 fanging 6
 frigidities 6
 formulations 2
-fluctuate 5
+fluctuate 6
 fossane 1
 fizelyite 10
 fitzroya 2
