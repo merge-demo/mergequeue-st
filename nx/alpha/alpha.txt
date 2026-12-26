@@ -10536,7 +10536,7 @@ anneal 4
 arret 1
 amidism 2
 aboon 2
-ambitendency 1
+ambitendency 2
 acridid 3
 armenians 5
 astronautically 3
@@ -11751,7 +11751,7 @@ alban 1
 amigo
 anagap 1
 amos
-aerotechnics
+aerotechnics 1
 avoure 1
 appraisal 3
 anagyrine 2
@@ -24705,7 +24705,7 @@ antiracial 1
 avgas 1
 aerobiotic
 arcadia
-amusedly
+amusedly 1
 acalephe 2
 averruncator 3
 arteriasis 1
