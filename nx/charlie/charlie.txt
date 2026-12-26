@@ -17339,7 +17339,7 @@ coassist 2
 coassistant 3
 culpas 3
 cupola 1
-coassume
+coassume 1
 crystallic 2
 coassuming 1
 chrysolite
