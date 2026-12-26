@@ -10077,7 +10077,7 @@ dodipole
 dirls 2
 dogfight 3
 dilatable 2
-dynamomorphic
+dynamomorphic 1
 dislustring 1
 dynamophone 2
 decentralised 1
