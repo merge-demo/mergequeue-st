@@ -5259,7 +5259,7 @@ bastes 7
 bothsided
 begazing 1
 bimasty 1
-borderer 2
+borderer 3
 bedabbling 4
 begem 2
 bridesmaiding 4
@@ -13211,7 +13211,7 @@ bose 3
 boselaphus 1
 bruskness 3
 bannockburn 1
-blaoners 2
+blaoners 3
 blackboy 3
 boshbok 3
 breadthless 3
@@ -17901,7 +17901,7 @@ brimstony 1
 boopis 1
 busher 2
 bernoo 1
-bushfighting 6
+bushfighting 7
 bushfires 2
 backslider 1
 blamed
