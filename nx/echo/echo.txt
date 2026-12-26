@@ -4951,7 +4951,7 @@ ergmeter 2
 executional 1
 escalop 7
 encapsule 1
-enfoncee
+enfoncee 1
 erogeneity 2
 epithelioblastoma 1
 endogastric
@@ -6495,7 +6495,7 @@ ephyra 1
 exactly 4
 extratension 3
 entail 2
-entomophthora 4
+entomophthora 5
 exponentials 3
 endurant 5
 ended 6
@@ -10008,7 +10008,7 @@ electrode 3
 eurhythmical
 encollar 2
 evanishing
-electrodiagnostically 3
+electrodiagnostically 4
 extrorsal 6
 electrodiagnostic 1
 expellable 5
