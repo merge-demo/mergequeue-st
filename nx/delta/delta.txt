@@ -4660,7 +4660,7 @@ dropkicker 3
 decking 2
 declaration 2
 dewaxed 3
-drifting 3
+drifting 4
 disheveling 4
 ducklar 1
 demivambrace 2
@@ -18308,7 +18308,7 @@ dentalised 2
 duckboards 4
 diseuse 3
 demonian 5
-dunkled
+dunkled 1
 discipline 3
 discalceate 3
 diacoca
