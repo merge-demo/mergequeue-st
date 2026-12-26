@@ -157,7 +157,7 @@ cables 1
 changeabout 2
 cablese 2
 cablet 1
-cabling
+cabling 1
 contentiousness 3
 campmaster 1
 copellidine 2
@@ -1158,7 +1158,7 @@ calcsinter 1
 chinnam 1
 cranioclasis 2
 calcspars 1
-crunches 3
+crunches 4
 calculability 2
 coudee
 counterrampant
@@ -19771,7 +19771,7 @@ comburent 1
 comburgess 2
 cochleitis 1
 capturer
-corotation 2
+corotation 3
 caesiums
 chromatism
 copolymers 4
