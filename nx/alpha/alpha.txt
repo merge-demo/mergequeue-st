@@ -1285,7 +1285,7 @@ awaiters
 acarines 1
 achromasia
 alacritous
-anucleate 1
+anucleate 2
 acontias 1
 arteriodiastasis 2
 acarocecidium 5
@@ -2143,7 +2143,7 @@ acquests 1
 athodyds 1
 achievable 1
 anaplastic 2
-anviling
+anviling 1
 antecedents 1
 ardor
 amiral 3
@@ -5949,7 +5949,7 @@ agamobium 2
 agglutinize 1
 anathematization 1
 alibamu 7
-agglutinogen 2
+agglutinogen 3
 agglutinoscope 2
 acclaiming 2
 archibenthal 1
@@ -23975,7 +23975,7 @@ archipelagos
 autoboating 1
 autognosis
 autobuses 2
-autobusses
+autobusses 1
 ariettes 5
 autocall 1
 antilogarithms 1
