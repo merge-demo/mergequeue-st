@@ -6671,7 +6671,7 @@ fumigatory 1
 fica 2
 ferbams 3
 finewed 1
-faence 4
+faence 5
 fofarraw 2
 falderol 4
 fungicide 5
@@ -10135,7 +10135,7 @@ functions 9
 fishpound 4
 fritz 1
 furnisher
-foozling 6
+foozling 7
 fremontia 3
 felts 3
 fenian 5
@@ -10931,7 +10931,7 @@ flivver 3
 fletched 3
 fullmouthed 5
 florist 3
-firesafeness 4
+firesafeness 5
 flirtations 1
 finagler 4
 fulgoroidea 4
