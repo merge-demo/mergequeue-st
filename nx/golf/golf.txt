@@ -3780,7 +3780,7 @@ gryphons 2
 greave 3
 gawkishness 2
 gameball 3
-gantlets 5
+gantlets 6
 gastroenterotomy 6
 giver 6
 ground 8
@@ -9105,7 +9105,7 @@ giraffa 3
 garishness 7
 gherkin 8
 gentlehood 5
-grinch 3
+grinch 4
 goldwork 2
 geoid 2
 governableness 3
