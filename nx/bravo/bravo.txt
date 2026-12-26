@@ -437,7 +437,7 @@ backscattered 2
 backscattering 3
 bandobust 5
 borecole
-backscraper 1
+backscraper 2
 backset 1
 basename 3
 bernie 2
@@ -1930,7 +1930,7 @@ bandmaster 4
 brainsickly 4
 bando 3
 besieger 4
-bodiced 4
+bodiced 5
 bareheaded 1
 bubonalgia 1
 bandanas 3
@@ -6241,7 +6241,7 @@ bootlace
 bearleap 4
 bookism 1
 bissextus
-battalions 2
+battalions 3
 biuret 1
 bosporus 3
 blastogenesis 3
@@ -12711,7 +12711,7 @@ baldachini 4
 backhander 3
 bushmaster
 bibulously 3
-blastophthoric 3
+blastophthoric 4
 bowet 3
 booker 3
 boatkeeper 4
