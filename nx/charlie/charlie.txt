@@ -7352,7 +7352,7 @@ catlin 3
 cleansing 1
 cephalomere 4
 cyclostylar 1
-cephalometric
+cephalometric 1
 cephalonasal 2
 cephalopathy 1
 cephalopharyngeal 1
@@ -24515,7 +24515,7 @@ cupfuls 3
 clr 2
 circovarian 2
 composition 4
-copaivic 1
+copaivic 2
 copaliferous 3
 copalite 1
 copalm 3
