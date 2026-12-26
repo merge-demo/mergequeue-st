@@ -17339,7 +17339,7 @@ coassist 2
 coassistant 3
 culpas 3
 cupola 1
-coassume
+coassume 1
 crystallic 2
 coassuming 1
 chrysolite
@@ -23049,7 +23049,7 @@ consonance
 consonancy 2
 consonant 2
 consonantal
-consonantalize 2
+consonantalize 3
 consonantic 2
 consonantised 1
 contemplature 3
@@ -31601,7 +31601,7 @@ cornett 3
 cheet 1
 cobbled 1
 chaton 1
-curvation 2
+curvation 3
 cozy 1
 crosstail 2
 clingstone 2
