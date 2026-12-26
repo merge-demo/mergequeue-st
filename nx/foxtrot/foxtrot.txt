@@ -5296,7 +5296,7 @@ fleshlily 1
 foreinstruct 1
 farmsteads 3
 frightless 2
-fogbound
+fogbound 1
 flukes 3
 fluoridize 6
 fretters 3
@@ -10837,7 +10837,7 @@ ferntickled 6
 fluxure 3
 feff 2
 fallers 2
-fibrohemorrhagic 4
+fibrohemorrhagic 5
 foretopmast 3
 farcify 2
 freethinker 2
