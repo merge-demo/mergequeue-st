@@ -157,7 +157,7 @@ cables 1
 changeabout 2
 cablese 2
 cablet 1
-cabling
+cabling 1
 contentiousness 3
 campmaster 1
 copellidine 2
@@ -18036,7 +18036,7 @@ coenacle 3
 capsidal 2
 collyriums
 curiet 3
-chelaship
+chelaship 1
 cryptorchidism 2
 coenacted
 compromitting 1
@@ -19771,7 +19771,7 @@ comburent 1
 comburgess 2
 cochleitis 1
 capturer
-corotation 2
+corotation 3
 caesiums
 chromatism
 copolymers 4
