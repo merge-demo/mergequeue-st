@@ -289,7 +289,7 @@ backbar 4
 bedright 3
 begrutch 3
 biolith 2
-booter 2
+booter 3
 benzacridine 1
 backslided 5
 backberend 4
@@ -4060,7 +4060,7 @@ beeware 3
 bivalvous 1
 beamhouse 2
 bibliophobe
-backbreaker
+backbreaker 1
 benignancy 1
 bakuba 6
 bedolt 2
@@ -7189,7 +7189,7 @@ brannigan 1
 bellbirds 5
 baseliner 1
 bestiality 5
-bestialized 4
+bestialized 5
 ballasted 4
 backtrackers 2
 boxinesses
@@ -16075,7 +16075,7 @@ bielby 4
 bilboa
 borrelomycetaceae 4
 browpost 2
-bodo
+bodo 1
 basnet 4
 bauge 5
 blepharospath 2
