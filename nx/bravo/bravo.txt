@@ -3944,7 +3944,7 @@ buttonholes 7
 butternose 3
 bdellium
 balarao 1
-bdelliums 4
+bdelliums 5
 brownist 3
 bdelloid 3
 bdellometer 2
@@ -4415,7 +4415,7 @@ bouquiniste 2
 bickers 6
 bulky 5
 bushwhacker
-bathyseism 1
+bathyseism 2
 beclaw 2
 besieged 1
 balm 4
@@ -8326,7 +8326,7 @@ bakepan 3
 barbarous
 boastingly 2
 brahmani 1
-bonaght 3
+bonaght 4
 biliate 5
 biggy 1
 biggie 1
@@ -13529,7 +13529,7 @@ bijouterie 1
 briquette 2
 bouch 2
 beatae 2
-blacksmith 2
+blacksmith 3
 blesmol 1
 belime 1
 baccae 3
