@@ -4055,7 +4055,7 @@ acronymize 2
 advect 2
 aphaeresis 1
 admerveylle
-allocate 1
+allocate 2
 anhydrously
 apopemptic
 apokatastasis
@@ -24371,7 +24371,7 @@ arises 1
 autorotation 5
 ariocarpus 2
 atopen 3
-amylene
+amylene 1
 autoroute 1
 autorrhaphy 3
 anisocoria 2
