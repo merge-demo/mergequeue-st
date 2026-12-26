@@ -6273,7 +6273,7 @@ festers 4
 fluidized
 ferroconcrete 10
 firers 4
-fussock 5
+fussock 6
 flared 4
 fissiparation
 fortissimos 3
@@ -9922,7 +9922,7 @@ feedable 2
 fogeys 4
 forepointer 4
 flapdragon 5
-feridgi 9
+feridgi 10
 forefelt 3
 feterita 5
 fluviomarine 6
