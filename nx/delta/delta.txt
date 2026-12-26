@@ -681,7 +681,7 @@ depermed 6
 dampness 2
 dextrosuria 2
 diacetylene 3
-deans 3
+deans 4
 despairs 1
 dampproofing 4
 dyspepsy 2
@@ -6432,7 +6432,7 @@ drugshop 2
 danseusse 3
 desagrement
 demitone 3
-deplumation 3
+deplumation 4
 dictatrix
 deodara
 digitization 1
@@ -16170,7 +16170,7 @@ drinkery 1
 dowager 3
 dits 2
 demospongiae 4
-dinnerware
+dinnerware 1
 dispersions 4
 dertra 4
 degas 3
