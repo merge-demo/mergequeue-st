@@ -6399,7 +6399,7 @@ discriminatory 6
 decree 1
 decenter 3
 disencumbered
-depurge 1
+depurge 2
 denizening 2
 dismemberments 4
 debellation 2
@@ -12222,7 +12222,7 @@ disposed
 dysgenical 3
 dsect 1
 dimication 2
-dobermans
+dobermans 1
 disglut
 dysgonic 2
 dehortation 4
