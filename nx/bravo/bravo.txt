@@ -4719,7 +4719,7 @@ bedkey 2
 bandpass 2
 braved 2
 braze 2
-blype 1
+blype 2
 bootlegger 2
 bedlamised
 bottlers
@@ -6913,7 +6913,7 @@ betta 3
 bumbelo 1
 becoward 2
 bargoose 1
-bodhisattwa
+bodhisattwa 1
 badder 2
 bismuths 2
 bagheli 2
@@ -11935,7 +11935,7 @@ barographs 3
 betutor 2
 bimeby 2
 bourns 1
-bailiff 2
+bailiff 3
 bogart 2
 boosies 1
 bogbeans 1
@@ -17870,7 +17870,7 @@ blowfly
 bush 3
 bloviate 2
 bushbody 2
-blotchier 3
+blotchier 4
 belowground 1
 buntal 2
 bushbucks
