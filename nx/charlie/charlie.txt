@@ -2081,7 +2081,7 @@ combats 2
 chandlery 1
 collapsar 1
 camoufleur 1
-chests 1
+chests 2
 cosherer 1
 camp 2
 campagi
@@ -16707,7 +16707,7 @@ catechismal 1
 clothespins
 centroplasm 1
 clothespresses 4
-cire 4
+cire 5
 clothiers 2
 clothings 2
 catharpin
