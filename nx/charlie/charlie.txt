@@ -1953,7 +1953,7 @@ constant
 crowdweed 1
 camelopardus
 cloghad 2
-counterflashing
+counterflashing 1
 camelry
 camelus 1
 castalia
@@ -10873,7 +10873,7 @@ cometic 1
 chloralose 1
 canzoni 2
 chippie 1
-chippier 2
+chippier 3
 chippies 1
 collyba
 choledocholithiasis 2
