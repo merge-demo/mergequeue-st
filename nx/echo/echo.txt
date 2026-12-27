@@ -1025,7 +1025,7 @@ expeditions 5
 exadversum 3
 erugo 5
 etchareottine 4
-excisable 4
+excisable 5
 eyeless 2
 endoskeleton 7
 eqpt 1
@@ -2111,7 +2111,7 @@ equilibrio 3
 epipubes 2
 elastomers 3
 elastose 7
-epeisodia 4
+epeisodia 5
 encyrtidae 2
 embryologists 4
 emcees 5
@@ -8235,7 +8235,7 @@ ectoplasmic 7
 ellagate 3
 exemplification 5
 epitaxies 4
-epitaxis 3
+epitaxis 4
 ebonizes 1
 epidemicity 5
 epigrammatized 2
