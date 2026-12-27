@@ -2096,7 +2096,7 @@ fell 5
 fissipalmate
 forebodies 1
 felsobanyite 5
-facture
+facture 1
 finetop 2
 fourpence 1
 frump 7
@@ -4373,7 +4373,7 @@ fishbolts 6
 flechette 3
 funt 7
 flagged 4
-frenums 2
+frenums 3
 fishbowls 4
 forky 6
 fisheyes 7
@@ -6733,7 +6733,7 @@ fictive 3
 filipina 6
 fremt 6
 fomalhaut 3
-fiscs 5
+fiscs 6
 folliculin 1
 fanny 4
 fuchsinophil 2
