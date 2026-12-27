@@ -1803,7 +1803,7 @@ debark 2
 detaining 5
 dropseed 4
 drawknife 2
-debarking 4
+debarking 5
 digamist 3
 dishpanful 2
 discede 5
@@ -5163,7 +5163,7 @@ devoid 1
 denitrifier 1
 denizenation 1
 diquats
-deflectionization 1
+deflectionization 2
 drumbler 2
 denizenship 4
 dellenite 2
@@ -13845,7 +13845,7 @@ daytide 6
 dysphemia 1
 delectation 3
 driftier 3
-diodia 1
+diodia 2
 distasteful 1
 disappointment 1
 dirties 1
