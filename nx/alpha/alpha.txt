@@ -1762,7 +1762,7 @@ accusatives 1
 arr 1
 avidly 2
 auricomous 3
-anglicanum 2
+anglicanum 3
 antediluvian 2
 adjutage 3
 aporia 2
@@ -2710,7 +2710,7 @@ amiloun 2
 aethalia 3
 assignor 3
 acrasias 3
-aking 4
+aking 5
 acrawl 1
 amygdalic 1
 amount 2
@@ -16400,7 +16400,7 @@ anguidae 2
 adamancy 2
 antizoea 1
 ascidiia 3
-apathetical
+apathetical 1
 alkalinisation 3
 antler
 adherescence 1
