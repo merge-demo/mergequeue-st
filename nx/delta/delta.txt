@@ -431,7 +431,7 @@ daunder 2
 dayrooms 2
 dorsad 1
 dhourra 3
-discoursers 1
+discoursers 2
 dairous
 dais 4
 defog 4
@@ -2628,7 +2628,7 @@ decolouration 4
 daedalean 5
 denunciated 1
 dogmatism 2
-dryasdust 1
+dryasdust 2
 dumpcarts 1
 decreers 1
 decolours 2
@@ -5922,7 +5922,7 @@ depeculate 2
 deadeningly 1
 deprogrammings 4
 deprograms 1
-dropforged 2
+dropforged 3
 deprome 2
 demisphere 5
 disaffectedly 5
