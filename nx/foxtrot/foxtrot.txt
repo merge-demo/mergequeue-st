@@ -1801,7 +1801,7 @@ fallage 3
 freeboard 4
 fores 3
 ferninst 6
-forbesite 1
+forbesite 2
 folkmots 7
 flak 7
 forkmen 4
@@ -1898,7 +1898,7 @@ fraidycat 2
 flybrush 5
 fingerflower 2
 fumbling 9
-fustilarian 4
+fustilarian 5
 frouze 5
 flyings 1
 foism 4
@@ -5485,7 +5485,7 @@ foxer 6
 frillers 6
 fallation 5
 forweep 4
-fittable 3
+fittable 4
 fidelities 4
 feus 3
 floater 2
@@ -11705,7 +11705,7 @@ flugelhorn 2
 fasciola 3
 fernsick
 frameless 4
-flaw 3
+flaw 4
 fanfish 6
 foremasthand 2
 fiancailles 2
