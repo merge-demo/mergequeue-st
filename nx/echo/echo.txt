@@ -4300,7 +4300,7 @@ entoproct 5
 eloquence 4
 exclaustration 2
 enamelist 3
-enamelless
+enamelless 1
 emit 3
 enami 3
 enamorado 3
@@ -12031,7 +12031,7 @@ essentials 5
 eigenspace 5
 electrostrictive 6
 embolus 4
-equilibrize 1
+equilibrize 2
 electioneerer 4
 enthusiasts 3
 ectromelian 1
