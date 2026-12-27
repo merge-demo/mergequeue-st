@@ -1156,7 +1156,7 @@ calcography
 culturology 1
 calcsinter 1
 chinnam 1
-cranioclasis 2
+cranioclasis 3
 calcspars 1
 crunches 4
 calculability 2
@@ -1953,7 +1953,7 @@ constant
 crowdweed 1
 camelopardus
 cloghad 2
-counterflashing
+counterflashing 1
 camelry
 camelus 1
 castalia
@@ -3408,7 +3408,7 @@ coagencies 1
 capple 2
 chook 3
 cappuccino 2
-chandu 1
+chandu 2
 credos 2
 crackiness 1
 caprate 1
@@ -4297,7 +4297,7 @@ cottages 2
 carfare 1
 carfares 1
 carfloat 2
-conservatoire 2
+conservatoire 3
 crenic 2
 coater 1
 carfuffle 1
@@ -9860,7 +9860,7 @@ colligated 1
 chastizer 3
 curiological
 chemokinetic 2
-chemolysis 2
+chemolysis 3
 cicero 1
 chemolyze 1
 correspondentially 2
@@ -10873,7 +10873,7 @@ cometic 1
 chloralose 1
 canzoni 2
 chippie 1
-chippier 2
+chippier 3
 chippies 1
 collyba
 choledocholithiasis 2
