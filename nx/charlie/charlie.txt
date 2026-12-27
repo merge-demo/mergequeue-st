@@ -4197,7 +4197,7 @@ cardiorenal 1
 cardiorespiratory 1
 cardiorrhaphy 2
 cardiorrheuma 2
-celts 2
+celts 3
 cardiosphygmogram 1
 citternhead
 cardiotrophotherapy 2
@@ -5258,7 +5258,7 @@ cultist
 custodiam 1
 crwth 1
 champacs 2
-cassan 2
+cassan 3
 cyans
 chefdom 1
 consecute 2
@@ -25533,7 +25533,7 @@ coromell 2
 chronoscopv 2
 coronach 2
 coronachs 1
-coronadite 3
+coronadite 4
 coronados 3
 crepidomata
 craniometer
