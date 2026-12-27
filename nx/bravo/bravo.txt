@@ -1429,7 +1429,7 @@ balefires 1
 bewreak 3
 barmbrack 5
 baleys 3
-baleise 3
+baleise 4
 bougainvillaea 1
 beslave 1
 biporose 2
@@ -3044,7 +3044,7 @@ beckons 3
 brimmers 6
 brushpopper
 beachhead 2
-bartonella 3
+bartonella 4
 backswordsman 4
 blepharedema 2
 bubba 3
@@ -11919,7 +11919,7 @@ boffs 3
 bondholding 3
 bankmen 1
 browner 2
-bilio
+bilio 1
 bellowers 1
 betutored 5
 bewrought 3
