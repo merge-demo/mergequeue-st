@@ -3433,7 +3433,7 @@ glasgow 3
 gallophobia 5
 gourdlike 7
 gallous 1
-gentling 5
+gentling 6
 griefful 1
 gip 9
 glathsheim 4
@@ -3583,7 +3583,7 @@ gedder 6
 gossipy 4
 gro 3
 gastroenterological 1
-gluconeogenic 2
+gluconeogenic 3
 goldest 2
 gauntleted 2
 gridirons 6
@@ -6069,7 +6069,7 @@ gibbled 3
 grugrus 5
 grisset 1
 gruel 3
-grume 1
+grume 2
 gramineous 4
 gneiss 5
 goosebeak 8
@@ -7062,7 +7062,7 @@ gelidity 4
 ganglioneure 2
 goosegog 2
 guignardia 3
-goyle 1
+goyle 2
 geoprumnon 5
 gynandrarchy 6
 gunnage 3
@@ -10223,7 +10223,7 @@ gastroptosis 4
 grape 5
 gossypin 5
 grindle 8
-graminivore 3
+graminivore 4
 glycogenase 8
 generating 6
 guimbard 7
