@@ -2828,7 +2828,7 @@ begalled 1
 bulkiest 3
 baudery 1
 beclap 3
-barothermograph
+barothermograph 1
 bowelling 4
 barotrauma 1
 bulgurs 2
@@ -4563,7 +4563,7 @@ bedaggle 1
 breeding 1
 berrybush 3
 beday 5
-babul 2
+babul 3
 biddable 2
 baldrib 1
 bedamned 1
@@ -7257,7 +7257,7 @@ balti
 beguard 1
 beta 4
 broombush 3
-bedraggle 1
+bedraggle 2
 biogeographic 2
 betacismus
 betag 1
@@ -10789,7 +10789,7 @@ brewster
 bradford
 bitstalk 1
 blepharocarcinoma 5
-balinger
+balinger 1
 bayish 1
 bestripe 1
 batyphone 2
@@ -14842,7 +14842,7 @@ becall
 bobization 4
 breached 4
 breacher 1
-beanfeaster 2
+beanfeaster 3
 breachers 1
 belonite
 bedim 3
@@ -15324,7 +15324,7 @@ birdwitted 3
 bridewort 2
 bridge 2
 basiliscan 2
-bighorn 4
+bighorn 5
 budtime 1
 bridgebuilder 3
 bridgehead 1
@@ -15427,7 +15427,7 @@ brevete 1
 barghests 1
 biotelemetry 1
 bowsed 3
-basicytoparaplastin 5
+basicytoparaplastin 6
 blackfish 3
 bombe 1
 baronetcy 1
