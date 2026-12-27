@@ -6820,7 +6820,7 @@ adsorptiveness 3
 aggro 1
 aircraftsmen 2
 aircraftswoman 2
-amytal 1
+amytal 2
 aircraftwoman 2
 aggrandizer
 anthrapyridine
@@ -24775,7 +24775,7 @@ alternators
 aviculturist 5
 antistrike 2
 avidin
-abacot 1
+abacot 2
 angioasthenia 1
 aymara 2
 aortography 1
