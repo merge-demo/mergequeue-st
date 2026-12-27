@@ -2913,7 +2913,7 @@ barrelage 1
 barreled 2
 barreleyes 1
 barrelet 1
-bookend
+bookend 1
 batuque 2
 benefitted 3
 bodysuits 3
@@ -12067,7 +12067,7 @@ brunonism 2
 boils
 boyo 3
 blizzardy 5
-battiest 3
+battiest 4
 boiserie 2
 boyship 4
 boisterous 1
@@ -16471,9 +16471,9 @@ brevetting
 brumal 3
 bises 2
 bronchopathy 2
-borneo 3
+borneo 4
 byrling 3
-brashier 1
+brashier 2
 brushwood 3
 brushwork 1
 burdock 3
