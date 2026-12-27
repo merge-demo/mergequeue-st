@@ -3209,7 +3209,7 @@ benzins 2
 balancers 7
 booklores 1
 bromids
-byland 2
+byland 3
 bhaga 1
 blastozooid 2
 bromelia 3
@@ -3751,7 +3751,7 @@ brigantes 1
 battlestead 1
 battlewagon 2
 bronchiectasis 2
-bibliothque
+bibliothque 1
 botryotherapy 4
 backhauls 4
 battologise 4
@@ -5028,7 +5028,7 @@ byliners 2
 befriend 2
 beglic 2
 bloodletting
-bimodal 4
+bimodal 5
 bicaudate 2
 baruria 1
 branchiform 2
@@ -6918,7 +6918,7 @@ badder 2
 bismuths 2
 bagheli 2
 brott 2
-bilihumin 4
+bilihumin 5
 begohm 2
 bornean 3
 bagoong
@@ -7976,7 +7976,7 @@ bicarburetted 2
 binucleated 2
 beanbag 1
 bristles 3
-baphia 4
+baphia 5
 birthdays 2
 bicched 4
 bribegiving 2
@@ -12859,7 +12859,7 @@ boomtown 2
 biestings 1
 boardbill 5
 boppers 4
-beefcake 2
+beefcake 3
 boomtowns 1
 barracuda
 boon
