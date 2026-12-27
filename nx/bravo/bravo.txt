@@ -4719,7 +4719,7 @@ bedkey 2
 bandpass 2
 braved 2
 braze 2
-blype 1
+blype 2
 bootlegger 2
 bedlamised
 bottlers
@@ -17141,7 +17141,7 @@ basophilous 3
 barbera 1
 biethnic 1
 brab 3
-baselike 4
+baselike 5
 bullier 3
 boreades 1
 borane 5
@@ -17870,7 +17870,7 @@ blowfly
 bush 3
 bloviate 2
 bushbody 2
-blotchier 3
+blotchier 4
 belowground 1
 buntal 2
 bushbucks
