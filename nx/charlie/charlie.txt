@@ -15525,7 +15525,7 @@ cestoidea 2
 classable 1
 coplanarity
 classbook 3
-conquinine 1
+conquinine 2
 classed 1
 cyclicism 2
 classers
@@ -19139,7 +19139,7 @@ crystallographer 3
 cauked 2
 cartomancy 2
 collocating
-chkfile 3
+chkfile 4
 carambola 2
 colombian 3
 carrow 2
@@ -27147,7 +27147,7 @@ countersnarl 4
 cataclysmatic 4
 counterspy
 caricaturable
-chromoplast 1
+chromoplast 2
 counterspies 2
 clavecin 1
 coverage 1
@@ -28877,7 +28877,7 @@ classmate
 coney 5
 circumarctic
 calsouns
-crevasses
+crevasses 1
 chubasco 2
 crumblement 2
 crevet 1
