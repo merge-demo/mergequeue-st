@@ -5534,7 +5534,7 @@ dependabilities 2
 dibber 2
 dustfall 1
 draftable 2
-depended 3
+depended 4
 descends 3
 darker 1
 dolichopellic 1
@@ -6795,7 +6795,7 @@ dented 3
 dropsonde 2
 dedicates 3
 diaconate 3
-desize
+desize 1
 dividuity 1
 decompositional 2
 desklike
