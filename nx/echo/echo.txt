@@ -4300,7 +4300,7 @@ entoproct 5
 eloquence 4
 exclaustration 2
 enamelist 3
-enamelless
+enamelless 1
 emit 3
 enami 3
 enamorado 3
