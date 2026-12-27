@@ -4366,7 +4366,7 @@ fathomed 3
 fishability 4
 flybook 1
 fixion 3
-fishboats 3
+fishboats 4
 fonduk 7
 flubdubberies 6
 fishbolts 6
@@ -8703,7 +8703,7 @@ folkboat 5
 featherbrained 6
 fields 2
 fortaxed 3
-foederati 5
+foederati 6
 foozled 4
 fanlike 5
 freelance 3
@@ -10926,7 +10926,7 @@ fides 4
 fulleries 3
 familiarising 3
 fleets 5
-frowsty 5
+frowsty 6
 flivver 3
 fletched 3
 fullmouthed 5
