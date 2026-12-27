@@ -3164,7 +3164,7 @@ biphase 3
 baseplug 5
 basepoint 2
 behavers 3
-baser 2
+baser 3
 brazen 5
 blanda
 besetter 2
