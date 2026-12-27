@@ -1358,7 +1358,7 @@ acaulescent 1
 acauline 1
 acc 1
 accable 2
-accel 2
+accel 3
 accelerable
 animalizing 1
 antimonate 4
@@ -1396,7 +1396,7 @@ airtightly 3
 awingly 5
 auxillary 3
 accentual 1
-accension
+accension 1
 annulately 3
 agapanthus 3
 accept 2
@@ -2268,7 +2268,7 @@ achromatization 1
 achromatize 1
 achromatocyte 2
 arctalian 2
-aerosolizing
+aerosolizing 1
 anent 1
 achromatope 1
 autodecrement
