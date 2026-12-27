@@ -2654,7 +2654,7 @@ beeth
 barlafumble 1
 blurred 1
 basilinna 1
-bescour 3
+bescour 4
 bogyisms 8
 barbitals 3
 blousons 2
@@ -9183,7 +9183,7 @@ banksides 2
 biotins 3
 basics 1
 beefhead 2
-biogeographer 1
+biogeographer 2
 biotypes 2
 browbeats 5
 brickred 5
@@ -11839,7 +11839,7 @@ bodybending 2
 bodybuilder 1
 betrinket 2
 birthing 1
-bard 3
+bard 4
 briareus 4
 browbeater 1
 bulrushlike 3
@@ -14129,7 +14129,7 @@ brighteyes 3
 birdlore 2
 brachiosaur
 brachiosaurus
-brachyphyllum
+brachyphyllum 1
 bargainers 2
 befreight
 boycottage 1
@@ -17228,7 +17228,7 @@ barracks
 bromindigo
 bullwhipping 1
 bullwort 4
-bulrush 6
+bulrush 7
 boonies
 bulletin 1
 berrylike 1
