@@ -3209,7 +3209,7 @@ benzins 2
 balancers 7
 booklores 1
 bromids
-byland 2
+byland 3
 bhaga 1
 blastozooid 2
 bromelia 3
@@ -5028,7 +5028,7 @@ byliners 2
 befriend 2
 beglic 2
 bloodletting
-bimodal 4
+bimodal 5
 bicaudate 2
 baruria 1
 branchiform 2
@@ -12859,7 +12859,7 @@ boomtown 2
 biestings 1
 boardbill 5
 boppers 4
-beefcake 2
+beefcake 3
 boomtowns 1
 barracuda
 boon
