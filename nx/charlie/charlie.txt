@@ -3514,7 +3514,7 @@ capsular 4
 capsulation 1
 collegatary
 chainomatic 1
-chawbone 3
+chawbone 4
 capsulectomy 1
 chloroforming 3
 centinody 1
@@ -8063,7 +8063,7 @@ conjugational 2
 carryalls 1
 chaffinch
 caressable 1
-climatical 1
+climatical 2
 camelion
 chaffman 1
 culicines 1
@@ -19139,7 +19139,7 @@ crystallographer 3
 cauked 2
 cartomancy 2
 collocating
-chkfile 3
+chkfile 4
 carambola 2
 colombian 3
 carrow 2
@@ -22309,7 +22309,7 @@ cheeps 4
 chirper 1
 conventionalise 1
 congolese 3
-coincline
+coincline 1
 circumpolygon
 candlelight
 congoleum
@@ -27147,7 +27147,7 @@ countersnarl 4
 cataclysmatic 4
 counterspy
 caricaturable
-chromoplast 1
+chromoplast 2
 counterspies 2
 clavecin 1
 coverage 1
@@ -28500,7 +28500,7 @@ creatureling 1
 creatures 2
 coruscant 2
 carapo 1
-creatureship 2
+creatureship 3
 conversibility
 creaturize
 churchanity 1
