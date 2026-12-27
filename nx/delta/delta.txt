@@ -15122,7 +15122,7 @@ dislustre 1
 damaging 3
 disallows 2
 dullpate 1
-decayable
+decayable 1
 demiofficial
 dactylitic 3
 dysplastic 2
