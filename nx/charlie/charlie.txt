@@ -9120,7 +9120,7 @@ cerebra 1
 cosmoscope
 chartophylacium
 chartreux 2
-centration 3
+centration 4
 chartroom
 commonefaction 3
 charts 5
@@ -11501,7 +11501,7 @@ calorie 1
 circularizer 3
 choirman 2
 conspirers 1
-counterflux 1
+counterflux 2
 colonizations
 corelysis 3
 choirmasters
@@ -11823,7 +11823,7 @@ choosers
 choosier 3
 celtiberi
 cryotherapy
-cheaps
+cheaps 1
 choosiness 3
 chadar 3
 chop 1
@@ -25147,7 +25147,7 @@ connotes
 chirotherium 2
 coinstantaneous 1
 corequisite
-corer 3
+corer 4
 corers
 cores 2
 carbonates
@@ -29554,7 +29554,7 @@ cog
 criticized 1
 criticizers 1
 criticizing 1
-criticship 2
+criticship 3
 criticule 1
 critique 2
 cultivatable 1
