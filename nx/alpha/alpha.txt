@@ -800,7 +800,7 @@ abreed
 asyle 2
 acetate 1
 autostrada 3
-abridgable
+abridgable 1
 anticlassicalist 3
 anisotropical 2
 antiscia 5
@@ -14314,7 +14314,7 @@ autocrator 1
 acipenseres
 alopias 2
 anthecologist
-antheia 1
+antheia 2
 alegars 2
 amphipodan 3
 anthelia 2
@@ -18081,7 +18081,7 @@ amour 1
 aptitude 3
 aptnesses 4
 autohypnotization
-anises 2
+anises 3
 amuletic 3
 arteriophlebotomy
 acherontic 2
