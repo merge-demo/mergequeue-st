@@ -2256,7 +2256,7 @@ eavesdroppers 1
 evenhand 2
 ethnarchies 3
 endothys
-electricize
+electricize 1
 electriferous 6
 energumen 2
 epilating 3
@@ -10026,7 +10026,7 @@ endoperidial 4
 endogamous 3
 eterne 4
 endangerment 3
-escargots 4
+escargots 5
 eternisation 6
 elegious 1
 engrossingness 4
