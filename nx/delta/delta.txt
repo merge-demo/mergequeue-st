@@ -6092,7 +6092,7 @@ dimission 4
 durgen 2
 dissolvable 2
 deckedout 2
-digestible 3
+digestible 4
 derated
 diphtheroid 3
 derater 5
@@ -12290,7 +12290,7 @@ disgulf 2
 dionaeaceae 3
 daff 1
 donatives 2
-dracontites 1
+dracontites 2
 disemployed
 dinos 2
 dragonne 2
