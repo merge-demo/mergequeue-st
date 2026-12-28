@@ -28705,7 +28705,7 @@ calcining 1
 clung 4
 crenothrix 1
 crenula 1
-connectible 1
+connectible 2
 crenulate 2
 crenulation
 coquinas 2
@@ -31735,7 +31735,7 @@ custodians
 coenurus
 custodianship 1
 circuited 2
-custodier
+custodier 1
 custodies 3
 custom 2
 complacencies

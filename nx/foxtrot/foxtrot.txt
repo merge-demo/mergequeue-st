@@ -81,7 +81,7 @@ forme 4
 filching 5
 faces 4
 folkright 6
-flattening 2
+flattening 3
 flowerfence 4
 foliobranch 4
 funambulating 4
@@ -4475,7 +4475,7 @@ furthermost 4
 fleshing 2
 foreloop 2
 fishspear 6
-fantocine 5
+fantocine 6
 fluffier 3
 fountainwise 5
 frangulin 4
@@ -10901,7 +10901,7 @@ foreskins 5
 feston 6
 fango 3
 flayer 5
-furore 4
+furore 5
 familiarization 7
 fullish 4
 foeman 2
