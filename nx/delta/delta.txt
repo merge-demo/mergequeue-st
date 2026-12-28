@@ -555,7 +555,7 @@ devocate
 doesnt 1
 delivers 2
 dromon 2
-disbursable 2
+disbursable 3
 disfranchiser 1
 damaskeen 6
 dod 1
@@ -636,7 +636,7 @@ damnedest 3
 dioptoscopy 3
 dislaurel 2
 decoyman 4
-dextroversion 3
+dextroversion 4
 dinoflagellata 2
 deploitation 4
 damnify 2
@@ -1628,7 +1628,7 @@ doe 4
 doweled 1
 diadrome
 dicecup 5
-derision 4
+derision 5
 disenrol 4
 decl 2
 dealcoholize
@@ -1845,7 +1845,7 @@ debeige 1
 douzepers 5
 downwarp
 declinograph
-doorstead 4
+doorstead 5
 diacetamide 1
 diiodide 3
 doughnut 2
@@ -6360,7 +6360,7 @@ derog 2
 demeanour
 doronicum 2
 dashikis 2
-despond 3
+despond 4
 derogate 3
 denuclearization 1
 derogates 3
@@ -8362,7 +8362,7 @@ dahabiahs 1
 deaconess 2
 dinitrophenylhydrazine 4
 dobbins 4
-delocalizing
+delocalizing 1
 darwinize 2
 digestant 3
 dialysis 1
@@ -9537,7 +9537,7 @@ desorbed 9
 decimosexto 3
 downthrow 2
 dowiness 2
-decimated 3
+decimated 4
 draggly 3
 diastereomer 3
 deevilick 3
@@ -12179,7 +12179,7 @@ dodoisms 4
 disfranchises
 drosophilae 4
 depel 1
-deride
+deride 1
 discoursiveness 1
 dwarfish 1
 dovecots 2
@@ -14446,7 +14446,7 @@ daltonian 3
 diverters 2
 disillusionized 2
 disjointing 3
-duopolist 3
+duopolist 4
 denies 1
 deindividualize 1
 dindymene 2
@@ -15133,7 +15133,7 @@ doitkin 6
 dojigger 1
 deprogramming 3
 debituminization 1
-doketic 2
+doketic 3
 dokmarok 2
 decart
 dolefullest
@@ -15877,7 +15877,7 @@ dorsiduct 2
 darjeeling 2
 droop 1
 dakerhens 1
-dorcatherium 1
+dorcatherium 2
 dosis 4
 deepeningly 1
 dossel 2
@@ -17138,7 +17138,7 @@ drucken 3
 dehydrated 4
 duller 2
 disgown 1
-debouching 2
+debouching 3
 divestiture
 drawknot 5
 defectiveness 2
@@ -17267,7 +17267,7 @@ dablet 4
 degged
 drivewell 2
 driving 2
-drizzles
+drizzles 1
 drunkeries 2
 dacryolith 5
 dressmake 6
