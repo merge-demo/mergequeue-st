@@ -4693,7 +4693,7 @@ autem 2
 aedile 2
 adject
 archibald 2
-aediles 2
+aediles 3
 aknee 2
 airbursts 1
 aedileship 1
@@ -11193,7 +11193,7 @@ ashkenazi 3
 antisun 1
 amphibiety 3
 azimuthally 4
-artifices 3
+artifices 4
 aliform 2
 avolation 4
 assais 1
@@ -20345,7 +20345,7 @@ apostoli 2
 acidproof 4
 antilogistically 1
 arsenofuran 3
-antipsoric
+antipsoric 1
 apologizing 3
 afterdamp 1
 arsenolite 1
