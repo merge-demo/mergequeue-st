@@ -5393,7 +5393,7 @@ castellate 3
 castellation 1
 castellatus 1
 creolization 2
-circumposition 2
+circumposition 3
 copulates 4
 chamberfellow 1
 caster
@@ -5728,7 +5728,7 @@ catboats
 cracinae 2
 catcall 3
 catcaller
-carburising
+carburising 1
 catcalls 3
 catchcry 2
 corinthian 1
@@ -26827,7 +26827,7 @@ counterefficiency 2
 countereffort 2
 comfortful 1
 cottiest 1
-counterembattled 2
+counterembattled 3
 counterenergy 1
 counterengagement 1
 corporator
