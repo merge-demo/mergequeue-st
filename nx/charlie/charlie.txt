@@ -6920,7 +6920,7 @@ cannery 1
 cementitious 1
 carinaria 3
 cementmaker
-cementoblast
+cementoblast 1
 cementoma 1
 cements 2
 carpetwoven 2
@@ -21542,7 +21542,7 @@ concubine 3
 chasteningly 1
 calapite 2
 concubines 1
-cottonless 4
+cottonless 5
 concubitancy 1
 concubitous 1
 conculcate
