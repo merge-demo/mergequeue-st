@@ -755,7 +755,7 @@ bolter 4
 brinjal 3
 badgerlike 1
 bending 4
-befoul 1
+befoul 2
 babiches 1
 badges 3
 badging 6
@@ -4251,7 +4251,7 @@ bedung 3
 begaud 1
 begat 3
 beardless 3
-beautified 2
+beautified 3
 bathomania 3
 bishopbird 1
 breadths 2
@@ -6448,7 +6448,7 @@ benzothiophene 2
 benzoxyacetic 4
 blanchers 4
 ballast 1
-bisulcate
+bisulcate 1
 barouchet 2
 bulldogged 2
 biostratigraphy 3
@@ -17094,7 +17094,7 @@ bellrags 1
 bulldozed 4
 bulldozing
 botonee 5
-blackcaps 1
+blackcaps 2
 beduck 1
 bullet 4
 byepath 3
