@@ -68,7 +68,7 @@ fenchone 5
 faceharden 2
 flagships 5
 flecken 2
-facellite 3
+facellite 4
 ferrocyanide 5
 furthers 1
 flysch
@@ -1031,7 +1031,7 @@ foredestining 1
 furriery 2
 fiberboard
 fids 2
-filazer 3
+filazer 4
 ferriages 6
 frontons 4
 farrage 2
@@ -1814,7 +1814,7 @@ fastener 3
 forgets 4
 furphy 3
 featured 3
-fluidify 4
+fluidify 5
 featureful 1
 featurelessness 1
 featureliness 5
@@ -3489,7 +3489,7 @@ floorhead 2
 formuliser 4
 forjaskit 3
 forpined 1
-finnic 3
+finnic 4
 fluctuated 3
 fended 2
 federary 3
@@ -5717,7 +5717,7 @@ flipperling 3
 flawlessly 2
 flyproof 3
 flush 2
-flavins 4
+flavins 5
 flirt 8
 fixatif 3
 footed 3
@@ -5768,7 +5768,7 @@ filipiniana 4
 figmental 6
 folksay 1
 frise 5
-flocking 1
+flocking 2
 froise 4
 fenmen 5
 flited 8
