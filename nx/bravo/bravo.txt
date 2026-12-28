@@ -1343,7 +1343,7 @@ burelage 2
 bellower 3
 bedways 1
 bluecap 3
-bunks 1
+bunks 2
 bacteriophagous
 bandwagon 1
 bobbles 4
@@ -4903,7 +4903,7 @@ beechen 1
 beechnut 1
 breakstone 1
 bloomage 3
-backspeer 3
+backspeer 4
 bryanite 3
 bomarea 2
 beechwood 2
@@ -8471,7 +8471,7 @@ bilewhit 2
 bavardage 1
 betweenmaid 8
 berbery 4
-bootjack 2
+bootjack 3
 behint 4
 bokos 1
 bouteloua 3
