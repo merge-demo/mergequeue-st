@@ -5029,7 +5029,7 @@ cartwheeler 1
 consolan 1
 canopic 2
 cartwhip 1
-carucage 3
+carucage 4
 comstockery 2
 counterprove 2
 carucarius 2
@@ -19146,7 +19146,7 @@ carrow 2
 collocation 2
 collocational 1
 crojiks
-collocative
+collocative 1
 collock 3
 cowfish
 compartmentalizes 1
@@ -29262,7 +29262,7 @@ cutlas
 choices 4
 cryptobranchiate 2
 collides
-ciphered 1
+ciphered 2
 claquer 3
 calibrate 2
 compliableness 3
