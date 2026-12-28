@@ -663,7 +663,7 @@ bacteriosolvent 3
 basat 2
 bromization 4
 breakshugh
-begalls
+begalls 1
 bacteriotherapeutic 3
 bechances 2
 boatmen 1
@@ -8951,7 +8951,7 @@ belltopperdom 2
 bartizan 1
 barricados 2
 boogaloo 2
-boskiness 1
+boskiness 2
 bozzetto
 burnishment
 barberess 1
