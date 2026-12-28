@@ -266,7 +266,7 @@ dagomba 1
 daguerreotype 3
 downspout 2
 drouth 3
-degermed 2
+degermed 3
 doradilla 2
 daguerreotyped 3
 daguerreotyping 1
@@ -5039,7 +5039,7 @@ delightsome 2
 dendriform 2
 dialer 4
 dendritical 4
-deal 1
+deal 2
 derbyshire 2
 duchy 1
 diminishes 2
