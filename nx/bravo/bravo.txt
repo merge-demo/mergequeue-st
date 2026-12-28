@@ -663,7 +663,7 @@ bacteriosolvent 3
 basat 2
 bromization 4
 breakshugh
-begalls
+begalls 1
 bacteriotherapeutic 3
 bechances 2
 boatmen 1
@@ -3699,7 +3699,7 @@ befrilled 4
 braille
 bengals 1
 bowlegs 4
-bisabol 3
+bisabol 4
 booklover 6
 burnies 2
 brigantinebrigantines
@@ -8951,7 +8951,7 @@ belltopperdom 2
 bartizan 1
 barricados 2
 boogaloo 2
-boskiness 1
+boskiness 2
 bozzetto
 burnishment
 barberess 1
@@ -12536,7 +12536,7 @@ bongoes 3
 bypast 3
 bannimus 4
 beaus 1
-bedposts 3
+bedposts 4
 burseeds 2
 biham 4
 bonhomies 1
@@ -12641,7 +12641,7 @@ basinlike 3
 bonxie 2
 boucher 1
 bistriazole 3
-blithers
+blithers 1
 bookworms
 battycake 2
 beshadows
