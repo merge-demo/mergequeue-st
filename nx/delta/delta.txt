@@ -4945,7 +4945,7 @@ diamb
 demountable 4
 devastators 2
 demounts
-dempsters
+dempsters 1
 deaerate 3
 demulcents 1
 diphycercy
