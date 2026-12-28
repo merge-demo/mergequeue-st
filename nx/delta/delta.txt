@@ -3757,7 +3757,7 @@ deia 3
 deadpanner 1
 dyostyle 3
 dor 4
-dwale 1
+dwale 2
 darwin 3
 disgracia 2
 drillable 2
@@ -4278,7 +4278,7 @@ devoutness 1
 durning 1
 diplograph 3
 delimit 4
-duckhood 2
+duckhood 3
 dauner 5
 dequeue 3
 dunderpate
@@ -9611,7 +9611,7 @@ draconin 1
 delimitative 2
 duplicable 2
 devastations 2
-decolourizer 4
+decolourizer 5
 dollardom
 didacticity 2
 depass 1
