@@ -13264,7 +13264,7 @@ cashoos 2
 crossrow 2
 cyclohexanol 1
 crass 2
-cyclohexanone
+cyclohexanone 1
 cyclohexyl 3
 cycloheximide 1
 chetverik
@@ -25323,7 +25323,7 @@ concolour
 circulin 1
 cormogen 1
 cormophyta
-cardiotherapy
+cardiotherapy 1
 cormous 3
 challa 2
 corn
