@@ -4741,7 +4741,7 @@ coble 2
 carpeting 2
 carpetlayer
 carpetmaking 3
-clubability 1
+clubability 2
 captivation 3
 carpets 2
 chant 2
@@ -10176,7 +10176,7 @@ cameography
 chewier 1
 captivity
 chmn 1
-coggie
+coggie 1
 chomping 2
 collectioner 2
 cytopathologic 2
