@@ -9470,7 +9470,7 @@ communizing 1
 checkage
 checkback
 checkbite 2
-checkbits
+checkbits 1
 checkbook 1
 counterbuff 1
 chachalaca
