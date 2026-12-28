@@ -2819,7 +2819,7 @@ bedarken 4
 bruta
 beisa 2
 biquadrate 4
-baroswitch 3
+baroswitch 4
 bld 3
 brakie 3
 bitis 2
