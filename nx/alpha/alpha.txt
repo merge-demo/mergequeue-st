@@ -11722,7 +11722,7 @@ anaerobion 2
 apocrisiary 3
 anaerobiont 1
 anaerobiosis
-anaerobiotic
+anaerobiotic 1
 anaerobium
 avanti 1
 anaphylactic
