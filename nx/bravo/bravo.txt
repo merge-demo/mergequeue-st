@@ -2058,7 +2058,7 @@ banjuke 5
 bv
 bank 1
 bankalachi 3
-bidactyl 1
+bidactyl 2
 bethought 5
 banky 1
 banknote 1
@@ -2817,7 +2817,7 @@ blithefully 3
 buffaloback 5
 bedarken 4
 bruta
-beisa 1
+beisa 2
 biquadrate 4
 baroswitch 3
 bld 3
@@ -10458,7 +10458,7 @@ blares 6
 boongary 4
 blaring 3
 bookwise 3
-brimborium 1
+brimborium 2
 bedeafens 3
 blarneys 4
 bridgetree 3
@@ -11139,7 +11139,7 @@ booboos 2
 bloodiness 2
 bewimple 2
 blooding 2
-balanic 2
+balanic 3
 bolography 2
 blunker 1
 brawniest
