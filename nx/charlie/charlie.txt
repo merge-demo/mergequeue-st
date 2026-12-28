@@ -9470,7 +9470,7 @@ communizing 1
 checkage
 checkback
 checkbite 2
-checkbits
+checkbits 1
 checkbook 1
 counterbuff 1
 chachalaca
@@ -24192,7 +24192,7 @@ convicts 3
 crosshatch 1
 cephalophus 5
 convinced 1
-convincement
+convincement 1
 castanets 1
 claw 1
 crestless 1
