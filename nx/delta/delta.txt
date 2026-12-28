@@ -3395,7 +3395,7 @@ deflectionize 4
 dampnesses 1
 daphnaceae 1
 diamante 3
-diacetyl
+diacetyl 1
 decarboxylase 6
 decolorisation 4
 disadorn 2
@@ -10301,7 +10301,7 @@ decryptions 5
 dependability 4
 diophysite 2
 dealates 1
-darwinite 5
+darwinite 6
 diphthongic 2
 dunkling 3
 diosmin 2
@@ -12288,7 +12288,7 @@ demagnetization 2
 disguises 2
 disgulf 2
 dionaeaceae 3
-daff 1
+daff 2
 donatives 2
 dracontites 2
 disemployed
@@ -18128,7 +18128,7 @@ draftage 2
 dumbfounding 3
 denatures 3
 discourageable 3
-dumby
+dumby 1
 dumbing 4
 duplon 1
 deictically 3
