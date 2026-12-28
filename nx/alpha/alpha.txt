@@ -1482,7 +1482,7 @@ atocha 1
 acclaimer 2
 afterwrist 2
 arrowheaded 2
-acclimatable 2
+acclimatable 3
 acclimatement 2
 attires
 alewhap 2
@@ -9208,7 +9208,7 @@ almon 3
 atheisms 3
 apothegm 2
 anga 3
-almonage
+almonage 1
 angina 2
 almonries 3
 angiochondroma 4
