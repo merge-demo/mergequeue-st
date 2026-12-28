@@ -2697,7 +2697,7 @@ frizziness 2
 fervence 7
 ferventness 1
 frighteningness 2
-floodwall 2
+floodwall 3
 fishify 4
 fuminess 2
 ferrometer 5
@@ -9585,7 +9585,7 @@ founts 9
 flask 3
 fibrovasal 2
 fermenter 5
-freckle 3
+freckle 4
 fieldmouse 4
 fallowness 2
 financier 7
