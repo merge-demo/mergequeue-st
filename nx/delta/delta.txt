@@ -3757,7 +3757,7 @@ deia 3
 deadpanner 1
 dyostyle 3
 dor 4
-dwale 1
+dwale 2
 darwin 3
 disgracia 2
 drillable 2
@@ -7181,7 +7181,7 @@ dempne 3
 dredges 1
 disguisements 3
 deacetylation 3
-desmid
+desmid 1
 dogmen 2
 dossed 1
 denuclearizing 1
@@ -9611,7 +9611,7 @@ draconin 1
 delimitative 2
 duplicable 2
 devastations 2
-decolourizer 4
+decolourizer 5
 dollardom
 didacticity 2
 depass 1
