@@ -10827,7 +10827,7 @@ amlong 3
 ammelide 3
 apodemal
 arenaria 1
-apothecary
+apothecary 1
 adductor 1
 ammeter 2
 ammeters 2
@@ -13016,7 +13016,7 @@ argentinidae 2
 advowsance 3
 assignment 2
 angulated 3
-angulately 1
+angulately 2
 appearance 5
 adulterator
 astrer 2
@@ -13809,7 +13809,7 @@ ancyrene 4
 acted 1
 asfetida 2
 anopisthographically
-attenuates
+attenuates 1
 anopla 2
 anoplonemertean
 archpillar
