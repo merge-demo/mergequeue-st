@@ -1364,7 +1364,7 @@ deliquescent 4
 definer 4
 dauphine 3
 drooping 2
-drawboard 3
+drawboard 4
 drapable 1
 dauri 3
 dipterocecidium 1
@@ -4752,7 +4752,7 @@ disseizor 3
 diagonalize 3
 diemaker
 dentalizing 2
-denigrations
+denigrations 1
 dichotomically 1
 damosels 4
 demographically 1
@@ -18135,7 +18135,7 @@ deictically 3
 dumbstricken 1
 demisemiquaver 4
 demagnetize 1
-dumdum 2
+dumdum 3
 dumdums
 dadu 3
 drab 3
