@@ -12177,7 +12177,7 @@ arterioverter 1
 acedia 1
 anatomicopathologic 2
 arteriofibrosis 3
-anatomiser 1
+anatomiser 2
 anatomize 4
 anopsy 2
 anatomizer 1
@@ -20501,7 +20501,7 @@ autoagglutinin 1
 ascertainment 1
 almoravid 2
 actinobacilli
-actuaryship
+actuaryship 1
 accomplishment
 autotoxemia 4
 aerophilatelic 2
