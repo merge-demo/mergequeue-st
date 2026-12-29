@@ -1628,7 +1628,7 @@ fdnames 3
 farmhands 6
 fundamentalists 3
 forthcut 6
-fluible 3
+fluible 4
 fireworm 6
 faddisms 3
 flamboyantly 4
@@ -5439,7 +5439,7 @@ frontes 6
 flyblown 2
 forager 10
 fiendliness 3
-fashion 8
+fashion 9
 frolickly 2
 forseek 5
 fitchery 7
@@ -11387,7 +11387,7 @@ fibropolypus 5
 fruitade 4
 faute 6
 furnacelike 6
-firetraps 1
+firetraps 2
 ferromagneticism 8
 fen 2
 furnariides 9
@@ -11729,7 +11729,7 @@ fiddler 3
 fluorinations 4
 feezes 4
 funebrous 5
-futurologists 2
+futurologists 3
 filibustered 5
 flatland 2
 fibroblast
