@@ -10256,7 +10256,7 @@ bebump 5
 bilged 6
 broomwort 3
 blackpatch 1
-belongings
+belongings 1
 broguery 2
 beavering 1
 bilobiate 1
@@ -15315,7 +15315,7 @@ bridewain 2
 brideweed 2
 bahiaite 3
 biochemics 5
-bosk
+bosk 1
 bullying 3
 belles 2
 bastian
@@ -17088,7 +17088,7 @@ bearder 1
 bulldogging 5
 bowly
 beadswoman 2
-bitterwood
+bitterwood 1
 bladderet 2
 bellrags 1
 bulldozed 4
