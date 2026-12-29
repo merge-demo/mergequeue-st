@@ -1086,7 +1086,7 @@ bitstock 1
 bailey 1
 becense 2
 berkeleian
-bain 3
+bain 4
 bepraisement 3
 boogymen
 biogenic 5
@@ -1416,7 +1416,7 @@ bale 5
 babassu 5
 baleare 4
 bajonado 4
-backjoint
+backjoint 1
 balearica 2
 balebos 1
 baled 3
@@ -11984,7 +11984,7 @@ bedwarf 4
 bipack 3
 bogong 4
 bruskly 3
-biod 3
+biod 4
 bacchical 3
 bogtrotting 2
 batfowler
