@@ -4495,7 +4495,7 @@ chinner 1
 combatants 1
 cogways 2
 cytocide 1
-circumference
+circumference 1
 carlot 1
 carls
 cavorters
