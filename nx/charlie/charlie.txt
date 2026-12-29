@@ -3929,7 +3929,7 @@ cair 4
 chlorococcus 1
 carboxylation 1
 colonialised 1
-ccm 1
+ccm 2
 carboxylic
 carboxyls 2
 carbromal 2
@@ -16565,7 +16565,7 @@ cloistral 3
 concoagulation 1
 cloit 2
 chamisos 3
-conurus 3
+conurus 4
 cutaway 2
 conniver
 clokies 1
@@ -20393,7 +20393,7 @@ comoedus 2
 comolecule 2
 crassness
 cuirass
-comose
+comose 1
 comourn 1
 chaffcutter 1
 corycavamine 1
@@ -25343,7 +25343,7 @@ cornbinks 1
 comities 1
 coidentity 1
 chaplainship
-cornbole
+cornbole 1
 cornbottle 3
 contrade 1
 clistocarp 2
