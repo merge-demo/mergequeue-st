@@ -1486,7 +1486,7 @@ acclimatable 3
 acclimatement 2
 attires
 alewhap 2
-acclimates
+acclimates 1
 acclimatisation 6
 affixable 4
 archaisms 2
@@ -14093,7 +14093,7 @@ autocatalytic 5
 antechoirs 3
 axostyle 1
 antecolic 1
-antecornu
+antecornu 1
 antecourt 1
 araneidal 4
 antidoted 2
