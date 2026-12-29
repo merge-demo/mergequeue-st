@@ -2229,7 +2229,7 @@ droschken 1
 derrire 1
 dosages 1
 dispensate 4
-drivescrew 4
+drivescrew 5
 drch 6
 distichiasis 2
 dartre 3
@@ -4926,7 +4926,7 @@ demote 1
 demoted 2
 demotes 1
 disomus 3
-demotions
+demotions 1
 deferent 3
 dysmeromorph 3
 diplegic 2
@@ -18129,7 +18129,7 @@ dumbfounding 3
 denatures 3
 discourageable 3
 dumby 1
-dumbing 4
+dumbing 5
 duplon 1
 deictically 3
 dumbstricken 1
