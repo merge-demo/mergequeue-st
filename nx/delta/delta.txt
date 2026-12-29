@@ -453,7 +453,7 @@ disseats 3
 daysides 3
 deprevation 1
 daysmen
-dayspring 2
+dayspring 3
 disthrall 2
 daswen
 disdainful
@@ -486,7 +486,7 @@ deveining 3
 declivous 4
 decistere 4
 dogs 2
-demob
+demob 1
 droughtiest 4
 dustblu 1
 defoliant 4
@@ -3290,7 +3290,7 @@ defibrillatory 1
 dropax 3
 dissatisfactory 2
 drogues 5
-disguisal 2
+disguisal 3
 deracinated 6
 denuded
 dilatement 3
