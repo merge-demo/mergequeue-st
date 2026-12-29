@@ -263,7 +263,7 @@ expiries 4
 easterling 1
 exhumers 1
 epigoneion 3
-enqueue 3
+enqueue 4
 enantioblastic 5
 endognath 5
 ectocuniform 2
@@ -6646,7 +6646,7 @@ enterotoxication 5
 enlight 2
 equestrianize 3
 eclipser 2
-enspirit 1
+enspirit 2
 esteriferous 3
 equilibriria 4
 ecosystems 3
