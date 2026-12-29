@@ -4057,7 +4057,7 @@ aphaeresis 1
 admerveylle
 allocate 2
 anhydrously
-apopemptic
+apopemptic 1
 apokatastasis
 adminicula 4
 anergy
@@ -6698,7 +6698,7 @@ allemandes 2
 advertizement 2
 acarol 3
 autosign 1
-ailsyte
+ailsyte 1
 anthropotoxin
 asteam
 ailuridae
@@ -15645,7 +15645,7 @@ antinihilist
 attacked 3
 allegorister 2
 awfulness 6
-acierating 1
+acierating 2
 anandrous
 archangels 3
 antinome
