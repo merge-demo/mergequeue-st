@@ -5171,7 +5171,7 @@ baddish
 baguette 3
 burbank 3
 biomedical 5
-broiler 6
+broiler 7
 butles 4
 bluebead 2
 bordereau 3
@@ -5538,7 +5538,7 @@ blamer 5
 bilharzic 1
 burgeoned 2
 bejesuit 3
-bejewel 3
+bejewel 4
 bloodsucker 2
 bescribble 3
 belaites 1
@@ -5887,7 +5887,7 @@ bellweed 3
 beggardom 6
 bretons 1
 butterbur 1
-bellwether
+bellwether 1
 bradmaker
 bellwort
 belock 1
@@ -15437,7 +15437,7 @@ becket 4
 brainwork 3
 brightish 1
 bottomers 1
-bebelted 4
+bebelted 5
 bescoundrel 1
 banged 3
 bandannaed 2
