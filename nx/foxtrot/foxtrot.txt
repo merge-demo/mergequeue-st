@@ -1100,7 +1100,7 @@ fractional 3
 filiates 5
 farthings 5
 forlornness 1
-fubs 5
+fubs 6
 footprints 4
 fitted 7
 foreguts 6
@@ -2546,7 +2546,7 @@ falerno 2
 fairyhood 6
 funduck
 ferryboat 7
-femereil 6
+femereil 7
 fratery 3
 fitchews 4
 flaxtail 3
@@ -10029,7 +10029,7 @@ feracity 2
 firelike 3
 frigotherapy 6
 facial 2
-fibrosities 9
+fibrosities 10
 fencings 6
 fliest 6
 fairness 7
