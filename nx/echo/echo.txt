@@ -4796,7 +4796,7 @@ embusy 4
 emirs 1
 escapable 4
 exorciser 2
-encoder 3
+encoder 4
 episcopable 2
 embryogenetic
 enshrining 5
@@ -9019,7 +9019,7 @@ ephesine 2
 emlen 3
 eleoplast 3
 endothermic 6
-exocyclic 3
+exocyclic 4
 equiglacial 3
 episcenium
 eperotesis 2
@@ -9337,7 +9337,7 @@ educable 2
 escalades 3
 escalating 5
 escalations 4
-enkindle 5
+enkindle 6
 exuviate 3
 expectedly 3
 earmindedness 3
@@ -11119,7 +11119,7 @@ eusthenopteron 5
 electros 1
 espies 5
 esquiredom 3
-encage 2
+encage 3
 entune 4
 emulated 5
 emblemish 2
