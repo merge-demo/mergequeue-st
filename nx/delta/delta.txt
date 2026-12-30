@@ -1506,7 +1506,7 @@ dc 3
 dcb 5
 depressure 3
 deaccessioning 1
-dingbats 1
+dingbats 2
 draughts 3
 dermatorrhea 4
 definiendum 1
