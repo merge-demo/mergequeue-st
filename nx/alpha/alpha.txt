@@ -5523,7 +5523,7 @@ aftercast 2
 aftercataract 1
 aloe 1
 afterclause 4
-aftercome 3
+aftercome 4
 australasian 1
 acrostichic 2
 aftercooler 2
@@ -6556,7 +6556,7 @@ ahuaca 4
 acridane 2
 acanthon 3
 aeronomics
-ahull 3
+ahull 4
 ascomata 1
 anacrustic 1
 airward 2
@@ -9540,7 +9540,7 @@ altezza 2
 antimaterialist 3
 ascomycete 1
 adulteries
-altheas 1
+altheas 2
 adeptness 1
 altheine
 althionic 1
@@ -10509,7 +10509,7 @@ answerableness 2
 anaxagorize 2
 annotating 2
 appearing 3
-anticlimactically
+anticlimactically 1
 amice 2
 anatriptic 2
 amicron
@@ -16458,7 +16458,7 @@ antrorsely 2
 antroscope 4
 areopagus 2
 antrotomy 2
-aspring 1
+aspring 2
 alleviators 3
 assiduities 1
 alfirk 2
@@ -16965,7 +16965,7 @@ aplanatic 2
 apheliotropically 1
 aplanatism 3
 adwesch 4
-airways
+airways 1
 abortus 2
 aplanogamete 5
 areally 3
@@ -17889,7 +17889,7 @@ ambuscader 2
 achilleas 5
 anakrousis 3
 acceptor 2
-appressoria
+appressoria 1
 appressorial 1
 anticold 1
 anabathmos 1
