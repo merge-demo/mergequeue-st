@@ -22021,7 +22021,7 @@ confirmor
 canastas 1
 confirms 3
 ceraunite
-confiscatable
+confiscatable 1
 cynebot 1
 confiscate
 countertrend 2
