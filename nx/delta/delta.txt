@@ -5705,7 +5705,7 @@ dehumidify 2
 disrobers
 depolarization 2
 dernly 4
-depolarize 2
+depolarize 3
 dextrorsal 2
 decouple 3
 downstroke 2
@@ -13927,7 +13927,7 @@ dampcourse 2
 distillmint 2
 distinction
 devilled 5
-dinero 1
+dinero 2
 disorganizer 2
 distinctity 2
 distinctiveness 1
@@ -17431,7 +17431,7 @@ disjoinable 2
 decream 3
 dropsies 2
 distomatidae 4
-dropwise 2
+dropwise 3
 despairer 4
 dodderers 2
 dropwort 3
