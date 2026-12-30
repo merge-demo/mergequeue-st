@@ -1506,7 +1506,7 @@ dc 3
 dcb 5
 depressure 3
 deaccessioning 1
-dingbats 1
+dingbats 2
 draughts 3
 dermatorrhea 4
 definiendum 1
@@ -2972,7 +2972,7 @@ danseuses 3
 decannulation
 dyadically 1
 democratist 2
-dodecamerous 2
+dodecamerous 3
 decede 2
 decillion 2
 deedily 3
@@ -4396,7 +4396,7 @@ dependant 3
 dird 4
 demerit 5
 demiluster 1
-damoetas 6
+damoetas 7
 drones 3
 despairfulness
 desultory 2
@@ -5249,7 +5249,7 @@ diatomaceoid 1
 denouncers
 detestable 2
 detinue 2
-dentale 1
+dentale 2
 dissimulate 2
 degressively 1
 disabled 2
@@ -12011,7 +12011,7 @@ deciduousness 2
 diagraphics 2
 devotionist
 disenmesh 1
-dibrom 2
+dibrom 3
 donut 5
 deacon 2
 dogtie 2
