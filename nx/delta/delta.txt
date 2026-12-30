@@ -5699,7 +5699,7 @@ diallel 2
 deconsider 4
 depoh 2
 decd 5
-depolarise 4
+depolarise 5
 dearies 1
 dehumidify 2
 disrobers
@@ -8302,7 +8302,7 @@ dg 1
 drawpoint 1
 dialcohol 2
 dialect 2
-doomsman 3
+doomsman 4
 decolourized 1
 demoded 1
 disequalize 3
@@ -13814,7 +13814,7 @@ dilacerate 3
 duhat 3
 dignifies 4
 dilemmatically 1
-dissunder 2
+dissunder 3
 deflexible 2
 dialogistically 3
 demurral 1
@@ -17654,7 +17654,7 @@ disannulled 3
 dinners 4
 dsname 5
 dsri 3
-defeminization 4
+defeminization 5
 daisybush 2
 dromornis 4
 dtd 2
@@ -17846,7 +17846,7 @@ disinheritance 3
 droit
 demographies 1
 descendants 3
-deskmen 2
+deskmen 3
 deassimilation 2
 ducs
 determents 3
