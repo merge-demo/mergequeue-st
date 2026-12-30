@@ -779,7 +779,7 @@ aeromechanics 5
 abashment
 autogyro 1
 agnition 1
-accordatura 2
+accordatura 3
 angustiseptal
 asperation 1
 apogalacteum 2
@@ -2232,7 +2232,7 @@ alure 2
 alqueire 2
 amyelotrophy 2
 achordata 1
-anthologizer 2
+anthologizer 3
 achorion 3
 anarya 1
 archpoet 5
@@ -6498,7 +6498,7 @@ adams 2
 acidaemia 2
 agunah 2
 avoidance 6
-arrosion 1
+arrosion 2
 anviled 1
 arthromeningitis 2
 agust 2
@@ -12488,7 +12488,7 @@ amphigastrium 4
 amenty 2
 actinides 2
 argante 1
-androsphinx 1
+androsphinx 2
 androsporangium 2
 autostethoscope 2
 arteriology
