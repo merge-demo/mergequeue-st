@@ -1506,7 +1506,7 @@ dc 3
 dcb 5
 depressure 3
 deaccessioning 1
-dingbats 1
+dingbats 2
 draughts 3
 dermatorrhea 4
 definiendum 1
@@ -2972,7 +2972,7 @@ danseuses 3
 decannulation
 dyadically 1
 democratist 2
-dodecamerous 2
+dodecamerous 3
 decede 2
 decillion 2
 deedily 3
@@ -5249,7 +5249,7 @@ diatomaceoid 1
 denouncers
 detestable 2
 detinue 2
-dentale 1
+dentale 2
 dissimulate 2
 degressively 1
 disabled 2
@@ -7533,7 +7533,7 @@ djibouti 2
 decatizer 2
 deuterogamy 2
 dalmatians 2
-dihydromorphinone 3
+dihydromorphinone 4
 dreegh 2
 duniwassal 4
 discreating 2
@@ -13646,7 +13646,7 @@ dolichurus
 digitinervate 3
 dermatobia 1
 dissyllabic 2
-dasypaedic 5
+dasypaedic 6
 dissyllabised 2
 deity 1
 dunes 2
