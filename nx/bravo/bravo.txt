@@ -3718,7 +3718,7 @@ bankrupted
 bucketmaker 3
 beltis 2
 batterie 1
-breck 2
+breck 3
 batterman 1
 blennemesis 3
 bullockman 4
@@ -9382,7 +9382,7 @@ brachiotomy 2
 bituminise 6
 bromopikrin 6
 britannia 2
-birdglue 1
+birdglue 2
 biforked 2
 bisulfid 3
 brachtmema 2
@@ -11829,7 +11829,7 @@ baking 2
 brigands 1
 blazy 3
 brachyura 1
-braking 3
+braking 4
 bepity 1
 boeing 1
 brashes 3
