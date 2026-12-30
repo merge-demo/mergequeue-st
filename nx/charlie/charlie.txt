@@ -11892,7 +11892,7 @@ contend 2
 chordal 1
 cosharer 4
 chordamesodermal 2
-chordamesodermic 1
+chordamesodermic 2
 chordate
 chorded
 chordee 2
@@ -20843,7 +20843,7 @@ capacitors 1
 conspissate 1
 contentedness 1
 compos
-crotalus 1
+crotalus 2
 cloverleaf 1
 caudodorsal
 corpulence 1
@@ -28100,7 +28100,7 @@ cranet 2
 craneway 1
 chorologist 2
 crany
-crania
+crania 1
 cancerate 5
 cosier 1
 crocodiline
