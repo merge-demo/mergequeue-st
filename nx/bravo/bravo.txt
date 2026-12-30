@@ -7253,7 +7253,7 @@ borith 1
 beswarm 2
 beswelter 4
 bethuel
-balti
+balti 1
 beguard 1
 beta 4
 broombush 3
@@ -8433,7 +8433,7 @@ backtrick 1
 burp 2
 bookmen 3
 bilalo 4
-bacony 4
+bacony 5
 beaverette 3
 bocage 2
 burtons
