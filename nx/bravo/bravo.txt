@@ -3609,7 +3609,7 @@ balconet 4
 bathometry 1
 blockmaking 5
 bathool 4
-balneary 1
+balneary 2
 bathophobia
 buvette
 bradypeptic 4
@@ -8586,7 +8586,7 @@ bassaris 5
 berylline 3
 brauneberger 4
 brachiofacial 5
-billfishes 3
+billfishes 4
 bind 1
 bradypode 3
 bellflower
