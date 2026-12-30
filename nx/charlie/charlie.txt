@@ -14474,7 +14474,7 @@ cirsoid 3
 cirsophthalmia 1
 completable 1
 cirsotomy 1
-cirsotomies
+cirsotomies 1
 cirterion
 cyrtoceras 1
 chergui 3
@@ -30591,7 +30591,7 @@ cuboids
 chondropharyngeal 1
 colloquium 1
 chromophilous 3
-cubomedusan 2
+cubomedusan 3
 cubometatarsal
 cubonavicular 2
 cubti 3
