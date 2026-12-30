@@ -259,7 +259,7 @@ ghostlike 5
 gambrelled 3
 guao 1
 gulonic 2
-gemless 1
+gemless 2
 glaires 3
 gizmo 4
 glyph 5
@@ -1561,7 +1561,7 @@ gismos 6
 globicephala 3
 gymnura 2
 gauntlet 5
-gutteral 4
+gutteral 5
 gulanganes 1
 galleria 5
 gastrostomize 3
@@ -7572,7 +7572,7 @@ gladify 8
 gangman 6
 goldsmithing 3
 gadroon 2
-gunyah 8
+gunyah 9
 greenths 5
 garbled 2
 geochemists 4
@@ -8739,7 +8739,7 @@ growler 4
 guaranteing 6
 gnostically 4
 golosh 3
-gnathonic 5
+gnathonic 6
 girosols 4
 greenrooms 8
 glossectomy 5
