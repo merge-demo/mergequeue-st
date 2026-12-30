@@ -779,7 +779,7 @@ aeromechanics 5
 abashment
 autogyro 1
 agnition 1
-accordatura 2
+accordatura 3
 angustiseptal
 asperation 1
 apogalacteum 2
@@ -2232,7 +2232,7 @@ alure 2
 alqueire 2
 amyelotrophy 2
 achordata 1
-anthologizer 2
+anthologizer 3
 achorion 3
 anarya 1
 archpoet 5
