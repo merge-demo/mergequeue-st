@@ -286,7 +286,7 @@ fleabitten 5
 fertilization 3
 forehall 5
 frescoist 3
-forthputting 2
+forthputting 3
 foaming 5
 faired 5
 filar 5
@@ -1198,7 +1198,7 @@ firmitude 3
 frigidity 5
 fenders 4
 flexural 2
-flinched 4
+flinched 5
 fatuities 5
 forethinking 5
 feodatory 2
@@ -2399,7 +2399,7 @@ freakpot 5
 fantods 4
 fervidor 4
 felicify 8
-filtrable 5
+filtrable 6
 fingernail 1
 fangot 4
 flanged 3
@@ -2937,7 +2937,7 @@ filialness 2
 facier 3
 fooleries 5
 flukiness 5
-freezed 2
+freezed 3
 foxberries 4
 fac 3
 furloughs 2
@@ -3029,7 +3029,7 @@ flogster 4
 fioriture 4
 fairyology 2
 firemanship 6
-feoffers 4
+feoffers 5
 footwears 5
 forpass 2
 feldspathoid 6
@@ -4106,7 +4106,7 @@ forgery 2
 fatalness 3
 fissipedal 7
 ferth 3
-fiendful 3
+fiendful 4
 feuilletons 2
 frameworks 1
 fiorin 7
@@ -9897,7 +9897,7 @@ frogeye 3
 fluellen 5
 foredestine 4
 fervencies 4
-fortyfive 4
+fortyfive 5
 foxily 3
 funnelform 2
 fibrosarcoma 3
