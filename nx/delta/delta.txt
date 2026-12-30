@@ -3515,7 +3515,7 @@ defrayable 4
 disembarrassment 1
 dismissable 3
 doom 4
-drowsed 5
+drowsed 6
 desaturate 2
 desiccated 3
 defloration 2
@@ -9043,7 +9043,7 @@ dernier 1
 drinkproof 4
 dictaphones 1
 dabbers 3
-deglycerine 3
+deglycerine 4
 disentangler 1
 denudational 1
 damfoolish 4
