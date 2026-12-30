@@ -8202,7 +8202,7 @@ battailous 2
 bestream 1
 beudanite 1
 bluebuck 3
-binds 1
+binds 2
 baryes 4
 backus 4
 baccar 3
@@ -10617,7 +10617,7 @@ blaunner 2
 brokenness 3
 blawing 2
 bidery 5
-blawn
+blawn 1
 brigittine 1
 bajulate 3
 beardlessness 5
@@ -13025,7 +13025,7 @@ bibles 3
 baptismally 4
 boraginaceous 5
 borago 3
-behaviourally 1
+behaviourally 2
 bedamn 4
 boran 2
 boranes
