@@ -3349,7 +3349,7 @@ chloroacetic 2
 ceilometer 2
 capone 2
 caponette 3
-caponier 1
+caponier 2
 caponiere
 cognominate
 caponiers 3
@@ -9861,7 +9861,7 @@ chastizer 3
 curiological
 chemokinetic 2
 chemolysis 3
-cicero 1
+cicero 2
 chemolyze 1
 correspondentially 2
 clamp 3
@@ -14864,7 +14864,7 @@ cartmaker 1
 cytopathic 2
 cosmine 3
 complected
-cheapies
+cheapies 1
 cajolingly 3
 cytopathogenic
 cytopathogenicity
