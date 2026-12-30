@@ -13824,7 +13824,7 @@ driftpin 3
 dogvane
 decapod 2
 diamondizing 3
-digram 1
+digram 2
 dindle 1
 distain 1
 distaining 3
@@ -15592,7 +15592,7 @@ doorknob 1
 destinate 1
 doormaid
 declasse 3
-dugong 5
+dugong 6
 dietist 1
 doormaker 2
 doormats 3
