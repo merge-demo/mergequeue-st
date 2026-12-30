@@ -1243,7 +1243,7 @@ doucine
 dibstones 5
 disembarkation
 defecating
-digestibly 1
+digestibly 2
 disemplane 4
 disobligation 2
 dateless 1
@@ -2566,7 +2566,7 @@ declinatory
 declines
 declining
 directrices 2
-declivent
+declivent 1
 derive
 dreamlike
 declivity 2
@@ -14784,7 +14784,7 @@ dockhand 4
 dockhouse 4
 deringers
 dockyards 1
-docking 4
+docking 5
 dockization 2
 dockland 5
 doublehandedly 4
