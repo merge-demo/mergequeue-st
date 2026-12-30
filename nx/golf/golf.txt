@@ -387,7 +387,7 @@ goto 5
 glumpily 1
 grandmamma 6
 guisian 7
-gps 3
+gps 4
 galant 2
 geocentric 7
 galanthus 3
@@ -5771,7 +5771,7 @@ gangways 6
 goofiest 3
 gumhar 3
 garrulously 3
-goony 6
+goony 7
 grunts 4
 gloomfully 2
 goupin 6
@@ -10644,7 +10644,7 @@ gerontologies 7
 giganticness 4
 gargets 2
 gorrel 4
-genera 4
+genera 5
 galvanocauterization 5
 guppies 2
 galee 6
