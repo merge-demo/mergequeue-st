@@ -2883,7 +2883,7 @@ ferlies 5
 fetterlock 7
 flatfish 1
 forewing 5
-foxship 5
+foxship 6
 frisettes 6
 fogies 3
 formicarium 3
@@ -6419,7 +6419,7 @@ fossae 7
 fibromyositis 2
 frasera 3
 friars 3
-flyboat 3
+flyboat 4
 flannelled 5
 fitchet 6
 forescene 4
@@ -7332,7 +7332,7 @@ fulcrum 5
 feathered 1
 focimeter 3
 fiddleheaded
-flickered 2
+flickered 3
 forechamber 4
 foraminiferal 1
 fidgetingly 3
