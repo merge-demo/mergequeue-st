@@ -4177,7 +4177,7 @@ cardiologists 1
 cardiomegaly 2
 cyclus 1
 cardiomelanosis 3
-contradivide
+contradivide 1
 cholecystotomies 3
 cardiometer 4
 cardiometric 1
@@ -29413,7 +29413,7 @@ crypturidae
 cris
 cinemese 4
 chairperson
-crisic
+crisic 1
 crispated 1
 crispbread
 circassian
