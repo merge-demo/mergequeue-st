@@ -9478,7 +9478,7 @@ entach 1
 escout 5
 enstore 2
 es 5
-equipondious 4
+equipondious 5
 exanthine 3
 escry 3
 escribientes 5
