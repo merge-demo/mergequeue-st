@@ -532,7 +532,7 @@ gascons 5
 geisotherm 6
 gilravager 3
 gudgeoning 3
-gup 3
+gup 4
 galleryite 4
 gravidness 5
 garde 3
@@ -3415,7 +3415,7 @@ gehey 3
 gessoes 1
 gerrhosauridae 5
 gila 2
-gestalt 5
+gestalt 6
 gestaltist
 gallicisms 2
 gynecology 5
@@ -9697,7 +9697,7 @@ gruffier 3
 greased
 gyarung 5
 gallinuline 2
-geminal 1
+geminal 2
 grugous 5
 gastroplication 3
 gasoliery 4
