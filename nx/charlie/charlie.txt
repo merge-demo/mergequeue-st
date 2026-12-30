@@ -7395,7 +7395,7 @@ cepheids 2
 cephen
 coastings 1
 cardionephric
-ceps 2
+ceps 3
 contrastable 2
 chairmaned 1
 cerago 3
@@ -22385,7 +22385,7 @@ cortez 3
 congruency 1
 congruent
 coempted
-congruism
+congruism 1
 congruist 1
 congruity 1
 congruously
