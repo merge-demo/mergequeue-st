@@ -3397,7 +3397,7 @@ embargoes 7
 endocrinologist 3
 enc 1
 eavedropper 2
-embark 2
+embark 3
 epichorial 3
 embarkations 2
 epitomize 2
@@ -7557,7 +7557,7 @@ epicoelous 5
 epicondyle 5
 enfume 8
 entoiled 4
-excysted 1
+excysted 2
 exspuition 5
 engraulidae 3
 exintine 4
@@ -9741,7 +9741,7 @@ enthusiast 3
 expressure 2
 essency 5
 essentially 3
-exigencies 5
+exigencies 6
 expeditation 4
 eightballs 1
 earthquave 4
