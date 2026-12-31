@@ -4909,7 +4909,7 @@ bomarea 2
 beechwood 2
 bright 3
 bourbons 3
-belaud 2
+belaud 3
 blackeyes 4
 bolderian 3
 biguttate 2
@@ -11048,7 +11048,7 @@ basilemma 4
 bails 6
 between 6
 bloats 2
-brachygnathous 2
+brachygnathous 3
 byelorussian 5
 berlin 2
 blob 5
@@ -15098,7 +15098,7 @@ booster 3
 brehonship
 blinked 3
 bytownite 5
-butterflies 2
+butterflies 3
 blindism 3
 baldricks 2
 brushmaker
@@ -17082,7 +17082,7 @@ batoidei 4
 barcarole 6
 buttery 4
 brokerages 3
-bellonian
+bellonian 1
 bulldoggedness 3
 bearder 1
 bulldogging 5
