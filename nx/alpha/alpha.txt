@@ -2676,7 +2676,7 @@ acquire 2
 asiden 1
 acquisite 2
 arricciati
-acquirements
+acquirements 1
 appraiser
 alferes
 amidase 2
@@ -10885,7 +10885,7 @@ acrisius 2
 artly 1
 antitrypsin 3
 ammoniated 1
-ammoniating 1
+ammoniating 2
 antioxygenator 2
 ammoniation 3
 ammonical 2
@@ -17119,7 +17119,7 @@ acmes 2
 antibody 5
 appendicle
 apogamies
-antirecruiting 3
+antirecruiting 4
 alebion 1
 archfool
 allotropism 2
