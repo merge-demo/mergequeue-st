@@ -489,7 +489,7 @@ frieseite 1
 fiumara 4
 forcleave 4
 fakery 3
-flaxweed 9
+flaxweed 10
 funbre 6
 frisch 7
 fertilizing 7
@@ -7947,7 +7947,7 @@ federalness 6
 freeheartedness 4
 fractals 5
 foreshadow 5
-filibustering
+filibustering 1
 frisket 6
 forgivenesses 4
 foreshadowed 5
@@ -10823,7 +10823,7 @@ footpads 4
 farmerette 5
 fuchsian 3
 fort 4
-fructificative 3
+fructificative 4
 floundered 2
 fuchsine 6
 flustra 5
