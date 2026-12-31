@@ -175,7 +175,7 @@ featherless 5
 flier 5
 factorable 3
 flimsies 3
-finitary 3
+finitary 4
 factoryship 2
 floatiness 8
 foment 3
@@ -5685,7 +5685,7 @@ flancards 1
 friended 6
 fuzz 2
 firking 1
-fountains 3
+fountains 4
 firebrands 4
 flingy 2
 fleurette 3
@@ -10076,7 +10076,7 @@ feminacy 4
 fringetail 1
 fireplace 4
 fimbles 4
-frogskin 6
+frogskin 7
 fortune 6
 fibrocystoma 6
 favors
