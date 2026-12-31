@@ -1513,7 +1513,7 @@ cryotherapies 3
 cryptoxanthin 2
 coffeepot
 commise 1
-callboy 3
+callboy 4
 callboys 2
 called 3
 concave
@@ -11103,7 +11103,7 @@ chytridiose 1
 chytridiosis 1
 chytroi
 chits 3
-chittack
+chittack 1
 chitted 2
 chitter 1
 chitterling 2
@@ -12862,7 +12862,7 @@ correo 2
 churchgoers 2
 calorifacient 3
 churchy 1
-churchianity 2
+churchianity 3
 churchyard 3
 churchyards 1
 churching 6
