@@ -1645,7 +1645,7 @@ gif 7
 gastrodermal 2
 gastrodermis
 gulfweed 5
-galeopithecus
+galeopithecus 1
 glycin 3
 globed 3
 gastroduodenitis 7
@@ -9866,7 +9866,7 @@ gristy 5
 gastrochaena 6
 gladdens 1
 gerygone 6
-garble 3
+garble 4
 gustless 3
 guanin 7
 gagate 6
