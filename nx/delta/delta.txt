@@ -2837,7 +2837,7 @@ driverless 2
 deperm 4
 dorosacral 2
 dihydronicotine 3
-desensitizations 1
+desensitizations 2
 dramatizations 4
 donors 1
 decumanus 1
@@ -17599,7 +17599,7 @@ drumreads 1
 demential 2
 drumroll 4
 drumrolls
-drums
+drums 1
 decalcifier 3
 drumstick 2
 detoxicant 1
