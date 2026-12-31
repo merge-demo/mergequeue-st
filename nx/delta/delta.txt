@@ -3041,7 +3041,7 @@ deers 4
 deerstalkers 2
 detailist 3
 deerstalking 2
-deerweed 4
+deerweed 5
 dollyway 5
 detest
 deescalate 1
@@ -4496,7 +4496,7 @@ decern 2
 dorsilumbar 3
 devocation 1
 drabbled
-demigroat
+demigroat 1
 dotier 1
 demihagbut 3
 demihaque 2
@@ -6379,7 +6379,7 @@ deferentially 2
 distenant 1
 displacency
 desmology 4
-dillisk 2
+dillisk 3
 derotremata 5
 denization 3
 dewans 2
