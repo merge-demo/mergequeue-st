@@ -372,7 +372,7 @@ fall 5
 forbid 3
 fairfieldite 4
 facets 2
-fancifully 6
+fancifully 7
 fairground 9
 fairy 6
 fructuous 5
@@ -2460,7 +2460,7 @@ fielding 8
 falla 6
 fornax 3
 ferruginated 6
-flowable 3
+flowable 4
 fungal 3
 foliocellosis 2
 fairnesses 5
@@ -4815,7 +4815,7 @@ fancifulness 5
 flinching 3
 floatiest 1
 fullwords 4
-faena
+faena 1
 fellowshipping 5
 famulary 3
 falsen 3
@@ -9612,7 +9612,7 @@ fluorid 2
 fogginess 1
 flatette 3
 figureless 2
-final 3
+final 4
 fluter 3
 freebie 3
 frescos 2
@@ -11107,7 +11107,7 @@ factfinder 2
 flagellated 3
 flockless 8
 fangled 3
-functors 7
+functors 8
 formational 2
 foulard 2
 functus 3
@@ -11241,7 +11241,7 @@ fanum 7
 fount 3
 flashcubes
 formful 4
-flexuosities 5
+flexuosities 6
 ferned 4
 flemished 6
 fluorescing 8
