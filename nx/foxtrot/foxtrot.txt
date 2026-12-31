@@ -3900,7 +3900,7 @@ function 2
 findhorn 2
 filarees 4
 fine 2
-fineableness 4
+fineableness 5
 fumigators 3
 fusinist 8
 fluoridated 1
@@ -4399,7 +4399,7 @@ feirie 4
 franchise 3
 fleta 3
 fishfinger 6
-footgear
+footgear 1
 fetters 8
 fatidical 2
 fl 2
@@ -6278,7 +6278,7 @@ flared 4
 fissiparation 1
 fortissimos 3
 footlock 4
-fearnought 3
+fearnought 4
 fakirism 5
 forceful 4
 fluidounce 10
