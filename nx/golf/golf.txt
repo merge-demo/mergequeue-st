@@ -1000,7 +1000,7 @@ galenoid 3
 gabgab
 glissette 2
 glossed 3
-gordunite 4
+gordunite 5
 gangamopteris 1
 goaltender 4
 gompholobium 3
@@ -1646,7 +1646,7 @@ gastrodermal 2
 gastrodermis
 gulfweed 5
 galeopithecus 1
-glycin 3
+glycin 4
 globed 3
 gastroduodenitis 7
 guadua 5
@@ -2180,7 +2180,7 @@ grotty 5
 guinde 2
 genarchship 3
 giraffoid
-geoidal 6
+geoidal 7
 garmented 5
 gooseskin 3
 goaves 4
@@ -2754,7 +2754,7 @@ gemeinde 3
 gaunt 5
 growling 2
 gimmor 2
-gascoigny 8
+gascoigny 9
 greatcoat 7
 gyro 1
 guydom 5
@@ -6489,7 +6489,7 @@ gadwalls 3
 goll 5
 guddling 4
 genetic 3
-glaikitness 3
+glaikitness 4
 gariba 2
 galvanocautery 3
 golly 9
