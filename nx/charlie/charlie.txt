@@ -1686,7 +1686,7 @@ calorescence 3
 calory 2
 clearly 2
 catalytical
-carboxylating
+carboxylating 1
 caloric 2
 caloriduct
 claytonia 1
@@ -3964,7 +3964,7 @@ catonian
 carburets 1
 cuffer 2
 cosponsored 2
-cataphracta 1
+cataphracta 2
 carburetter 2
 calcaneoastragalar 3
 calendared 1
@@ -22295,7 +22295,7 @@ cylices 1
 calzoons
 conglomerating 1
 cochairing
-cordy
+cordy 1
 conglomeration
 conglomerations
 conglomeritic 3
@@ -28749,7 +28749,7 @@ cutesiest
 chelae 1
 creply 1
 cupeler 3
-cephaloplegia
+cephaloplegia 1
 civetone 3
 crepon 3
 corkiest 2
