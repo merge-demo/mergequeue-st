@@ -3038,7 +3038,7 @@ bartizans 4
 bourkha 3
 beigel 1
 bimetalic 2
-backfilled
+backfilled 1
 belee 1
 beckons 3
 brimmers 6
@@ -4302,7 +4302,7 @@ blouselike 2
 bebrush 4
 bebuttoned 1
 below 1
-barkeepers 6
+barkeepers 7
 bushwood 1
 bibliotherapeutic 4
 blubbers 3
@@ -4427,7 +4427,7 @@ bkcy 6
 blubberer 5
 batis 2
 befleas 3
-belchers 2
+belchers 3
 bypassing
 becloaks 3
 blackfriars 7
@@ -7102,7 +7102,7 @@ batan 2
 bonking 1
 breadthwise 6
 bungaloid 2
-butterlike 3
+butterlike 4
 bespill 1
 bathygraphic 1
 bastardies 2
@@ -15114,7 +15114,7 @@ brere 2
 boobily 2
 baffles 3
 binocular 1
-brest 2
+brest 3
 barid 4
 breastplate 5
 bret 1
