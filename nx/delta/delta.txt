@@ -3289,7 +3289,7 @@ drostden 1
 defibrillatory 1
 dropax 3
 dissatisfactory 2
-drogues 5
+drogues 6
 disguisal 3
 deracinated 6
 denuded
@@ -17394,7 +17394,7 @@ dropforger 3
 drophead 5
 dir 1
 ditchbur
-darksomeness
+darksomeness 1
 deficiencies 1
 drib 2
 doigt 2
