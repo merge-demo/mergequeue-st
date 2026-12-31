@@ -2107,7 +2107,7 @@ antiputrefactive 2
 anammonid 2
 altitudinal 5
 alined 1
-acheiria 3
+acheiria 4
 aboveboard
 antidromic 3
 achenes 4
@@ -4443,7 +4443,7 @@ adult
 abencerrages 1
 adulterateness 1
 adulterators
-antispreading 5
+antispreading 6
 autocytolysis 1
 agalinis 2
 achieve 2
@@ -6700,7 +6700,7 @@ acarol 3
 autosign 1
 ailsyte 1
 anthropotoxin
-asteam
+asteam 1
 ailuridae
 aneurilemmic 2
 archvillain 3
@@ -20463,7 +20463,7 @@ arteried 1
 absey 3
 astate
 alaunian 1
-axers 2
+axers 3
 adjectivally 3
 antefurcal 2
 agrarian 1
@@ -20622,7 +20622,7 @@ aduncity 2
 arthroneuralgia 2
 aetiology
 arthropathic 2
-assamese 1
+assamese 2
 anapnograph 6
 arthrophlogosis 2
 abdaria
