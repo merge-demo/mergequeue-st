@@ -13527,7 +13527,7 @@ brief 5
 brodequin 4
 bijouterie 1
 briquette 2
-bouch 2
+bouch 3
 beatae 2
 blacksmith 3
 blesmol 1
@@ -14708,7 +14708,7 @@ brassages 1
 brassard
 briefing 3
 brassart 2
-brassarts 3
+brassarts 4
 brassbounder 4
 brasse
 brassey 1

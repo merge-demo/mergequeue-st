@@ -1995,7 +1995,7 @@ casavas 1
 camerinidae 3
 camerist
 campanero 1
-comp 3
+comp 4
 crenelates
 choliambist
 crampbit
@@ -23960,7 +23960,7 @@ cicatricose 3
 cacological
 conv
 convalesced
-convalescence
+convalescence 1
 cappella
 caproyl 2
 convalescently 1
