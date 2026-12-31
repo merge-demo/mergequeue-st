@@ -9533,7 +9533,7 @@ checkrein 1
 checkroll 1
 compathy 3
 checkrope 4
-cumulant 1
+cumulant 2
 conoy 1
 checkrowed
 checkrower 1
@@ -27549,7 +27549,7 @@ creaturehood
 cover 1
 containable 2
 coverages 4
-coverall 3
+coverall 4
 coveralled 1
 coveralls 1
 coils
