@@ -372,7 +372,7 @@ fall 5
 forbid 3
 fairfieldite 4
 facets 2
-fancifully 6
+fancifully 7
 fairground 9
 fairy 6
 fructuous 5
@@ -4815,7 +4815,7 @@ fancifulness 5
 flinching 3
 floatiest 1
 fullwords 4
-faena
+faena 1
 fellowshipping 5
 famulary 3
 falsen 3
@@ -5183,7 +5183,7 @@ flued 4
 flangeway 4
 futter 4
 footpaddery 2
-filamentar 2
+filamentar 3
 francolin 3
 frozenhearted 7
 fedifragous 4
@@ -10571,7 +10571,7 @@ frowsily 6
 footslogging 1
 famishment 5
 fixable 3
-frictionless 4
+frictionless 5
 francisca 4
 faiths 4
 forehanded 1
@@ -11563,7 +11563,7 @@ footlessly 3
 fusil 4
 frictionized 4
 figurations 4
-freakier 3
+freakier 4
 feedback 3
 forecaddie 1
 friskful 5
