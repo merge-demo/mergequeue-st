@@ -16843,7 +16843,7 @@ clubfist 2
 clubfisted
 cenotaph 1
 clubfoot 2
-clubfooted 1
+clubfooted 2
 clubhand 1
 crouching 4
 clubhands 2
@@ -30207,7 +30207,7 @@ canful 1
 crudded
 convivialize 2
 carree 4
-crudely 1
+crudely 2
 coregonus
 clinicopathologic 3
 crunk 1
