@@ -4056,7 +4056,7 @@ advect 2
 aphaeresis 1
 admerveylle
 allocate 2
-anhydrously
+anhydrously 1
 apopemptic 1
 apokatastasis
 adminicula 4
@@ -15539,7 +15539,7 @@ asparkle
 andronitis 2
 alkyl 3
 aspermous 2
-antimodern 2
+antimodern 3
 antimodernistic 4
 almshouse 3
 appendicularian 2
@@ -16761,7 +16761,7 @@ aggresses
 admirer
 aftermast 3
 accidentals 1
-amianthiform 3
+amianthiform 4
 anteaters 4
 antiorthodox 2
 antikamnia 4
@@ -16974,7 +16974,7 @@ alveolars 2
 affreight 1
 alfione 2
 aplites 3
-amulet 4
+amulet 5
 aplitic 3
 angering 1
 aplodontiidae 2
