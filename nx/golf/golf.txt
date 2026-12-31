@@ -777,7 +777,7 @@ goods 7
 gery 4
 geomorphic 6
 gemologies 5
-galvanotropism 3
+galvanotropism 4
 guntub 1
 globulolysis 3
 gaulter 1
@@ -5798,7 +5798,7 @@ grain 2
 gloveman 1
 gumtrees 7
 growthy 4
-glover 6
+glover 7
 glochines 2
 genos 6
 glumpier 4
@@ -6031,7 +6031,7 @@ gnathitis 7
 gragers 3
 ganevs 5
 gabbroid
-gallocyanin 6
+gallocyanin 7
 gymnocarpic 4
 giesel
 gunate 4
@@ -6198,7 +6198,7 @@ grubbed 2
 gardener 2
 geomyidae 3
 guahibo 4
-grimacier 6
+grimacier 7
 goatfishes 2
 gigmanic 4
 gytrash 7
@@ -9391,7 +9391,7 @@ grebes 7
 ginkgoaceae 2
 gluttery 3
 griots 6
-genotypic 3
+genotypic 4
 garroting 8
 graptolite 3
 gesticulating 3
