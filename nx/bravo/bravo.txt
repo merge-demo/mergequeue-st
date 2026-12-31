@@ -2430,7 +2430,7 @@ bowditch 4
 blinkering 4
 bromoiodide 1
 brotherhood 4
-bards 2
+bards 3
 bardship 4
 backaching 1
 butter 3
@@ -3567,7 +3567,7 @@ belatticed 4
 baroscopic 2
 binode 5
 baizas
-blonds 2
+blonds 3
 bathylithic
 bathymetry 3
 bathymetrical 2
@@ -5868,7 +5868,7 @@ batholith 6
 bidactyle 3
 beefin 3
 bypaths 4
-beerocracy
+beerocracy 1
 bellowsful 2
 baetylus 4
 bargainer 1
