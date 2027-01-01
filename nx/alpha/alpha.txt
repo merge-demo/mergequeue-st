@@ -7683,7 +7683,7 @@ argentinitrate 3
 astrohatch 1
 absorbencies 1
 alcyonium 1
-abreaction 4
+abreaction 5
 amplidyne 2
 airplaned 1
 antefurca
@@ -9602,7 +9602,7 @@ antepileptic 2
 amuse 1
 antecommunion 4
 aspersors 1
-altruists
+altruists 1
 altun 3
 alimentary 1
 anchoretism 2
@@ -10593,7 +10593,7 @@ apomictically 2
 adenoidism 2
 aviator 2
 alien 1
-automatism 1
+automatism 2
 antibacchic 2
 algaesthesia 2
 amyelic 3
