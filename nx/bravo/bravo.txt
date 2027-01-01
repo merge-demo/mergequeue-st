@@ -4551,7 +4551,7 @@ beglamour 4
 bienness 2
 biradiated 2
 bathroot 2
-bater 1
+bater 2
 bool 3
 bedabble 3
 beagles 1
@@ -5660,7 +5660,7 @@ boraciferous 2
 benjoin 1
 bloodstones 1
 barques 4
-besped 2
+besped 3
 beldams 2
 bacchar 4
 bilify 3
@@ -15692,7 +15692,7 @@ burred 1
 benzoazurine 3
 broadcast
 broadcaster 4
-bullyragging 2
+bullyragging 3
 bonnetieres
 baneberry 4
 bromeliaceous 2
