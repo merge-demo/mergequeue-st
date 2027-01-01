@@ -9839,7 +9839,7 @@ carvone 3
 chemiotaxis 2
 cupriferous 1
 chemiotropic 1
-chemiotropism
+chemiotropism 1
 crinet
 cryptogenic 1
 chemisette 1
@@ -11656,7 +11656,7 @@ charoset 2
 clethra
 cholesterinic 3
 cholesterol 1
-clepsydrae 1
+clepsydrae 2
 cholesterolemia 1
 cholesteroluria
 choletelin 4
@@ -14007,7 +14007,7 @@ constrain 1
 celiorrhaphy 1
 caziques 1
 cargador 2
-cyphosis 3
+cyphosis 4
 compitum 2
 celtium 2
 cipo 2
@@ -16935,7 +16935,7 @@ clunked
 clunkers 2
 corregidors 1
 crowner 1
-clunter 2
+clunter 3
 coutille 1
 clupanodonic 4
 clupea 2
