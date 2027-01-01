@@ -19737,7 +19737,7 @@ combinator
 combinatory 1
 combinatorial 2
 combinatorially 3
-combinators
+combinators 1
 copaiva 1
 combined 2
 ctene 2
@@ -27408,7 +27408,7 @@ courtierly 2
 chuck 1
 cataclysmist 2
 cabinetmaker 3
-courtin 4
+courtin 5
 catastatic
 courting 5
 courtly 1
