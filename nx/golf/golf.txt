@@ -5377,7 +5377,7 @@ gamogenetical 5
 groundflower 3
 gumchewer 2
 gour 4
-grandmotherliness 8
+grandmotherliness 9
 gimble 4
 gangplank 3
 gender 8
@@ -6226,7 +6226,7 @@ glue 2
 glucosidase 6
 gonne 3
 greaves 5
-gamelike
+gamelike 1
 gaum 3
 goatweed 6
 guerrillaism 6
@@ -7871,7 +7871,7 @@ guttide 6
 grovelled 8
 gun 3
 gond 2
-grasserie 5
+grasserie 6
 grafship 4
 gingall 3
 gossipping 4
