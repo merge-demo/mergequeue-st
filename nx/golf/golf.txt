@@ -2186,7 +2186,7 @@ gooseskin 3
 goaves 4
 gemwork 1
 gastrolith 1
-gonoblastic 1
+gonoblastic 2
 gerastian 3
 galas 5
 gaster 3
@@ -3125,7 +3125,7 @@ geosphere 8
 gapless 4
 gastful 5
 guerilla 1
-geochronologist 6
+geochronologist 7
 guardiancy 2
 germina 3
 grusian 8
@@ -6955,7 +6955,7 @@ glyconeogenesis 2
 grasseye 6
 grapevine 6
 gulosity 2
-goodwives 7
+goodwives 8
 grasswidow 4
 garrigue 1
 garhwali 3
@@ -10012,7 +10012,7 @@ garrulousness 4
 glastonbury 5
 greenfinch 5
 guardstone 6
-gloatingly 5
+gloatingly 6
 graybeard 4
 ghostlet 3
 gigantostracous 3
