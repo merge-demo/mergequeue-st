@@ -9839,7 +9839,7 @@ carvone 3
 chemiotaxis 2
 cupriferous 1
 chemiotropic 1
-chemiotropism
+chemiotropism 1
 crinet
 cryptogenic 1
 chemisette 1
