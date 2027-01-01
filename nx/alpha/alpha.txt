@@ -8535,7 +8535,7 @@ airplane 3
 accelerograph
 alkylarylsulfonate 2
 anallergic 1
-agnate 1
+agnate 2
 alkylate 3
 atremate 2
 alkylbenzenesulfonates 3
@@ -15454,7 +15454,7 @@ asslike 2
 antimason 4
 antimasque 2
 antimasquer 1
-attitude 1
+attitude 2
 abba 2
 anhedonic 3
 antichamber 1
