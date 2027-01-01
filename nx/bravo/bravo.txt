@@ -4767,7 +4767,7 @@ besplit 1
 bedpost 3
 bypasses 2
 bedrabbling 4
-bedrails 2
+bedrails 3
 binnacle 1
 bedral 3
 boltwork 2
