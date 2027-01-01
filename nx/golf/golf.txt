@@ -51,7 +51,7 @@ genotypically 4
 gableboard 6
 groats 4
 graperies 3
-gedact 9
+gedact 10
 gangue 7
 glaucolite 3
 guemal 4
@@ -1990,7 +1990,7 @@ gomorrah 6
 galactia 6
 grithman 7
 gauzy 4
-galatae 1
+galatae 2
 gentiledom
 goitrogenicity 3
 groof 3
@@ -2154,7 +2154,7 @@ glistening 5
 glisters 2
 gebbie 4
 guardians 5
-gecarcinian 4
+gecarcinian 5
 greasepaint 1
 gecarcinidae 6
 garrotte 1
@@ -9451,7 +9451,7 @@ geoplagiotropism 5
 gigues 2
 gallinulinae 5
 groundy 5
-girrit 2
+girrit 3
 ganosis 5
 graciosos 5
 glassophone 4
