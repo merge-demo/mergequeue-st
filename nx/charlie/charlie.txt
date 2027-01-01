@@ -3810,7 +3810,7 @@ carbodynamite
 carbohemoglobin 2
 calamodendron 2
 cribbling 3
-carbohydrase 3
+carbohydrase 4
 cannibalism 6
 cardioncus 1
 carbohydrate
@@ -14823,7 +14823,7 @@ confiscated 1
 conscious 1
 coadmiring 1
 cotise 1
-cephalorhachidian 1
+cephalorhachidian 2
 congeal 3
 cyclope 2
 checkbird 2
@@ -29206,7 +29206,7 @@ cryostat
 cryosurgeon 3
 cryosurgery 2
 cryptogamia 2
-cryosurgical 4
+cryosurgical 5
 crenelating 1
 colluvia 1
 coaming 3
