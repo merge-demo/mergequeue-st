@@ -9839,7 +9839,7 @@ carvone 3
 chemiotaxis 2
 cupriferous 1
 chemiotropic 1
-chemiotropism
+chemiotropism 1
 crinet
 cryptogenic 1
 chemisette 1
@@ -16935,7 +16935,7 @@ clunked
 clunkers 2
 corregidors 1
 crowner 1
-clunter 2
+clunter 3
 coutille 1
 clupanodonic 4
 clupea 2
@@ -21785,7 +21785,7 @@ clerkish 1
 corrosional 3
 cremaillere 1
 cheatable 2
-cobless 2
+cobless 3
 cutization 3
 culmy 1
 concentive
