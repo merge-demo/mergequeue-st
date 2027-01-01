@@ -2648,7 +2648,7 @@ altaid 2
 adffrozen
 adjacent 4
 acquest 3
-armenite 1
+armenite 2
 actutate 1
 arriswise 2
 acquiesce 3
@@ -6286,7 +6286,7 @@ advertiser 1
 archengineer 2
 alnager 1
 arboretum 1
-asperifoliate 4
+asperifoliate 5
 antiferment 3
 aquerne 3
 annuitant 5
@@ -12772,7 +12772,7 @@ aulophyte
 advocateship 2
 anthropogenous 1
 awed 1
-argillitic 2
+argillitic 3
 angerona 1
 angers 1
 anepia
@@ -21313,7 +21313,7 @@ asimmer 2
 animalhood 4
 argentide
 allotype 2
-artless 1
+artless 2
 androdioecious 2
 asymmetranthous 1
 antiexporting 1
@@ -24258,7 +24258,7 @@ amphiaster 2
 acaciin 4
 aminolipin 4
 angelolater 4
-automobilists 2
+automobilists 3
 anaplerotic 3
 ascendent 1
 algerians 1
