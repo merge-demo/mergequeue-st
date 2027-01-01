@@ -11107,7 +11107,7 @@ bedawn 2
 bathyal
 blockship 3
 blodite 4
-besmeared 1
+besmeared 2
 breakfasts 1
 barrooms 4
 buoyance 1
@@ -13331,7 +13331,7 @@ boatlike 1
 bemat 2
 botaurus 1
 blooie 1
-buchloe
+buchloe 1
 beeswings 2
 birdyback 1
 beetlestone 4
