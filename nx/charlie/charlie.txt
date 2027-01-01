@@ -13014,7 +13014,7 @@ cyanocobalamine 1
 cyanoderma
 catchland 2
 cantrap 1
-cyanoethylation 2
+cyanoethylation 3
 crumbable 1
 crates 4
 cyanoguanidine
@@ -13415,7 +13415,7 @@ coffered 2
 cicuta 1
 confessionalist 1
 classifications 1
-cicutoxin
+cicutoxin 1
 calyptrogen 3
 cidaris 1
 cheatrie
