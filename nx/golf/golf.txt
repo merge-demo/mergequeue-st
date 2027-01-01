@@ -4390,7 +4390,7 @@ graminology 1
 gommelin 6
 grandsire 2
 generics 2
-giocoso 6
+giocoso 7
 gpd 6
 gleba 5
 gluttony 1
@@ -4658,7 +4658,7 @@ gynodioecism 4
 gymnasiast 5
 gentilities 4
 gumshoe 2
-glucosuria 1
+glucosuria 2
 grudgingly 11
 garnisheeing 3
 goggles 5
@@ -5328,7 +5328,7 @@ guanajuatite 3
 grenat 2
 gregos
 gitano 1
-geckoid 2
+geckoid 3
 gruelings 5
 gingal 3
 graph 3
@@ -5911,7 +5911,7 @@ gestated 2
 gluishness 4
 germy 4
 glumes 5
-gorman
+gorman 1
 gritting 4
 gaincome 4
 generalific 4
@@ -7249,7 +7249,7 @@ galvanometrically 11
 germanocentric 8
 getah 5
 gangion 6
-garlicmonger 3
+garlicmonger 4
 gargoyles 3
 governorate 8
 gourmands 6
