@@ -2548,7 +2548,7 @@ attemperance 5
 alexin 1
 alabastrons 1
 amoebicidal 2
-acolyth
+acolyth 1
 aculei 2
 acolythate 3
 ardella 2
@@ -4645,7 +4645,7 @@ acetylic 2
 avidnesses 1
 advising 4
 antechapel 4
-altercate 4
+altercate 5
 arbith 1
 apersee 2
 accoying 1
@@ -13357,7 +13357,7 @@ anisomyodous 4
 archegay 1
 amebiform
 aetosaurus 3
-aeipathy 4
+aeipathy 5
 anematized 2
 anisophylly 2
 anisophyllous 2
@@ -20734,7 +20734,7 @@ acquitment 2
 autoplagiarism
 altitonant 1
 artifactually 3
-ascents
+ascents 1
 artifex 4
 activates 1
 aerobiology 2
