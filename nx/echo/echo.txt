@@ -105,7 +105,7 @@ equiperiodic 6
 enmarble 1
 earreach 2
 engineership 3
-extraught 2
+extraught 3
 ecphoria 1
 enamoured 4
 eusteles 5
@@ -2770,7 +2770,7 @@ erect 4
 empalement 4
 elementalistic
 extrathoracic 4
-erythrosis 3
+erythrosis 4
 estrangements 1
 elementalize 6
 ephori 1
@@ -3665,7 +3665,7 @@ exscinded 2
 eskers 2
 endocrinopathic 3
 entangling 2
-eunomy 3
+eunomy 4
 episiorrhaphy 4
 exomion 3
 excogitates 4
@@ -11519,7 +11519,7 @@ echinopanax 5
 exhibited 3
 expended 6
 electromyogram 1
-emendate 1
+emendate 2
 engouled 2
 escocheon 2
 eunuchize 5
