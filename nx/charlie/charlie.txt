@@ -25148,7 +25148,7 @@ chirotherium 2
 coinstantaneous 1
 corequisite
 corer 5
-corers
+corers 1
 cores 2
 carbonates
 compressors
