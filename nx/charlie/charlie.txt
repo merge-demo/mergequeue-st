@@ -2515,7 +2515,7 @@ candidatures 1
 candide 1
 chausse
 churls 2
-candidiasis 3
+candidiasis 4
 candidness 1
 candidnesses 3
 complicative 2
@@ -6201,7 +6201,7 @@ casehardened 2
 catzerie 3
 caubeen 4
 coky 2
-compoundable 1
+compoundable 2
 cauboge
 caucasian 1
 caucasians
@@ -10959,7 +10959,7 @@ chiromys
 cheetal
 cryostase
 chalcioecus
-chironym
+chironym 1
 caecum 2
 chironomid 2
 chastised 2
@@ -19078,7 +19078,7 @@ crises
 callable 2
 camb 4
 colliflower 4
-cruset 3
+cruset 4
 craker 3
 colligate 4
 colligating 1
@@ -31735,7 +31735,7 @@ custodians
 coenurus
 custodianship 1
 circuited 3
-custodier 1
+custodier 2
 custodies 3
 custom 2
 complacencies
