@@ -4032,7 +4032,7 @@ carcinomatoid 3
 carcinomatosis 1
 carpetweed
 cellophane
-cholers
+cholers 1
 cornhusk 2
 carcinomatous
 carcinomorphic 2
@@ -15520,7 +15520,7 @@ clasped 1
 cinevariety 1
 cephala 2
 clasper 2
-claspers 2
+claspers 3
 cestoidea 2
 classable 1
 coplanarity 1
@@ -24168,7 +24168,7 @@ convexo
 convexoconcave 1
 cadbote 1
 cretins
-cooties 1
+cooties 2
 compeers
 colascione
 convicinity 3
