@@ -19737,7 +19737,7 @@ combinator
 combinatory 1
 combinatorial 2
 combinatorially 3
-combinators
+combinators 1
 copaiva 1
 combined 2
 ctene 2
@@ -23995,7 +23995,7 @@ complicitous 3
 consequences 1
 clonally 1
 cl 1
-caffeina 1
+caffeina 2
 calisthenic 3
 cytogenesis
 consubstantial
@@ -27408,7 +27408,7 @@ courtierly 2
 chuck 1
 cataclysmist 2
 cabinetmaker 3
-courtin 4
+courtin 5
 catastatic
 courting 5
 courtly 1
