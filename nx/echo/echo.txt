@@ -1450,7 +1450,7 @@ epanorthotic 2
 emunct 4
 exenteritis 1
 epipleural
-envelop 3
+envelop 4
 enfarce 6
 euxanthate 3
 euhemerism 2
@@ -3403,7 +3403,7 @@ embarkations 2
 epitomize 3
 eucharistized 3
 embarkment 4
-echiuroid 6
+echiuroid 7
 embarks 4
 equipage 2
 exteroceptor 3
@@ -13886,7 +13886,7 @@ ethnozoological 1
 endotropic 3
 eelpot 5
 equivocation 3
-evaporize
+evaporize 1
 ethionic 8
 ellasar 1
 extractability 3
