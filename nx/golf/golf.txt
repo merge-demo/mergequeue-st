@@ -730,7 +730,7 @@ gugglet 4
 galvanizers 4
 gripple 5
 goaling 8
-galvanizing 5
+galvanizing 6
 gemmiferousness 3
 gunner 1
 galvanologist 2
@@ -2710,7 +2710,7 @@ gristmiller 3
 gliadins 6
 guillotine 10
 gunboats 7
-gaedelian 1
+gaedelian 2
 grooms 3
 gentiopicrin
 girths 6
@@ -3464,7 +3464,7 @@ gagee 4
 gregg 10
 gallimaufries 3
 griff 3
-gloomingly 3
+gloomingly 4
 grosbeak 6
 greatening 4
 gelignite 4
@@ -9110,7 +9110,7 @@ goldwork 3
 geoid 2
 governableness 3
 grumose 6
-guttation 4
+guttation 5
 guillemet 5
 grindable 3
 gibbose 5
