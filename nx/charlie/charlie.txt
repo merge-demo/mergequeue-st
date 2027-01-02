@@ -584,7 +584,7 @@ councilors 4
 convokes 4
 colloque 2
 confort
-cuselite 2
+cuselite 3
 caduac 2
 cruiseway
 commilitant 2
@@ -11446,7 +11446,7 @@ cabinetry 4
 cudeigh 1
 choca 2
 cornetfish 2
-cosmographist
+cosmographist 1
 cauliform 1
 christina 5
 cryobiologically 2
