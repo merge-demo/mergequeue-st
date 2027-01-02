@@ -4214,7 +4214,7 @@ bonged 3
 beatuti 1
 brachet 1
 blockiness 1
-bell 1
+bell 2
 beringite 1
 bigot 4
 bowls 3
@@ -9102,7 +9102,7 @@ biorhythmicity 1
 bevellers 2
 bacteriophagia 1
 bios 3
-bestrows
+bestrows 1
 befits 1
 blankminded 1
 buzzwigs 2
