@@ -2732,7 +2732,7 @@ bloodstanch 4
 balandrana 3
 brasen 3
 betaken 2
-beladies 2
+beladies 3
 betters 4
 bellypiece 4
 breadwinner 4
@@ -3745,7 +3745,7 @@ brucella 3
 barnstorms 4
 battler 2
 battleships
-blushiness 3
+blushiness 4
 battlesome 2
 brigantes 1
 battlestead 1
@@ -4133,7 +4133,7 @@ bombazette 4
 bedrenched 2
 bras 4
 brachycera 3
-bearfoots 4
+bearfoots 5
 bearhug 7
 babirousa 2
 bock 4
@@ -15832,7 +15832,7 @@ brilliance 1
 bemires 4
 bimaculated 4
 bourguignonne 2
-borism
+borism 1
 bargeer 3
 brainlessness 1
 brokenheartedly 2
