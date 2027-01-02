@@ -5886,7 +5886,7 @@ aponeurosis 1
 agarum 2
 ankylosaur 2
 agendum 3
-amovability 2
+amovability 3
 agene 2
 anticonscription 2
 aerogram 2
@@ -8638,7 +8638,7 @@ anta 3
 allegiance 2
 allegiancy
 admonitor 4
-apodeipna 1
+apodeipna 2
 apoharmine 3
 aqueduct 4
 abandoners 1
@@ -19511,7 +19511,7 @@ arguably 2
 avoiders 4
 aecidiaceae
 audrey 3
-argues
+argues 1
 applicancy
 amiantus
 accelerated 2
