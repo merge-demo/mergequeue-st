@@ -1046,7 +1046,7 @@ bringer 3
 barfs 4
 bailable 1
 baile 3
-bezazz 2
+bezazz 3
 betanaphthol 2
 basqued 6
 blizzards 2
@@ -2880,7 +2880,7 @@ battener 1
 biatomic 4
 buphthalmic 2
 bloedite 2
-becousined 4
+becousined 5
 bodybuilders 3
 bowle 1
 blockbusting 1
@@ -3083,7 +3083,7 @@ bertholletia 1
 boilerworks 4
 bullary 3
 breather 4
-blastplate 3
+blastplate 4
 bating 3
 badminton 4
 barware 3
@@ -7956,7 +7956,7 @@ biblus 2
 boanbura 2
 balistraria 5
 beryllium 5
-borborygmi 2
+borborygmi 3
 bodymaker 3
 billing
 barothermogram 1
@@ -8129,7 +8129,7 @@ bidene 2
 brandise 2
 bioherms 3
 bandboxes 2
-binocularity 1
+binocularity 2
 bourbon 5
 bug 4
 blasphemer 2
