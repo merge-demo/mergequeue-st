@@ -6290,7 +6290,7 @@ disload 3
 dermatozzoa 4
 dermatrophia 3
 disgrade 3
-dephlegmatory 6
+dephlegmatory 7
 dermenchysis 1
 delacrimation 1
 dermestid 2
@@ -9623,7 +9623,7 @@ dissight 6
 dipoles 2
 dimeric 6
 dexterous 3
-dihydrostreptomycin
+dihydrostreptomycin 1
 dihydrotachysterol 4
 dhaks 2
 dihydroxyacetone 1
