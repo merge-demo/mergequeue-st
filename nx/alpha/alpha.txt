@@ -10936,7 +10936,7 @@ ammos
 ammotherapy 2
 ammu 2
 amnesia 1
-amnestied
+amnestied 1
 adulterated 3
 aimer 4
 acneform 1
@@ -22103,7 +22103,7 @@ artilleryman 1
 anteromedial 6
 arteriorrhagia 3
 amphigamous 3
-amphipeptone 3
+amphipeptone 4
 aguaji 2
 asteriskos 1
 acidheads
