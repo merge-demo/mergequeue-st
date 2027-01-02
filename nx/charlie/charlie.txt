@@ -7385,7 +7385,7 @@ cephalothoraxes 3
 corozo 3
 chippering
 contrate 2
-cephalotractor 1
+cephalotractor 2
 cephalotrocha 1
 cephalotus 1
 cephalous 3
@@ -14398,7 +14398,7 @@ cyclospondylous 1
 circumvolve
 circumvolved 3
 circumzenithal
-climb
+climb 1
 crosses 1
 circus 4
 circusy 1
