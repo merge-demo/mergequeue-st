@@ -5245,7 +5245,7 @@ drammer 4
 density 3
 defat
 degasifier 4
-diatomaceoid 1
+diatomaceoid 2
 denouncers
 detestable 2
 detinue 2
@@ -14496,7 +14496,7 @@ desk 3
 dedition 1
 dipleidoscope 4
 decolonised 2
-dewfalls 3
+dewfalls 4
 divided 3
 dividends 1
 dechemicalize 2
