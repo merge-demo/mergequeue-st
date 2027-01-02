@@ -811,7 +811,7 @@ baeria 1
 backcomb 4
 begod 4
 browniness 4
-blautok 1
+blautok 2
 baetulus 4
 boothose 1
 batrachophobia 5
@@ -1190,7 +1190,7 @@ bajau 4
 boxer 2
 bajocco 5
 bajochi 1
-borborygmus
+borborygmus 1
 bemeaned 3
 bajra 6
 bogeyed 4
@@ -2061,7 +2061,7 @@ bankalachi 3
 bidactyl 2
 bethought 5
 banky 1
-banknote 1
+banknote 2
 bristly 3
 biophysicist 2
 banknotes
@@ -3378,7 +3378,7 @@ bushel 2
 bottlesful 3
 boondock 1
 byordinary
-basophilic 3
+basophilic 4
 basques 5
 bass 4
 brans
@@ -5805,7 +5805,7 @@ booboo 1
 bimetallism 3
 berengelite 1
 bonasa 1
-bellhouse 3
+bellhouse 4
 belli 3
 buckstone 4
 bellyache 2
@@ -9858,7 +9858,7 @@ brennschluss 4
 barbing 3
 begums 3
 bites 1
-bebat 1
+bebat 2
 bytes 2
 bitewing 2
 beryx 3
@@ -11834,7 +11834,7 @@ bepity 1
 boeing 1
 brashes 3
 buttonless 2
-barfly 3
+barfly 4
 bodybending 3
 bodybuilder 2
 betrinket 2
