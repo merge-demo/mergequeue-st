@@ -8512,7 +8512,7 @@ flophouses 4
 fortin 8
 frondesce 1
 fierabras 5
-formatter 3
+formatter 4
 frutage 4
 floridans 3
 flong 2
@@ -9671,7 +9671,7 @@ fortalice 2
 finalities 4
 flukier 3
 foamer 7
-flawless 1
+flawless 2
 frons 7
 freezer 6
 freeloaded 7
@@ -11366,7 +11366,7 @@ fenagler 2
 ferlied 3
 flustrine 7
 fuchsin 6
-forfended 2
+forfended 3
 furmenty 1
 foreassign 7
 fizzes 2
