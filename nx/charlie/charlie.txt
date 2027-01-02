@@ -19779,7 +19779,7 @@ combustible 1
 cornloft 1
 chambellan 2
 cressed
-combustibleness
+combustibleness 1
 combusting 1
 combustion 2
 combustious 1
