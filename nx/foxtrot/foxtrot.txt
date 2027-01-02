@@ -3473,7 +3473,7 @@ fallback 5
 fighteress 1
 fatigation 3
 fighting 5
-formboard 4
+formboard 5
 figo 4
 foraminifer 1
 favillae 1
@@ -5600,7 +5600,7 @@ frapler 2
 floatable 7
 fiords 3
 ferfel 4
-fatties 2
+fatties 3
 flickermouse 3
 flannelmouthed 2
 flowery 4
@@ -8797,7 +8797,7 @@ followership
 forester 1
 fossule 6
 fiddlers 4
-forwardal 6
+forwardal 7
 fadable 5
 forethought 4
 frenzic 4
@@ -11507,7 +11507,7 @@ fashery 3
 furunculous 4
 furzeling 6
 furzy 5
-fastest 5
+fastest 6
 flammable 3
 flouncy 2
 faradays 3
