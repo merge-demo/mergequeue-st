@@ -235,7 +235,7 @@ amphibola 1
 abbotric 1
 allokinesis 3
 alchemistical 3
-adipolytic 2
+adipolytic 3
 ajourise 1
 aeroliths 2
 acroamatics 4
@@ -2912,7 +2912,7 @@ aceratherium 1
 attagal 4
 acronymic 1
 akvavits 2
-autostylic
+autostylic 1
 autarchical
 agonium 2
 apium 3
@@ -5190,7 +5190,7 @@ abrazite 4
 allusively 7
 aetobatidae 1
 ancien 1
-antidoting
+antidoting 1
 aphoria 2
 anamorphism 2
 aetomorphae 4
@@ -6116,7 +6116,7 @@ agitations 3
 allorrhyhmia 2
 actor 1
 anorchism 1
-anisochromatic 4
+anisochromatic 5
 anapaestic 2
 aviatrix 4
 appay 1
