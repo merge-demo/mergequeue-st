@@ -3965,7 +3965,7 @@ fingerer 1
 flaunch 4
 flory 5
 fingerers 3
-fono
+fono 1
 fixature 4
 florissant 5
 freehanded 1
@@ -7524,7 +7524,7 @@ fatten 2
 fullface 4
 forebode 2
 fauld 3
-frictionlessness 3
+frictionlessness 4
 fest 4
 forebody 2
 fibrosity 5
@@ -10544,7 +10544,7 @@ fortuities
 fortuning 3
 featherback 5
 frotton 6
-fum 5
+fum 6
 firetail 1
 farandman 2
 frousty 2
@@ -11087,7 +11087,7 @@ functionated 4
 foster 2
 fogbow 7
 fezzy 1
-frameae 4
+frameae 5
 fellsman 5
 flaminica 4
 fractionated 4
