@@ -5886,7 +5886,7 @@ aponeurosis 1
 agarum 2
 ankylosaur 2
 agendum 3
-amovability 2
+amovability 3
 agene 2
 anticonscription 2
 aerogram 2
@@ -20237,7 +20237,7 @@ aromatize 3
 alimonied
 arrivist 1
 acropodia 1
-amphiblastula
+amphiblastula 1
 archisymbolical 3
 accumber 1
 antinomian
